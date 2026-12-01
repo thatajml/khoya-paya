@@ -40,6 +40,7 @@ from typing import Callable
 from PIL import Image
 
 from khoya.config import load_params, resolve
+from khoya.stations import canonical_station
 from pipeline.ingest import FIELDS, blur_whole, clean_image
 from pipeline.rpf_portal import PortalRecord, fetch_range, make_client, parse_recovered_from
 from pipeline.store import MemoryStore, SupabaseStore
@@ -61,7 +62,7 @@ def _row_from_record(rec: PortalRecord, trains: TrainTable, sensitive_cats: set[
     return {
         "portal_key": rec.key, "recovery_date": rec.recovery_date.isoformat(), "rpf_post": rec.post,
         "train_no": m.number or info["train_no"], "train_name": train_name, "train_match": m.how,
-        "coach": info["coach"], "station": info["station"], "category": category,
+        "coach": info["coach"], "station": canonical_station(info["station"]), "category": category,
         "recovered_from": rec.recovered_from, "custodian": rec.custodian, "custodian_contact": rec.contact,
         "sensitive": category in sensitive_cats, "people_detected": faces > 0, "image_path": f"{rec.key}.jpg",
         "first_seen": today.isoformat(), "last_seen": today.isoformat(), "missing_runs": 0,
@@ -172,9 +173,13 @@ def run(store, fetch: Callable[[date, date], list[PortalRecord]], params: dict, 
         if to_archive:
             store.archive_items(to_archive, "removed_from_portal")
         if cfg.get("retention_days"):
+            # Unclaimed articles are only held for `retention_days` (90 days = 3 months), after which the
+            # railway disposes of them. Age alone decides this, so it also covers items first seen already
+            # past retention (a historical backfill goes straight to the archive, never to the public gallery).
             cutoff = today - timedelta(days=int(cfg["retention_days"]))
-            old = [k for k, r in active.items() if date.fromisoformat(str(r["recovery_date"])) < cutoff
-                   and k not in to_archive and k in seen]
+            tracked = {**active, **{r["portal_key"]: r for r in new_rows}}
+            old = [k for k, r in tracked.items()
+                   if date.fromisoformat(str(r["recovery_date"])) < cutoff and k not in to_archive]
             if old:
                 store.archive_items(old, "retention_expired")
                 to_archive += old

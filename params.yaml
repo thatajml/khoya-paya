@@ -51,6 +51,6 @@ rpf:                          # real items from the RPF "Lost & Found Articles" 
   claimed_after_missing_runs: 3   # an item must be absent from 3 daily runs in a row before it is archived
   max_missing_fraction: 0.5   # if more than this share of active items vanishes at once, assume the scrape is broken
   stale_after_days: 60        # warn when the portal's newest item is older than this
-  retention_days: null        # unclaimed-article disposal period; fill in from the Railway commercial manual
+  retention_days: 90          # unclaimed articles are held 3 months; older ones are archived (retention_expired)
   gallery_max_items: 150      # most recent real items kept in the searchable gallery (rest go to the archive only)
   sensitive_categories: [cash, gold jewellery, wallet, ladies purse]   # shown blurred in the app

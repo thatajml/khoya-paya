@@ -1,6 +1,6 @@
 """Train number <-> name reference, from the public datameet/railways dataset (CC0 licence).
 
-    python -m pipeline.trains            # download trains.json (~15 MB) -> data/trains.csv (~5,000 trains)
+    python -m pipeline.trains            # trains.json -> data/trains.csv (~5,000 trains), stations.json -> data/stations.csv
 
 The dataset is from ~2016, so trains introduced since then (e.g. 19316, 20912) are missing.
 Those are NOT guessed: they are returned as "unmatched" and listed in data/rpf_unmatched_trains.csv
@@ -35,6 +35,23 @@ def download(dest: Path) -> int:
     dest.parent.mkdir(parents=True, exist_ok=True)
     with open(dest, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=FIELDS)
+        w.writeheader()
+        w.writerows(rows)
+    return len(rows)
+
+
+STATIONS_SOURCE = "https://raw.githubusercontent.com/datameet/railways/master/stations.json"
+
+
+def download_stations(dest: Path) -> int:
+    """data/stations.csv (code, name, state, zone): the reference list khoya.stations matches against."""
+    r = httpx.get(STATIONS_SOURCE, timeout=120, follow_redirects=True)
+    r.raise_for_status()
+    rows = [{"code": p["code"], "name": p["name"].strip(), "state": p.get("state") or "", "zone": p.get("zone") or ""}
+            for f in r.json()["features"] if (p := f["properties"]).get("state") and p.get("name")]  # drops XX- placeholders
+    rows.sort(key=lambda x: x["code"])
+    with open(dest, "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=["code", "name", "state", "zone"])
         w.writeheader()
         w.writerows(rows)
     return len(rows)
@@ -91,4 +108,6 @@ class TrainTable:
 if __name__ == "__main__":
     out = Path(__file__).resolve().parent.parent / "data" / "trains.csv"
     print(f"{download(out)} trains -> {out}")
+    st = out.with_name("stations.csv")
+    print(f"{download_stations(st)} stations -> {st}")
     sys.exit(0)

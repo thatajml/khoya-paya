@@ -286,3 +286,44 @@ def test_missing_face_detector_fails_closed(trains, monkeypatch):
     params = {**PARAMS, "data": {**PARAMS["data"], "blur_faces": True}}
     with pytest.raises(RuntimeError, match="face detection"):
         run(MemoryStore(), fetcher([]), params, today=TODAY, trains=trains, log=lambda *_: None)
+
+
+# ------------------------------------------------------------------ station names
+@pytest.mark.parametrize("raw,expected", [
+    ("Ahmadabad", "Ahmedabad"), ("AHMEDABAD JN", "Ahmedabad"), ("Ahmedabad", "Ahmedabad"),
+    ("Bmby Church Gte", "Mumbai Churchgate"), ("Bhavnagar Trmus", "Bhavnagar"),
+    ("Lakshmibai Ngr", "Lakshmibai Nagar"), ("Mandasor", "Mandsaur"), ("Tiruchchirappalli", "Tiruchirappalli"),
+    ("Pune", "Pune Junction"), ("Pune Junction", "Pune Junction"), ("CST", "Mumbai CSMT"),
+    ("Mumbai Central", "Mumbai Central"), ("", ""),
+    ("Some Tiny Halt", "Some Tiny Halt"),          # unknown: tidied, never invented
+])
+def test_canonical_station(raw, expected):
+    from khoya.stations import canonical_station
+    assert canonical_station(raw) == expected
+
+
+def test_portal_station_spellings_are_normalised_in_the_database_row(trains):
+    store = MemoryStore()
+    sync(store, [rec(rf="Article Recovered at Railway Premises at AHMADABAD JN")], trains, backfill=True)
+    assert [r["station"] for r in store.active.values()] == ["Ahmedabad"]
+
+
+def test_search_text_understands_station_variants():
+    from khoya.query import parse_query
+    q = parse_query("black bag lost near Ahmadabad", ["Ahmedabad", "Surat"])
+    assert q.station == "Ahmedabad" and "ahmadabad" not in (q.clip_text or "")
+
+
+# ------------------------------------------------------------------ 90-day retention
+def test_items_older_than_the_retention_period_go_straight_to_the_archive(trains, tmp_path):
+    params = {**PARAMS, "rpf": {**PARAMS["rpf"], "retention_days": 90, "backfill_from": "2026-01-01"}}
+    old, fresh = rec(d=date(2026, 6, 1)), rec(color=(0, 0, 255), d=date(2026, 11, 20))   # 183 and 11 days old
+    store = MemoryStore()
+    out = run(store, fetcher([old, fresh]), params, today=TODAY, trains=trains, backfill=True, log=lambda *_: None,
+              gallery_dir=tmp_path / "g", items_csv=tmp_path / "i.csv")
+    assert out["archived"] == 1 and store.archive[old.key]["archive_reason"] == "retention_expired"
+    assert fresh.key in store.active and old.key not in store.active
+    assert [r["portal_key"] for r in csv.DictReader(open(tmp_path / "i.csv"))] == [fresh.key]   # never public
+    assert f"{old.key}.jpg" in store.images                                                     # kept for the archive
+    again = run(store, fetcher([old, fresh]), params, today=TODAY, trains=trains, log=lambda *_: None)
+    assert again["new_items"] == 0 and again["archived"] == 0                                   # not re-added next run

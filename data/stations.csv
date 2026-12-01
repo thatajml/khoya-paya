@@ -1,0 +1,4398 @@
+code,name,state,zone
+AA,ATARIA,Uttar Pradesh,NER
+AAH,ITEHAR,Madhya Pradesh,NCR
+AAM,Angadippuram,Kerala,SR
+AAR,ADESAR,Gujarat,WR
+AAV,Ambav,Gujarat,WR
+AAY,ARALVAYMOZHI,Tamil Nadu,SR
+ABE,Ambikeshwar,Madhya Pradesh,NCR
+ABGT,ARBAGATTA HALT,Karnataka,SWR
+ABKA,AMBIKA KALNA,West Bengal,ER
+ABKP,AMBIKAPUR,Chhattisgarh,SECR
+ABLE,AMBALE,Maharashtra,CR
+ABO,ASTHAL BOHAR,Haryana,NR
+ABR,ABU ROAD,Rajasthan,NWR
+ABS,ABOHAR,Punjab,NR
+ABSA,Ambassa,Tripura,NFR
+ABW,Abutara Halt,West Bengal,NFR
+ABX,AMBARI,Maharashtra,SCR
+ABZ,Adgaon Buzurg,Maharashtra,SCR
+ACH,Achalganj,Uttar Pradesh,NR
+ACL,ANCHELI,Gujarat,WR
+ACLE,AZIMGANJ CITY,West Bengal,ER
+ADB,ADILABAD,Andhra Pradesh,SCR
+ADE,ADARI ROAD,Gujarat,WR
+ADH,ANDHERI,Maharashtra,WR
+ADHL,ADIHALLI,Karnataka,SWR
+ADR,Mandi Adampur,Haryana,NWR
+ADRA,ADRA JN,West Bengal,SER
+ADT,ADUTURAI,Tamil Nadu,SR
+ADTL,ADHARTAL,Madhya Pradesh,WCR
+ADVI,ADAVALI,Maharashtra,KR
+AE,Amreli,Gujarat,WR
+AED,AULENDA,Uttar Pradesh,NCR
+AEJ,ARNEJ,Gujarat,WR
+AEK,Anekal Road,Karnataka,SWR
+AEL,Ateli,Haryana,NWR
+AEP,Amreli Para,Gujarat,WR
+AFR,ASAFPUR,Uttar Pradesh,NR
+AG,Aranghata,West Bengal,ER
+AGAE,AGRADWIP,West Bengal,ER
+AGB,AMBAGAON,Chhattisgarh,ECoR
+AGCI,Angadi,Gujarat,WR
+AGDL,AGRAN DHULGAON,Maharashtra,CR
+AGE,Angai,Rajasthan,NCR
+AGI,AMGURI,Assam,NFR
+AGL,AMARGOL,Karnataka,SWR
+AGQ,ASIRGARH ROAD,Madhya Pradesh,CR
+AGTL,Agartala,Tripura,NFR
+AGY,AGORI KHAS,Uttar Pradesh,NCR
+AGZ,AMAGURA,Chhattisgarh,ECoR
+AHD,AHERWADI,Karnataka,SWR
+AHH,AHMADGARH,Punjab,NR
+AHI,ASHTI,Maharashtra,CR
+AHJU,AHJU,Himachal Pradesh,NR
+AHM,AHIMANPUR,Uttar Pradesh,NER
+AHN,AHIRAN,West Bengal,ER
+AHO,ADARSHNAGAR,Rajasthan,NWR
+AHQ,AHERA HALT,Uttar Pradesh,NR
+AHU,Ahirauli,Uttar Pradesh,NER
+AI,ADIPUR,Gujarat,WR
+AIA,AJARAKA,Rajasthan,NWR
+AIH,ALAWALPUR I PUR,Uttar Pradesh,NR
+AII,AJMER JN,Rajasthan,NWR
+AILM,AILAM,Uttar Pradesh,NR
+AJE,ANJAR,Gujarat,WR
+AJIT,AJIT,Rajasthan,NWR
+AJKI,AJITKHERI,Madhya Pradesh,WR
+AJL,Ajitwal,Punjab,NR
+AJM,Adraj Moti,Gujarat,WR
+AJN,Ajnod,Madhya Pradesh,WR
+AJP,AJJAMPUR,Karnataka,SWR
+AJRE,AUJARI,Assam,NFR
+AJTM,AJITGILL MATTA,Punjab,NR
+AJU,Arjuni,Maharashtra,SECR
+AKE,AKANAPET,Andhra Pradesh,SCR
+AKI,ADARKI,Maharashtra,CR
+AKK,Akkihebbalu,Karnataka,SWR
+AKL,Anakhol,Gujarat,WR
+AKOT,Akot,Maharashtra,SCR
+AKRA,Akra,West Bengal,ER
+AKS,ANKUSPUR,Uttar Pradesh,NER
+AKU,ANGALAKUDURU,Andhra Pradesh,SCR
+AKVD,AKIVIDU,Andhra Pradesh,SCR
+AKW,Akora,Uttar Pradesh,NCR
+AKZ,Akashi,Jharkhand,SER
+AL,ATTILI,Andhra Pradesh,SCR
+ALB,ALIA BADA,Gujarat,WR
+ALGP,Algapur,Assam,?
+ALJ,ALAI,Uttarakhand,NER
+ALK,ALAKKUDI,Tamil Nadu,SR
+ALL,ALAL,Punjab,NR
+ALMR,ALAMPUR,Gujarat,WR
+ALMW,ALMAW,Uttar Pradesh,NER
+ALN,ALANDI,Maharashtra,CR
+ALNP,Akelahanspur Halt,Uttar Pradesh,NER
+ALP,ALAPAKAM,Tamil Nadu,SR
+ALS,Amlori Sarsar,Bihar,NER
+ALUR,Alur Halt,Karnataka,SWR
+ALV,Anklav,Gujarat,WR
+ALW,ALWAL,Andhra Pradesh,SCR
+ALY,ALLAHABAD CITY,Uttar Pradesh,NER
+AMA,ATAMANDA,Uttar Pradesh,NER
+AMBR,Ambika Rohina,Maharashtra,SCR
+AMC,Amritapura,Karnataka,SWR
+AMDI,Amdi Halt,Maharashtra,SECR
+AMI,Amravati,Maharashtra,CR
+AMJ,Amin Gaon,Assam,NFR
+AML,AMALSAD,Gujarat,WR
+AMLP,Amalpur,Gujarat,WR
+AMLR,AMALA NAGAR,Kerala,SR
+AMM,Atirampattinam,Tamil Nadu,SR
+AMNR,Ammanur,Tamil Nadu,SR
+AMO,Amolwa,Bihar,ECR
+AMOD,Amod,Gujarat,WR
+AMPA,AMBALAPUZHA,Kerala,SR
+AMPR,AMARPURA RATHAN,Rajasthan,NWR
+AMQ,AMMUGUDA,Andhra Pradesh,SCR
+AMSA,AMMASANDRA,Karnataka,SWR
+AMT,AMMAPET,Tamil Nadu,SR
+AMVA,AMARAVILA HALT,Kerala,SR
+AMW,AMAN VADI,Maharashtra,SCR
+AMX,Amlakhurd,Madhya Pradesh,SCR
+ANC,Annechakanahali,Karnataka,SWR
+ANCR,ANCHURI,West Bengal,SER
+AND,ANDAMPALIAM,Tamil Nadu,SR
+ANDN,Anand Nagar,Uttar Pradesh,NER
+ANF,Anandapuram,Karnataka,SWR
+ANGR,ANGADGERI HALT,Karnataka,SWR
+ANI,Ajanti,Madhya Pradesh,WR
+ANJ,Anjangaon,Maharashtra,CR
+ANKI,Anakhi,Gujarat,WR
+ANKL,ANKOLA,Karnataka,KR
+ANO,ANJANI,Maharashtra,KR
+ANP,ANANDTANDAVPUR,Tamil Nadu,SR
+ANPR,Anpara,Uttar Pradesh,ECR
+ANR,ANARA,West Bengal,SER
+ANT,Anantnag,Jammu and Kashmir,NR
+ANW,Anawal,Gujarat,WR
+ANY,Arumuganeri,Tamil Nadu,SR
+AO,AONLA,Uttar Pradesh,NR
+AON,ARAON,Uttar Pradesh,NCR
+AONI,Amoni,Assam,NFR
+AP,ASHOKAPURAM,Karnataka,SWR
+APA,AMARPURA,Rajasthan,NWR
+APD,Alipur Duar,West Bengal,NFR
+APDC,Alipur Duar Court,West Bengal,NFR
+APDJ,ALIPUR DUAR JN,West Bengal,NFR
+APE,ANDANAPPETTAI,Tamil Nadu,SR
+APH,ANUPGARH,Rajasthan,NWR
+APJ,Amarpur Jorasi,Rajasthan,NWR
+APTA,APTA,Maharashtra,CR
+APU,Anipur,Assam,NFR
+AQG,ASHAPURA GOMAT,Rajasthan,NWR
+ARAG,ARAG,Maharashtra,CR
+ARCL,ARUNACHAL,Assam,NFR
+ARGP,ARALAGUPPE,Karnataka,SWR
+ARH,AMHERA,Uttar Pradesh,NR
+ARJ,AUNRIHAR JN,Uttar Pradesh,NER
+ARK,Arakku,Andhra Pradesh,ECoR
+ARKA,Arkha,Uttar Pradesh,NR
+ARNH,Arjunahalli,Karnataka,SWR
+ARP,Atrampur,Uttar Pradesh,NR
+ARS,ARASUR,Tamil Nadu,SR
+ARU,Arasalu,Karnataka,SWR
+ARV,ARNI ROAD,Tamil Nadu,SR
+ARVI,Arvi,Maharashtra,CR
+ARX,Areli,Uttar Pradesh,NER
+AS,ARJANSAR,Rajasthan,NWR
+ASAN,ASAN,Haryana,NR
+ASE,ASAUDAH,Haryana,NR
+ASI,Arseni,Uttar Pradesh,NR
+ASK,ARSIKERE JN,Karnataka,SWR
+ASLU,Aslu,Rajasthan,NWR
+ASM,Asarma,Gujarat,WR
+ASV,ASARVA JN,Gujarat,WR
+AT,ASNOTI,Karnataka,KR
+ATB,Alattambadi,Tamil Nadu,SR
+ATDA,Atladara,Gujarat,WR
+ATE,ATARRA,Uttar Pradesh,NCR
+ATH,ANTAH,Rajasthan,WCR
+ATKS,Atwa Kursath,Uttar Pradesh,NR
+ATMO,AITHAL,Uttarakhand,NR
+ATQ,Arantangi,Tamil Nadu,SR
+ATR,Attar,Madhya Pradesh,WR
+ATRR,ATRAURA,Uttar Pradesh,NER
+ATRU,ATRU,Rajasthan,WCR
+ATT,ATARI,Punjab,NR
+ATUL,ATUL,Gujarat,WR
+ATW,Atwa Muthia Halt,Uttar Pradesh,NR
+ATX,Alinagar Tola,Bihar,ECR
+AUI,Aurahi,Bihar,ECR
+AUR,ATRAULI ROAD,Uttar Pradesh,NR
+AUS,Anupshahr,Rajasthan,NWR
+AUWA,AUWA,Rajasthan,NWR
+AVK,Aravankadu,Tamil Nadu,SR
+AVL,AMRITVEL,Gujarat,WR
+AVLI,ARAVALLI,Andhra Pradesh,SCR
+AVP,Abhanpur Junction,Chhattisgarh,SECR
+AVRD,ARAVALI ROAD,Maharashtra,KR
+AVS,Auvaneeswaram,Kerala,SR
+AVT,Avati,Karnataka,SWR
+AWB,AURANGABAD,Maharashtra,SCR
+AWG,Awa Garh,Uttar Pradesh,NCR
+AWH,Alewahi,Maharashtra,SECR
+AWL,ALAWALPUR,Punjab,NR
+AWM,Aswapuram,Andhra Pradesh,SCR
+AWR,ALWAR,Rajasthan,NWR
+AWS,ASWANI HALT,Bihar,ECR
+AWT,Alwar Tirunagri,Tamil Nadu,SR
+AXA,AMARSAR,Gujarat,WR
+AXK,ASOKHAR,Madhya Pradesh,NCR
+AYB,Aliyabad,Karnataka,SWR
+AYI,Ayingudi,Tamil Nadu,SR
+AYM,ADIYAKKAMANGALAM,Tamil Nadu,SR
+AYN,AIYANAPURAM,Tamil Nadu,SR
+AYRN,AKSHAYWAT RAI NAGAR,Bihar,ECR
+AYU,ABHAYAPURI ASSAM,Assam,NFR
+AZ,AZIMGANJ JN,West Bengal,ER
+AZA,AZARA,Assam,NFR
+AZP,AYYAMPET,Tamil Nadu,SR
+BA,BANDRA,Maharashtra,WR
+BAA,Barala,West Bengal,ER
+BAAR,Bandar P.H.,West Bengal,?
+BADK,BARKA,Uttar Pradesh,NR
+BADR,Bhader,Gujarat,WR
+BAF,Bap,Rajasthan,?
+BAGA,Bhagega,Rajasthan,NWR
+BAH,BHABHAR,Gujarat,WR
+BAHI,Balenahalli,Karnataka,SWR
+BAHP,Band Hamirpur,Uttar Pradesh,NR
+BAHW,Bahir Khanda,West Bengal,ER
+BAJ,Bhalej,Gujarat,WR
+BAJE,Bajakare Halt,Karnataka,SWR
+BAKA,Banka,Bihar,?
+BAKT,Barhara Kothi,Bihar,ECR
+BAL,BUDALUR,Tamil Nadu,SR
+BALI,Bhaili,Gujarat,WR
+BAMA,BIRAMBAD,Rajasthan,NCR
+BANE,BASNI,Rajasthan,NWR
+BANL,BHATANGLI,Maharashtra,?
+BAOL,BAOLI,Uttar Pradesh,NR
+BAR,BAR,Rajasthan,NWR
+BARD,DUVRI KALAN,Madhya Pradesh,WCR
+BARI,Bari,Rajasthan,NCR
+BARL,Baral,Uttar Pradesh,NR
+BARU,Baharu,West Bengal,ER
+BASA,Banosa,Maharashtra,CR
+BASN,BHAINSWAN,Haryana,NR
+BAT,Batala Junction,Punjab,NR
+BATL,BAIHATOLA,Madhya Pradesh,SECR
+BATS,Bhatsar,Gujarat,WR
+BAU,BURHANPUR,Madhya Pradesh,CR
+BAW,CHIK BANAVAR,Karnataka,SWR
+BAWA,Balwara,Rajasthan,NWR
+BAY,BELLARY JN,Karnataka,SWR
+BAYD,Beyad,Gujarat,WR
+BAZ,BARAN,Rajasthan,WCR
+BBA,BABRALA,Uttar Pradesh,NR
+BBAR,BARA,Madhya Pradesh,WCR
+BBC,Bhachhbar,Rajasthan,NWR
+BBE,BAGHI BARDIHA,Bihar,ECR
+BBGN,Barua Bamungaon,Assam,NFR
+BBHT,Barabar Halt,Bihar,?
+BBJ,Babaganj,Uttar Pradesh,NER
+BBLA,Bhyabla Halt,West Bengal,ER
+BBLK,B L DASPURI,Uttar Pradesh,NCR
+BBMN,BARI BRAHMAN,Jammu and Kashmir,NR
+BBN,Barbil,Odisha,SER
+BBT,Birati,West Bengal,ER
+BBV,BABHULGOAN,Maharashtra,CR
+BBW,BODARWAR,Uttar Pradesh,NER
+BBY,BHADROLI,Madhya Pradesh,NCR
+BCB,Bhowra Junction,Jharkhand,SER
+BCF,Bankapasi,West Bengal,ER
+BCHL,Bacheli,Chhattisgarh,ECoR
+BCHN,Bochasan Junction,Gujarat,WR
+BCHR,Bachar,Gujarat,WR
+BCM,Buranpudi,Bihar,ECR
+BCRD,Barchi Road,Madhya Pradesh,CR
+BCT,Mumbai Central,Maharashtra,WR
+BCU,BHUCHCHU,Punjab,NR
+BCY,VARANASI CITY,Uttar Pradesh,NER
+BDBA,Badabandha Road,Orissa,ECoR
+BDBG,Badhai Balamgarh Halt,Punjab,NR
+BDBP,BASUDEBPUR,Bihar,ER
+BDCR,Bhadrachalam Road,Andhra Pradesh,SCR
+BDDR,BADODAR,Gujarat,WR
+BDE,Bodeli,Gujarat,WR
+BDGP,BADANAGUPPE,Karnataka,SWR
+BDHA,BADHADA,Gujarat,WR
+BDHL,Badhal,Rajasthan,NWR
+BDHN,Bodhan,Andhra Pradesh,SCR
+BDHP,BHUDPUR,Uttar Pradesh,NR
+BDHT,Bardi Halt,Madhya Pradesh,SECR
+BDHY,BUDHI,Jammu and Kashmir,NR
+BDJ,VADAKARA,Kerala,SR
+BDKE,Bhadsivni,Maharashtra,CR
+BDKT,Badakhandita,Orissa,ECoR
+BDM,BADAMI,Karnataka,SWR
+BDMA,Budhma,Bihar,ECR
+BDME,Baidyanathdham Deoghar,Jharkhand,ER
+BDO,Bahalda Road,Orissa,SER
+BDPA,Badalpur Ph,West Bengal,?
+BDRL,BYADARAHALLI,Karnataka,SWR
+BDRN,Bhadran,Gujarat,WR
+BDSW,Budhsinghwala,Rajasthan,NWR
+BDT,BORDUBI ROAD,Assam,NFR
+BDTS,MUMBAI BANDRA TERMINUS,Maharashtra,WR
+BDU,BADNAPUR,Maharashtra,SCR
+BDV,BADANAVALU,Karnataka,SWR
+BDVT,Bhadravati,Karnataka,SWR
+BDW,BANDANWARA,Rajasthan,NWR
+BDWL,BIRADHWAL,Rajasthan,NWR
+BDWS,BADARWAS,Madhya Pradesh,WCR
+BDXT,BASAI DHANKOT,Haryana,NR
+BDXX,Bade Arapur,Chhattisgarh,ECoR
+BDYP,Bidyadharpur,West Bengal,ER
+BDZ,Badkulla,West Bengal,ER
+BEB,Beldanga,West Bengal,ER
+BED,Baseri,Uttar Pradesh,NCR
+BEDM,Bedham,Rajasthan,NCR
+BEE,Bebejia,Assam,NFR
+BEHR,BEOHARI,Madhya Pradesh,WCR
+BEHS,Bihar Sharif,Bihar,ECR
+BEJ,Beniganj,Uttar Pradesh,NR
+BELA,Bela,Bihar,ECR
+BELD,BELKHERA,Madhya Pradesh,WCR
+BEM,Budaun,Uttar Pradesh,NER
+BEML,BEML Nagar,Karnataka,SWR
+BENL,BENL,Karnataka,SWR
+BER,BEAWAR,Rajasthan,NWR
+BERO,BERO,West Bengal,SER
+BEU,Bisheshwarganj,Uttar Pradesh,NER
+BF,Bagetar,Assam,NFR
+BFD,BORHAT,Assam,NFR
+BFE,BAHAWAL BASI,Punjab,NR
+BFG,Bagthar,Uttar Pradesh,NCR
+BFJ,Bhoras Budrukh,Maharashtra,CR
+BFN,Bugana,Haryana,NR
+BFPA,Bhopatpur,Uttar Pradesh,NER
+BFR,BEKAL FORT,Kerala,SR
+BFT,Bhabta,West Bengal,ER
+BFV,BAHELIA BUZURG,Uttar Pradesh,NER
+BFX,BAGHI GHAUSPUR,Bihar,ECR
+BFY,BHESANA,Rajasthan,NWR
+BFZ,BHANDARTIKURI,West Bengal,ER
+BGA,BAGALIA,West Bengal,SER
+BGAE,BALAGARH,West Bengal,ER
+BGAN,Bangain,Uttar Pradesh,NER
+BGB,Budge Budge,West Bengal,ER
+BGD,Bara Gudah,Haryana,NWR
+BGDA,Bogada,Orissa,?
+BGG,BANTA RAGHUNATHGARH,Rajasthan,NWR
+BGHI,BAGAHAI ROAD,Madhya Pradesh,WCR
+BGHU,Borraguhallu,Andhra Pradesh,ECoR
+BGJT,Bagha Jatin,West Bengal,ER
+BGK,BAGALKOT,Karnataka,SWR
+BGKT,BHAGAT KI KOTHI,Rajasthan,NWR
+BGL,Bagula,West Bengal,ER
+BGLI,Bargolai,Assam,NFR
+BGM,BELGAUM,Karnataka,SWR
+BGMU,Bangarmau,Uttar Pradesh,NR
+BGNA,Balgona,West Bengal,ER
+BGO,BOGRI ROAD,West Bengal,SER
+BGPA,Bageshapura,Karnataka,SWR
+BGPL,Baghuapal,Orissa,ECoR
+BGPR,BHAGWANPURA,Rajasthan,NWR
+BGQ,BHONGAON,Uttar Pradesh,NCR
+BGR,Bhagdara,Maharashtra,CR
+BGRA,BAGHNAPARA,West Bengal,ER
+BGRD,Beliaghata Road,West Bengal,ER
+BGRM,Biggabas Ramsara,Rajasthan,NWR
+BGS,BEGU SARAI,Bihar,ECR
+BGTA,BAGRA TAWA,Madhya Pradesh,WCR
+BGU,BAIRGANIA,Bihar,ECR
+BGWD,BAGEWADI,Karnataka,SWR
+BGX,BAGRI SAJJANPUR,Rajasthan,NWR
+BGZ,BAHADURGARH,Haryana,NR
+BHAN,Bhoyani,Gujarat,WR
+BHAT,Bhatpura,Madhya Pradesh,NCR
+BHB,BADLA GHAT,Bihar,ECR
+BHBK,BODHADI BUJRUG,Maharashtra,SCR
+BHBR,Bathua Bazar,Uttar Pradesh,NER
+BHDR,Bhadri,Uttar Pradesh,NR
+BHET,BHESTAN,Gujarat,WR
+BHG,Bhaton Ki Gali,Rajasthan,NWR
+BHGH,Bhairgachhi,West Bengal,ER
+BHGJ,Bihariganj,Bihar,ECR
+BHGN,BHILGAON,Assam,NFR
+BHGP,Bhagirathpur,Uttar Pradesh,NER
+BHHT,Barhara,Bihar,?
+BHHZ,BEHTA HAZIPUR HALT,Uttar Pradesh,NR
+BHI,BAHERI,Uttar Pradesh,NER
+BHJ,Barhaj Bazar,Uttar Pradesh,NER
+BHJA,Bheja,Orissa,ECoR
+BHKA,Bahira Kalibari,West Bengal,ER
+BHKL,BHAKRAULI,Uttar Pradesh,NR
+BHL,BHILWARA,Rajasthan,NWR
+BHLA,BEHULA,West Bengal,ER
+BHLE,Barahat,Bihar,ER
+BHLI,BOHALI,Maharashtra,CR
+BHLK,Bhalki,Karnataka,SCR
+BHLP,BHULANPUR,Uttar Pradesh,NER
+BHM,Bahram,Punjab,NR
+BHNA,Bhayna,West Bengal,ER
+BHNS,Bhansi,Chhattisgarh,ECoR
+BHOJ,Bhoj Padra,Gujarat,WR
+BHPA,Bahrupiya Halt,West Bengal,ER
+BHRB,Bhairabi,Mizoram,?
+BHRJ,Becharji,Gujarat,WR
+BHRL,BHAROLI JUNCTION,Punjab,NR
+BHT,Bhattu,Haryana,NWR
+BHTA,BHATIYA,Gujarat,WR
+BHTL,BHATEL,Gujarat,WR
+BHTN,BHITONI,Madhya Pradesh,WCR
+BHU,BHANDU MOTIDAU,Gujarat,WR
+BHUJ,BHUJ,Gujarat,WR
+BHV,Bhoma,Madhya Pradesh,SECR
+BHWA,BECHHIWARA,Rajasthan,NWR
+BHWR,Bhitiharwa Ashram,Bihar,ECR
+BHX,BULLUANA,Punjab,NR
+BHY,BHAYAVADAR,Gujarat,WR
+BHZ,BIHARA,Assam,NFR
+BI,BARI SADRI,Rajasthan,NWR
+BIB,Birpur,Rajasthan,NCR
+BIC,Bichia,Uttar Pradesh,NER
+BID,BIDADI,Karnataka,SWR
+BIDR,Bidar,Karnataka,SCR
+BIF,BHAIRONPUR,Madhya Pradesh,WCR
+BIGA,Bigga,Rajasthan,NWR
+BIJ,Birnagar,West Bengal,ER
+BIJR,BIJOOR,Karnataka,KR
+BIK,BHIRA KHERI,Uttar Pradesh,NER
+BILA,Bheslana,Rajasthan,NWR
+BILK,Bilkha,Gujarat,WR
+BILP,Bhilpur,Gujarat,WR
+BIM,BILIMORA JN,Gujarat,WR
+BIML,Bhimal,Rajasthan,NWR
+BINR,Brij Nagar,Rajasthan,NCR
+BIP,BAHILPURWA,Uttar Pradesh,NCR
+BIPR,Bheempura,Rajasthan,NWR
+BIQ,BANSI PAHARPUR,Rajasthan,NCR
+BIR,Bir,Madhya Pradesh,WCR
+BIRD,BHIWANDI ROAD,Maharashtra,CR
+BIRL,Biraul,Bihar,ECR
+BISH,Bishengarh,Rajasthan,NWR
+BIV,Bamhani Banjur,Madhya Pradesh,SECR
+BIWK,BISALWAS KALAN,Rajasthan,WR
+BIX,BHIND,Madhya Pradesh,NCR
+BJ,BAHJOI,Uttar Pradesh,NR
+BJE,Bhojudih Junction,Jharkhand,SER
+BJK,BIJORA,Rajasthan,WCR
+BJLP,BARAI JALALPUR,Uttar Pradesh,NER
+BJMD,Bara Jamda,Jharkhand,SER
+BJMR,BAIJNATH MANDIR,Himachal Pradesh,NR
+BJN,Bejnal,Rajasthan,NWR
+BJNR,BIJAINAGAR,Rajasthan,NWR
+BJO,BIJNOR,Uttar Pradesh,NR
+BJP,BIJAPUR,Karnataka,SWR
+BJPL,BAIJNATH PAPROLA,Himachal Pradesh,NR
+BJPR,Bijaipur Road,Madhya Pradesh,NCR
+BJRI,BIJURI,Madhya Pradesh,SECR
+BJUD,BAJUD,Gujarat,WR
+BJV,Bijauria,Uttar Pradesh,NER
+BJWS,Bojawas,Haryana,NWR
+BJY,Bangalbaree,West Bengal,NFR
+BK,Bakra Road,Rajasthan,NWR
+BKC,BHIKAMKOR,Rajasthan,NWR
+BKD,Bhankoda,Gujarat,WR
+BKDE,BUDHAKHERA,Haryana,NR
+BKF,Bhikhna Thori,Bihar,ECR
+BKH,BANKHEDI,Madhya Pradesh,WCR
+BKJ,BARKUR,Karnataka,KR
+BKKA,Bhukarka,Rajasthan,NWR
+BKL,BONA KALU,Andhra Pradesh,SCR
+BKNG,BHAKTI NAGAR,Gujarat,WR
+BKS,Balikotia,Assam,NFR
+BKT,BAKSHI KA TALAB,Uttar Pradesh,NER
+BKU,BHIKNUR,Andhra Pradesh,SCR
+BKWA,BAKAYANWALA,Rajasthan,NR
+BL,VALSAD,Gujarat,WR
+BLA,BAJALTA,Jammu and Kashmir,NR
+BLAX,BARLAI,Madhya Pradesh,WR
+BLC,BOLDA,Maharashtra,SCR
+BLD,BHILAD,Gujarat,WR
+BLDI,BHILDI,Gujarat,WR
+BLDK,Balauda Takun,Madhya Pradesh,WR
+BLDL,BALLE-DA-PIR-LA,Himachal Pradesh,NR
+BLGA,Belagula,Karnataka,SWR
+BLKR,BALLEKERE HALT,Karnataka,SWR
+BLL,BANTANAHAL,Andhra Pradesh,SCR
+BLLI,BALLI,Goa,KR
+BLMR,Bhalukmara,Assam,NFR
+BLND,Bolinna Doaba,Punjab,NR
+BLNK,BELANKI,Maharashtra,CR
+BLO,BHULON,Rajasthan,WCR
+BLP,Balrampur,Uttar Pradesh,NER
+BLPR,Badulipar,Assam,NFR
+BLQR,BILASPUR ROAD,Uttar Pradesh,NER
+BLR,BALGANUR,Karnataka,SWR
+BLRD,BALA ROAD,Gujarat,WR
+BLRR,Belandur Road,Karnataka,SWR
+BLSA,BOLSA,Maharashtra,SCR
+BLSD,Balsamand,Rajasthan,NWR
+BLT,BALOTRA JN,Rajasthan,NWR
+BLTR,BELTHARA ROAD,Uttar Pradesh,NER
+BLWD,BOLWAD,Maharashtra,CR
+BLWR,BILESHWAR,Gujarat,WR
+BLZ,BUDHLADA,Punjab,NR
+BMA,BAGMAR,Madhya Pradesh,CR
+BMBE,BIMBARI,Maharashtra,SCR
+BMC,Bhimalgondi,Madhya Pradesh,SECR
+BMDI,Brahmanwada,Gujarat,WR
+BME,BARMER,Rajasthan,NWR
+BMF,BASMAT,Maharashtra,SCR
+BMGA,BHIMGARA,West Bengal,ER
+BMGR,Bamangram,West Bengal,NFR
+BMHR,BAMANHERI,Uttar Pradesh,NR
+BMJ,Bridgemanganj,Uttar Pradesh,NER
+BMK,BIRANG KHERA,Punjab,NWR
+BMKI,BAPUDHAM MOTIHARI,Bihar,ECR
+BMLL,Bamla,Haryana,NWR
+BMN,BHIMANA,Rajasthan,NWR
+BMNI,BAMANI,Maharashtra,CR
+BMO,BOLARUM,Andhra Pradesh,SCR
+BMP,Bramhapuri,Maharashtra,SECR
+BMPL,BRAHMANPALLI,Andhra Pradesh,SCR
+BMPR,Badampahar,Orissa,SER
+BMQ,BHIMARLAI,Rajasthan,NWR
+BMR,BIKRAMPUR,Madhya Pradesh,WCR
+BMSN,Bamsin,Rajasthan,NWR
+BMSR,Bhimasar,Gujarat,WR
+BMW,Bamhni,Maharashtra,SECR
+BMY,Bamiana,Uttar Pradesh,NER
+BMZ,Bamour Gaon,Madhya Pradesh,NCR
+BNA,BANNI KOPPA,Karnataka,SWR
+BNC,BANGALORE CANT,Karnataka,SWR
+BNCE,BANGALORE EAST,Karnataka,SWR
+BNDA,BANDA JN,Uttar Pradesh,NCR
+BNDI,Barundini,Rajasthan,WCR
+BNE,BOHANI,Madhya Pradesh,WCR
+BNG,Barnagar,Madhya Pradesh,WR
+BNGL,BHANGALA,Punjab,NR
+BNH,BHIMNATH,Gujarat,WR
+BNHL,Bellenahalli,Karnataka,SWR
+BNHR,Banbihari Gwalipur,Orissa,ECoR
+BNJL,BINJHOL HALT,Haryana,NR
+BNK,BANASANKARAI HA,Karnataka,SWR
+BNKA,Bankim Nagar,West Bengal,ER
+BNKH,BHAIRANAYAKANAH,Karnataka,SWR
+BNKI,Banmankhi Junction,Bihar,ECR
+BNKJ,BANKE GANJ,Uttar Pradesh,NER
+BNL,BEVINAHALU,Andhra Pradesh,SCR
+BNN,BARNALA,Punjab,NR
+BNP,BHANAPUR,Karnataka,SWR
+BNQ,BANARHAT,West Bengal,NFR
+BNQL,BHANKALA HALT,Uttar Pradesh,NR
+BNS,BANAS,Rajasthan,NWR
+BNSA,Banbasa,Uttarakhand,NER
+BNSP,BANSAPAHAR,Uttar Pradesh,WCR
+BNSR,BHAGWANSAR,Rajasthan,NWR
+BNTH,BANDHNATH,Gujarat,WR
+BNTL,Bantawala,Karnataka,SWR
+BNV,BINNAGURI,West Bengal,NFR
+BNVD,BHANVAD,Gujarat,WR
+BNW,Bhiwani,Haryana,NWR
+BNWC,Bhiwani City,Haryana,NWR
+BNY,Barhni,Uttar Pradesh,NER
+BO,Borsad,Gujarat,WR
+BOF,Barog,Himachal Pradesh,NR
+BOJ,BHOJO,Assam,NFR
+BOKE,BHOKE,Maharashtra,KR
+BOKO,BOKO,Assam,NFR
+BOKR,BHOKAR,Maharashtra,SCR
+BOM,BOMADRA,Rajasthan,NWR
+BOMN,Bommagundanakere,Karnataka,SWR
+BON,BHONRA,Rajasthan,WCR
+BOR,BOISAR,Maharashtra,WR
+BOTI,Baori Thikria,Rajasthan,NWR
+BOTR,Bhavdhari,Haryana,NWR
+BOV,Bhatgaon,Chhattisgarh,SECR
+BOX,Bhojasar,Rajasthan,NWR
+BOZ,BOLARUM BAZAR,Andhra Pradesh,SCR
+BPAH,Benipur Halt,Bihar,ECR
+BPB,BADARPUR JN,Assam,NFR
+BPC,Berhampore Court,West Bengal,ER
+BPD,Bahadurpur,West Bengal,ER
+BPF,BANAPURA,Madhya Pradesh,WCR
+BPG,BADURPUR GHAT,Assam,NFR
+BPKA,BHOPALKA,Gujarat,WR
+BPM,BAGPAT ROAD,Uttar Pradesh,NR
+BPN,Banpur,West Bengal,ER
+BPO,Baripada,Orissa,SER
+BPR,BHOJIPURA JN,Uttar Pradesh,NER
+BPRA,BARIPURA,Uttar Pradesh,NCR
+BPRH,Balpur Halt,Chhattisgarh,SECR
+BPRS,BHOGPUR SIRWAL,Punjab,NR
+BPZ,BAZPUR,Uttarakhand,NER
+BQA,BANKURA,West Bengal,SER
+BQF,BARAHMUAFI,Uttar Pradesh,WCR
+BQG,Bhagwangola,West Bengal,ER
+BQH,Bhanohad Punjab,Punjab,NR
+BQM,Barelipur,Madhya Pradesh,CR
+BQN,BAGRI NAGAR,Rajasthan,NWR
+BQP,Bighapur,Uttar Pradesh,NR
+BQU,Bhattiprolu,Andhra Pradesh,SCR
+BQY,BELERHAT,West Bengal,ER
+BQZ,BALLALPUR,West Bengal,ER
+BR,BANDH BARETA,Rajasthan,NCR
+BRAM,BALARAMAPURAM,Kerala,SR
+BRBL,Birahalli,Karnataka,SWR
+BRDB,Barda,West Bengal,SER
+BRDT,BERIA DAULAT,Uttarakhand,NER
+BRDV,Baradev,Uttar Pradesh,NR
+BRG,BARGARH,Uttar Pradesh,NCR
+BRGM,Baraigram Junction,Assam,NFR
+BRGT,BHERAGHAT,Madhya Pradesh,WCR
+BRGW,BARGAWAN,Madhya Pradesh,WCR
+BRH,BAIKUNTHPUR RD,Chhattisgarh,SECR
+BRHL,BARYAL HIMACHAL,Himachal Pradesh,NR
+BRHU,BARAHU,Assam,NFR
+BRI,BHIRINGI,Madhya Pradesh,WCR
+BRJ,Brace Bridge,West Bengal,ER
+BRK,Bahraich,Uttar Pradesh,NER
+BRKH,Bisapur Kalan Halt,Madhya Pradesh,SECR
+BRLA,BRAYLA CHAURASI,Madhya Pradesh,WR
+BRLF,BAR LANGFER S,Assam,NFR
+BRLI,Barauli,Uttar Pradesh,NCR
+BRLY,BIROLIYA,Rajasthan,NWR
+BRMP,Biramitrapur,Orissa,SER
+BRMR,BHARMAR,Himachal Pradesh,NR
+BRMT,Baramati,Maharashtra,CR
+BRMX,Barmi,Uttar Pradesh,NR
+BRND,BORIDAND,Madhya Pradesh,SECR
+BRNR,BARUANAGAR,Assam,NFR
+BRP,Baruipur Junction,West Bengal,ER
+BRPK,Bisharpara Kodaliya,West Bengal,ER
+BRPM,Baripur Mandala,Gujarat,WR
+BRQ,BAGRAKOT,West Bengal,NFR
+BRRD,BORDI ROAD,Gujarat,WR
+BRSQ,BRAR SQUARE,Delhi NCT,NR
+BRTL,Bharthali,Gujarat,WR
+BRU,BHAIROGANJ,Bihar,ECR
+BRUD,BARUD,Madhya Pradesh,WCR
+BRVR,Borvihir,Maharashtra,CR
+BRW,Bariwala,Punjab,NR
+BRY,BAREILLY,Uttar Pradesh,NER
+BRZ,BARETA,Punjab,NR
+BS,Banisar,Rajasthan,NWR
+BSAE,BANSH BARIA,West Bengal,ER
+BSC,Bulandshahr,Uttar Pradesh,NR
+BSCK,BASUCHAK,Uttar Pradesh,NER
+BSD,Basuldanga,West Bengal,ER
+BSDA,BANIYA SANDA DHORA,Rajasthan,NWR
+BSDL,BHARSENDI,Madhya Pradesh,WCR
+BSDR,Bansadhara Halt,Andhra Pradesh,ECoR
+BSGR,Bhagsar,Punjab,NR
+BSHT,Basirhat,West Bengal,ER
+BSI,BASBARI,Assam,NFR
+BSJ,Bhupalsagar,Rajasthan,NWR
+BSKH,Basukinath,Jharkhand,ER
+BSKN,Bhesana Manknaj,Gujarat,WR
+BSKR,BASI KIRATPUR,Uttar Pradesh,NR
+BSLA,Bhasila,West Bengal,ER
+BSN,BANASANDRA,Karnataka,SWR
+BSPH,BISHANPUR HARYANA,Haryana,NR
+BSPR,BISHRAMPUR,Chhattisgarh,SECR
+BSPX,Banspani,Orissa,SER
+BSQ,BARSI TAKLI,Maharashtra,SCR
+BSR,VASAI ROAD,Maharashtra,WR
+BSRX,BAGEVADI RD,Karnataka,SWR
+BSS,BAHADUR SINGH WALA,Punjab,NR
+BSSL,Basi Beriasal,Rajasthan,WCR
+BSTP,Basantapur,Orissa,ECoR
+BSUR,Bisalpur,Uttar Pradesh,NER
+BSW,Baneswar,West Bengal,NFR
+BSWA,Baiswara,Uttar Pradesh,NR
+BSX,BASAR,Andhra Pradesh,SCR
+BSY,BARSATHI,Uttar Pradesh,NR
+BSZ,Bharwa Sumerpur,Uttar Pradesh,NCR
+BT,Barasat,West Bengal,ER
+BTC,Balaghat Junction,Madhya Pradesh,SECR
+BTD,BOTAD JN,Gujarat,WR
+BTDR,Batadrowa Road,Assam,NFR
+BTG,BASHARATGANJ,Uttar Pradesh,NR
+BTGH,Bettadnagenhali,Karnataka,SWR
+BTH,BETTIAH,Bihar,ECR
+BTI,BHATINDA JN,Punjab,NR
+BTIC,BHATINDA CANTT,Punjab,NR
+BTJ,BISHNATHGANJ,Uttar Pradesh,NR
+BTJL,BHATKAL,Karnataka,KR
+BTKB,Bathna Krittibas Halt,West Bengal,ER
+BTKD,BHARATKUND,Uttar Pradesh,NR
+BTKL,Bhatkal,Karnataka,KR
+BTKP,BHARAT KUP,Uttar Pradesh,NCR
+BTM,Battulapuram,Andhra Pradesh,SCR
+BTPD,Bethampurdi,Andhra Pradesh,SCR
+BTPG,Betheria Ghola,West Bengal,ER
+BTQ,Betnoti,Orissa,SER
+BTRI,Bitrol,Uttar Pradesh,NER
+BTU,BARAUT,Uttar Pradesh,NR
+BTW,BARSI TOWN,Maharashtra,CR
+BTX,BELA TAL,Uttar Pradesh,NCR
+BTY,Bethuadahari,West Bengal,ER
+BTZ,BALIMARA,Assam,NFR
+BU,BASWA,Haryana,NWR
+BUB,Bissau,Rajasthan,NWR
+BUBT,BURAHA BHARTHA,Uttar Pradesh,NCR
+BUDI,Bundi,Rajasthan,WCR
+BUF,Bimlagarh Junction,Orissa,SER
+BUG,BAGAHA,Bihar,ECR
+BUGL,Buglanwali,Rajasthan,NWR
+BUQ,Bargi,Madhya Pradesh,SECR
+BURN,BURNPUR,West Bengal,SER
+BUS,BADAUSA,Uttar Pradesh,NCR
+BUT,BAYTU,Rajasthan,NWR
+BUTA,BHADUTALA,West Bengal,SER
+BUU,BHADANPUR,Madhya Pradesh,WCR
+BVC,BHAVNAGAR TERMINUS,Gujarat,WR
+BVI,BORIVALI,Maharashtra,WR
+BVNR,BHAVANI NAGAR,Maharashtra,CR
+BVP,BHAVANAGAR PARA,Gujarat,WR
+BVQ,BHILAVDI,Maharashtra,CR
+BVR,BANAVAR,Karnataka,SWR
+BVRM,Bhimavaram Junction,Andhra Pradesh,SCR
+BVRT,BHIMAVARAM TOWN,Andhra Pradesh,SCR
+BVW,Bahminiwala,Punjab,NR
+BWA,BHINWALIYA,Rajasthan,NWR
+BWB,BAGWALI,Punjab,NWR
+BWC,Banwali,Rajasthan,NWR
+BWF,BUTEWALA,Punjab,NR
+BWK,Bawani Khera,Haryana,NWR
+BWL,BAWAL,Haryana,NWR
+BWP,Bhawanipur Kalan,Uttar Pradesh,NER
+BWPL,Balwant Pura Chelasi,Rajasthan,NWR
+BWR,BARWA SAGAR,Uttar Pradesh,NCR
+BWSN,BIJWASAN,Delhi NCT,NR
+BWV,Bhiwapur,Maharashtra,SECR
+BWW,Barwaha,Madhya Pradesh,WR
+BWX,BAHMAN DIWANA,Punjab,NR
+BWZ,Baddowal,Punjab,NR
+BXA,Balod,Chhattisgarh,SECR
+BXB,Banga,Punjab,NR
+BXC,Barwala,Haryana,NR
+BXF,Barsuan,Odisha,SER
+BXG,Bhanga,Assam,NFR
+BXJ,BOKAJAN,Assam,NFR
+BXK,BANDARKHAL,Assam,NFR
+BXL,BHEDUASOL,West Bengal,SER
+BXLL,BILLI,Uttar Pradesh,ECR
+BXM,BELRAYAN,Uttar Pradesh,NER
+BXN,BAYANA JN,Rajasthan,WCR
+BXP,BARPATHAR,Assam,NFR
+BXT,Bamanhat,West Bengal,NFR
+BXY,Bordhal,Madhya Pradesh,CR
+BY,BYCULLA,Maharashtra,CR
+BYC,BELLARY CANT,Karnataka,SWR
+BYD,BYADGI,Karnataka,SWR
+BYH,BHITI,Uttar Pradesh,NER
+BYHA,BARYA RAM,Uttar Pradesh,NR
+BYNR,MOOKAMBIKA ROAD,Karnataka,KR
+BYP,Baijnathpur,Bihar,ECR
+BYR,BHAYANDAR,Maharashtra,WR
+BYSA,Basulyasutahata,West Bengal,SER
+BZ,BHARUR,Punjab,NR
+BZG,Bilga,Punjab,NR
+BZGT,Bazurghat,Assam,NFR
+BZLE,BAZARSAU,West Bengal,ER
+BZO,BARSOLA,Haryana,NR
+CAA,CHAKIA,Bihar,ECR
+CAER,CHHANERA,Madhya Pradesh,WCR
+CAF,Chanda Fort,Maharashtra,SECR
+CAG,CHHABRA GUGOR,Rajasthan,WCR
+CAI,CHANPATIA,Bihar,ECR
+CAMU,CHAMUA,Bihar,ECR
+CAN,KANNUR,Kerala,SR
+CAPE,KANYAKUMARI,Tamil Nadu,SR
+CBG,Charbhuja Road,Rajasthan,NWR
+CBN,CHIT BARAGAON,Uttar Pradesh,NER
+CBP,Chik Ballapur,Karnataka,SWR
+CBSA,Chaibasa,Jharkhand,SER
+CBU,Chinna Babu Samudram,Tamil Nadu,SR
+CBX,CHAND BHAN,Punjab,NR
+CBZ,Churaibari,Tripura,NFR
+CCI,Chinnekuntapali,Andhra Pradesh,SCR
+CCP,Chhuchhapura Junction,Gujarat,WR
+CCT,KAKINADA TOWN,Andhra Pradesh,SCR
+CDA,CHUDA,Gujarat,WR
+CDD,Chandod,Gujarat,WR
+CDG,CHANDIGARH,Chandigarh,NR
+CDGR,CHANDRAKONA RD,West Bengal,SER
+CDH,Chakdaha,West Bengal,ER
+CDI,CHANDNI,Madhya Pradesh,CR
+CDK,CHANDKHERA ROAD,Gujarat,WR
+CDLD,Chandlodiya,Gujarat,WR
+CDM,CHIDAMBARAM,Tamil Nadu,SR
+CDMA,Chandeshwarsthan,Bihar,ECR
+CDQ,CHADOTAR,Gujarat,WR
+CDRA,CHANDERA,Kerala,SR
+CDS,CHANDISAR,Gujarat,WR
+CDSL,CHANDRESAL,Rajasthan,WCR
+CFG,CHAKITING,Assam,NFR
+CG,Canning,West Bengal,ER
+CGF,CHARALI,Assam,NFR
+CGH,CHOLANG,Punjab,NR
+CGHD,CHINNADAGUDI,Karnataka,SWR
+CGKP,CHANDAGIRIKOPAL,Karnataka,SWR
+CGKR,CHANDAGIRIKOPAL,Karnataka,?
+CGO,CHHIDGAON,Madhya Pradesh,WCR
+CGON,CHAYGAON,Assam,NFR
+CGX,Chargola,Assam,NFR
+CH,CHANDAUSI JN,Uttar Pradesh,NR
+CHB,CHABUA,Assam,NFR
+CHBN,Chandkhira Bagn,Assam,NFR
+CHBR,CHAURE BAZAR,Uttar Pradesh,NR
+CHG,MUMBAI CHINCHPOKLI,Maharashtra,CR
+CHHU,Chhanva,Orissa,SER
+CHI,CHIPLUN,Maharashtra,KR
+CHKB,CHAKKI BANK,Punjab,NR
+CHKE,Challakere,Karnataka,SWR
+CHN,Chhina,Punjab,NR
+CHNR,CHHAN ARORIAN,Jammu and Kashmir,NR
+CHP,CHHAPI,Gujarat,WR
+CHPD,CHEPPAD HALT,Kerala,SR
+CHRA,CHHARRA,West Bengal,SER
+CHRG,CHORGI,Karnataka,SWR
+CHRM,Chirmiri,Chhattisgarh,SECR
+CHRU,CHAMRUA,Uttarakhand,NER
+CHT,Champahati,West Bengal,ER
+CHTT,Chitta Halt,Uttar Pradesh,NCR
+CHU,Champion,Karnataka,SWR
+CHV,CHARVATTUR,Kerala,SR
+CHWT,Chhaprawat,Uttar Pradesh,NR
+CIA,CHHEHARTA,Punjab,NR
+CID,Chiraidongri,Madhya Pradesh,SECR
+CIH,Chilhia,Uttar Pradesh,NER
+CIO,Chikhli Road,Gujarat,WR
+CIV,Chinnaravuru,Andhra Pradesh,SCR
+CJ,KANCHIPURAM,Tamil Nadu,SR
+CJA,CHONGAJAN,Assam,NFR
+CJE,KANCHIPURAM EAST,Tamil Nadu,SR
+CJL,CHAJLI,Punjab,NR
+CJN,CHHATNA,West Bengal,SER
+CJQ,Champajharam,Orissa,SER
+CJR,CHAMARAJ,Gujarat,WR
+CJS,CHARAMULA KUSUM,Chhattisgarh,ECoR
+CJW,CHAJAWA,Rajasthan,WCR
+CKA,Chak Pakhhewala,Punjab,NR
+CKD,Charkhi Dadri,Haryana,NWR
+CKDL,CHAKDAYALA,Jammu and Kashmir,NR
+CKE,CHOKI SORATH,Gujarat,WR
+CKH,Chakand,Bihar,ECR
+CKK,Chakarpur,Uttarakhand,NER
+CKKN,CHAK KALAN,Punjab,NR
+CKLA,Chak Banwala,Punjab,NR
+CKM,Chauki Man,Punjab,NR
+CKN,CHINTA KANI,Andhra Pradesh,SCR
+CKR,CHIKODI ROAD,Karnataka,SWR
+CKSR,Chak Safaura Halt,Uttar Pradesh,NER
+CKTD,CHITRAKUTDHAM KARWI,Uttar Pradesh,NCR
+CKV,CHERUKUVADA,Andhra Pradesh,SCR
+CKVD,Chikkandawadi,Karnataka,SWR
+CKW,CHALKHOA,Assam,NFR
+CKX,Chakur,Maharashtra,SCR
+CKYD,CHAKRA ROAD,Uttar Pradesh,NER
+CLC,Chalala,Gujarat,WR
+CLD,CHALSA JN,West Bengal,NFR
+CLDR,Chilikidara,Orissa,ECoR
+CLE,CHINTALPALLI,Andhra Pradesh,SCR
+CLI,CHALGERI,Karnataka,SWR
+CLN,KOLLIDAM,Tamil Nadu,SR
+CLR,CASTLE ROCK,Karnataka,SWR
+CLT,KOZHIKODE,Kerala,SR
+CLU,Chilakalapudi,Andhra Pradesh,SCR
+CLW,Chilwariya,Uttar Pradesh,NER
+CM,Campierganj,Uttar Pradesh,NER
+CMA,Cinnamara,Assam,NFR
+CMC,CHEMANCHERI,Kerala,SR
+CMDP,Chimidipalli,Andhra Pradesh,ECoR
+CMJ,CHAMARAJAPURAM,Karnataka,SWR
+CMK,Chamak,Maharashtra,CR
+CMMG,CHAMUNDA MARG,Himachal Pradesh,NR
+CMNR,CHAMARAJANAGAR,Karnataka,SWR
+CMW,Chima Pahad,Andhra Pradesh,SCR
+CNA,CHANDERIYA,Rajasthan,WR
+CNC,CHINCHLI,Karnataka,SWR
+CNDM,Chandi Mandir,Chandigarh,NR
+CNE,CHANDRANATHPUR,Assam,NFR
+CNHL,CHINK HILL,Maharashtra,CR
+CNKP,CHANAKYAPURI,Delhi NCT,NR
+CNL,CHANDAWAL,Rajasthan,NWR
+CNN,Chintaman Ganes,Madhya Pradesh,WR
+CNO,CANCONA,Goa,KR
+CNPI,Chandanpahari,Jharkhand,ER
+CNR,CHANDAR,Goa,SWR
+COA,Kakinada Port,Andhra Pradesh,SCR
+COB,Cooch Behar,West Bengal,NFR
+COD,Chhota Gudha,Rajasthan,NWR
+COE,CHITROD,Gujarat,WR
+COL,Coromandel,Karnataka,SWR
+COM,Chomun Samod,Rajasthan,NWR
+COO,CHHOTI ODAI,Rajasthan,WCR
+COR,CHITTAURGARH,Rajasthan,WR
+CPE,Chandiposi,Orissa,SER
+CPJ,KAPTANGANJ JN,Uttar Pradesh,NER
+CPK,CHAPARMUKH JN,Assam,NFR
+CPLE,CHINPAI,West Bengal,ER
+CPS,CHANDPUR SIAU HALT,Uttar Pradesh,NR
+CPT,CHANNAPATNA,Karnataka,SWR
+CPU,CHOPAN,Uttar Pradesh,ECR
+CQA,Cherukara,Kerala,SR
+CQL,CHIRAKKAL,Kerala,SR
+CQR,Champapukur,West Bengal,ER
+CQS,CAPPER QUARRY,Tamil Nadu,SR
+CRC,CHARKHARI ROAD,Uttar Pradesh,NCR
+CRD,MUMBAI CURREY ROAD,Maharashtra,CR
+CRE,Charghat Piparia,Madhya Pradesh,SECR
+CRG,CHURAMAN NAGRI,Rajasthan,WCR
+CRK,CHARKHERA,Madhya Pradesh,WCR
+CRKR,CHAURAKHERI,Rajasthan,WCR
+CRL,Choral,Madhya Pradesh,WR
+CRLM,Carmelaram,Karnataka,SWR
+CRN,Charegaon,Madhya Pradesh,SECR
+CRND,Choranda Junction,Gujarat,WR
+CRQ,Charpokhari Halt,Bihar,ECR
+CRU,CHUDAWA,Maharashtra,SCR
+CRW,Charaud,Haryana,NWR
+CRWA,Chirawa,Rajasthan,NWR
+CRX,CARRON,West Bengal,NFR
+CS,KANNUR SOUTH,Kerala,SR
+CSDR,CHANNASANDRA,Karnataka,SWR
+CSM,CANSAULIM,Goa,SWR
+CSMA,Chanasma Junction,Gujarat,WR
+CSR,CHAK SIKANDAR,Bihar,ECR
+CSTM,MUMBAI CST,Maharashtra,CR
+CSZ,Cossimbazar,West Bengal,ER
+CTA,Chitradurg,Karnataka,SWR
+CTD,Chhota Udepur,Gujarat,WR
+CTH,CHIKALTHANA,Maharashtra,SCR
+CTHR,CHITAHRA,Madhya Pradesh,WCR
+CTHT,CHATAR HALT,Bihar,ECR
+CTJ,CHHATAINI,Madhya Pradesh,WCR
+CTKT,Choti Khatu,Rajasthan,NWR
+CTL,Chital,Gujarat,WR
+CTND,Chettinad,Tamil Nadu,SR
+CTPE,Chandanattop Halt,Kerala,SR
+CTRD,Chitrawad,Gujarat,WR
+CTRL,CHHATRAL,Gujarat,WR
+CTS,CHATTRIPUT,Orissa,ECoR
+CTT,CHITRASANI,Gujarat,NWR
+CTTP,CHITRAPUR HALT,Karnataka,KR
+CTW,Chhintanwala,Punjab,NR
+CTZ,CHAUNTRA BHATERH,Himachal Pradesh,NR
+CUD,TIRUPPAPPULIYUR,Tamil Nadu,SR
+CUK,CHURK,Uttar Pradesh,NCR
+CUPJ,CUDDALORE PORT,Tamil Nadu,SR
+CUR,Churu,Rajasthan,NWR
+CVB,CAVALRY BARRCKS,Andhra Pradesh,SCR
+CVD,CHAVADIPALAIYAM,Tamil Nadu,SR
+CVP,KOVILPATTI,Tamil Nadu,SR
+CVR,CHORVAD ROAD,Gujarat,WR
+CVV,CHERUVU MADHAVARAM,Andhra Pradesh,SCR
+CWA,Chhindwara Junction,Madhya Pradesh,SECR
+CWI,CHONDI,Maharashtra,SCR
+CWLE,CHOWRIGACHA,West Bengal,ER
+CWN,Charawan,Punjab,NR
+CX,CHANOL,Gujarat,WR
+CXA,Chandsara,Uttar Pradesh,NR
+D,Deula,West Bengal,ER
+DAB,DHARMABAD,Maharashtra,SCR
+DABN,DHABAN,Rajasthan,NWR
+DAC,DAHINSARA JN,Gujarat,WR
+DAD,DEVARGUDDA,Karnataka,SWR
+DAG,DHANG,Bihar,ECR
+DAJ,DUROJI,Karnataka,SWR
+DARI,Dhari Junction,Gujarat,WR
+DAS,DHASA JN,Gujarat,WR
+DAU,Dagru,Punjab,NR
+DAV,DEVALGAON AVCHAR,Maharashtra,SCR
+DAVC,Jalalabad DAV College,Punjab,NR
+DAVJ,D.A.V.C.H. JALANDHAR,Punjab,NR
+DAVM,DHANUVACHAPURAM,Kerala,SR
+DB,Dabhoi Junction,Gujarat,WR
+DBB,DHUBRI,Assam,NFR
+DBD,DEOBAND,Uttar Pradesh,NR
+DBF,Dabpal,Chhattisgarh,?
+DBI,DABLI RATHAN,Rajasthan,NWR
+DBKA,Dabka,Madhya Pradesh,SCR
+DBL,DODBELE,Karnataka,SWR
+DBLA,Dabla,Rajasthan,NWR
+DBM,DABOLIM,Goa,SWR
+DBN,Dhablan,Punjab,NR
+DBNR,Dibnapur,Uttar Pradesh,NER
+DBO,DABHODA,Gujarat,WR
+DBR,DABHAURA,Uttar Pradesh,NCR
+DBRG,DIBRUGARH,Assam,NFR
+DBRT,DIBRUGARH TOWN,Assam,NFR
+DBS,DOBBSPET,Karnataka,SWR
+DBSI,DAYA BASTI,Delhi NCT,NR
+DBT,Dakshin Barasat,West Bengal,ER
+DBV,DABILPUR,Andhra Pradesh,SCR
+DBY,Digboi,Assam,NFR
+DBZ,Dhing Bazar,Assam,NFR
+DCA,DAMCHARA,Assam,NFR
+DCK,DHANDHUKA,Gujarat,WR
+DCU,Damalcheruvu,Andhra Pradesh,SCR
+DDC,Dum Dum Cantt.,West Bengal,ER
+DDCE,DUNDI,Madhya Pradesh,WCR
+DDD,DHONDHA DIH,Uttar Pradesh,NER
+DDK,Dhindsa,Punjab,NR
+DDM,DAM DIM,West Bengal,NFR
+DDN,DEHRADUN,Uttarakhand,NR
+DDNA,Dudhaunda,Uttar Pradesh,NER
+DDNI,DUDHNOI,Assam,NFR
+DDR,MUMBAI DADAR WEST,Maharashtra,WR
+DDW,DUDWA,Uttar Pradesh,NER
+DDY,DUDWINDI,Punjab,NR
+DEA,Diara,West Bengal,ER
+DEB,Debagram,West Bengal,ER
+DEC,DELHI CANTT,Delhi NCT,NR
+DEE,DELHI SARAI ROHILLA,Delhi NCT,NR
+DEEG,Deeg,Rajasthan,NCR
+DEO,DEOKALI,Uttar Pradesh,NER
+DEOR,DIYODAR,Gujarat,WR
+DEP,Depalsar,Rajasthan,NWR
+DES,DESARI,Bihar,ECR
+DEU,Devsana,Gujarat,WR
+DEV,DEVARAYI,Karnataka,SWR
+DEW,Dewalgaon,Maharashtra,SECR
+DEWA,Dewa,Gujarat,WR
+DGBZ,Dongri Buzurg,Maharashtra,SECR
+DGHA,Digha Flag Station,West Bengal,?
+DGHR,Deoghar,Jharkhand,ER
+DGI,DUNGRI,Gujarat,WR
+DGJ,DUNGAR JN,Gujarat,WR
+DGLE,DHULIAN GANGA,West Bengal,ER
+DGN,DONGARGAON,Madhya Pradesh,CR
+DGNR,Durganagar,West Bengal,ER
+DGPP,DHENGLI PP GOAN,Maharashtra,SCR
+DGQ,Dugdol,Gujarat,NWR
+DGT,Dhulghat,Maharashtra,SCR
+DGU,DIGARU,Assam,NFR
+DGW,DHIGAWARA,Rajasthan,NWR
+DGX,Dagaon,Assam,NFR
+DH,Diamond Harbour,West Bengal,ER
+DHAE,DAINHAT,West Bengal,ER
+DHCA,Dhaca Cantt.,Bangladesh,?
+DHE,Dodhi,Uttar Pradesh,NER
+DHH,Dinhata,West Bengal,NFR
+DHI,Dhule,Maharashtra,CR
+DHJ,DHINOJ,Gujarat,WR
+DHK,Dhakuria,West Bengal,ER
+DHL,Devanhalli,Karnataka,SWR
+DHLI,Dethli,Gujarat,WR
+DHNA,Dhachna,Bihar,NFR
+DHNR,DHANORA DECCAN,Maharashtra,SCR
+DHP,DICHPALLI,Andhra Pradesh,SCR
+DHPD,DHAPARA DHAM,West Bengal,ER
+DHPR,DAPPAR,Punjab,NR
+DHR,DHARNAODA,Rajasthan,WCR
+DHRJ,DHIRGANJ,Uttar Pradesh,NR
+DHRN,DHURANA,Haryana,NR
+DHRR,DHIRERA,Rajasthan,NWR
+DHRY,DHALPUKHURI,Assam,NFR
+DHT,DHAMARA GHAT,Bihar,ECR
+DHU,Dhubulia,West Bengal,ER
+DHW,Dhariwal,Punjab,NR
+DHY,DHARODI,Haryana,NR
+DIA,Didwana,Rajasthan,NWR
+DIB,DIBAI,Uttar Pradesh,NR
+DIBL,Dholi Bhal,Gujarat,WR
+DIC,DAHISAR,Maharashtra,WR
+DING,Ding,Haryana,NWR
+DIR,DHANAPUR ORISSA,Orissa,ECoR
+DISA,DISA,Gujarat,WR
+DIU,Dhing,Assam,NFR
+DJ,Darjeeling,West Bengal,NFR
+DJA,DAOTUHAJA,Assam,NFR
+DJG,DULIAJAN,Assam,NFR
+DJI,DHORAJI,Gujarat,WR
+DJKR,Dolaji Ka Khera,Rajasthan,NWR
+DJL,Dodajala Lake,Karnataka,SWR
+DJRZ,To Darjeeling,West Bengal,NFR
+DKBJ,Dahar Ka Balaji,Rajasthan,NWR
+DKDP,Dakshin Durgapur,West Bengal,ER
+DKE,DIHAKHO,Assam,NFR
+DKI,DHARMKUNDI,Madhya Pradesh,WCR
+DKJ,DORNAKAL JN,Andhra Pradesh,SCR
+DKM,DIKOM,Assam,NFR
+DKO,Devakottai Road,Tamil Nadu,SR
+DKT,DHULKOT,Haryana,NR
+DKU,Dumri Khurd,Maharashtra,SECR
+DKWA,Dokwa,Rajasthan,NWR
+DKX,Dudhwakhara,Rajasthan,NWR
+DKY,DHOKI,Maharashtra,CR
+DKZ,DELHI KISHANGANJ,Delhi NCT,NR
+DL,DALADI,Gujarat,WR
+DLB,DAULATABAD,Maharashtra,SCR
+DLC,DALMERA,Rajasthan,NWR
+DLCR,Dullabcherra,Assam,NFR
+DLD,DALAUDA,Madhya Pradesh,WR
+DLDE,DALDALI,Assam,NFR
+DLGN,DHALGAON,Maharashtra,CR
+DLI,OLD DELHI,Delhi NCT,NR
+DLJ,DHOLA JN,Gujarat,WR
+DLO,DALGAON,West Bengal,NFR
+DLPI,INDRAPURI,Delhi NCT,NR
+DLR,DULLAHAPUR,Uttar Pradesh,NER
+DLX,Dalimgaon,West Bengal,NFR
+DMA,DAMODAR JUNCTION,West Bengal,SER
+DMD,DHARMADAM,Kerala,SR
+DME,DAMNAGAR,Gujarat,WR
+DMF,Dumerta,Orissa,SER
+DMGN,DHAMALGAON,Assam,NFR
+DMH,Dauram Madhepura,Bihar,ECR
+DMJ,Dharmaj,Gujarat,WR
+DMK,Dilmili,Chhattisgarh,ECoR
+DML,DHARAMTUL,Assam,NFR
+DMLE,DUMURDAHA,West Bengal,ER
+DMP,Dharampur Himachal,Himachal Pradesh,NR
+DMPR,DHARAMPUR,Uttar Pradesh,NR
+DMR,Dharmanagar,Tripura,NFR
+DMU,Dhamua,West Bengal,ER
+DMV,DIMAPUR,Nagaland,NFR
+DMW,Dalmau Junction,Uttar Pradesh,NR
+DMYA,DAMOY,Madhya Pradesh,WCR
+DN,DHANARI,Uttar Pradesh,NR
+DNDI,DHONDI,Maharashtra,SCR
+DNE,DHAMNI,Maharashtra,SCR
+DNGD,Dungarda,Gujarat,WR
+DNHK,DHINDHORA HKMKD,Rajasthan,WCR
+DNJ,DAUNDAJ,Maharashtra,CR
+DNN,Dina Nagar,Punjab,NR
+DNPR,Dhanpura,Gujarat,WR
+DNRP,DUNGARPUR,Rajasthan,NWR
+DNUA,Dhansura,Gujarat,WR
+DNW,DANGARWA,Gujarat,WR
+DNWH,Daniyawan Bazar Halt,Bihar,?
+DNX,Dhansu,Haryana,NR
+DNZ,Dhanori,Maharashtra,CR
+DOB,Dundlodh Mukundgarh,Rajasthan,NWR
+DOC,Daun Kalan,Punjab,NR
+DOD,DHODHAR,Madhya Pradesh,WR
+DODH,Dodh,Punjab,NR
+DOE,DEORI,Madhya Pradesh,WCR
+DOGL,Donigal,Karnataka,SWR
+DOHM,Devgarh Madriya,Rajasthan,NWR
+DOK,DHOLKA,Gujarat,WR
+DOLK,Dholikua,Gujarat,WR
+DON,DERAWAN HALT,Jharkhand,SER
+DOR,DUNDARA,Rajasthan,NWR
+DOT,Dhakia Tiwari,Uttar Pradesh,NER
+DOX,DOHNA,Uttar Pradesh,NER
+DOY,Dornahalli,Karnataka,SWR
+DOZ,DAURAI,Rajasthan,NWR
+DPC,Darliput,Orissa,ECoR
+DPD,DOSAPADU,Andhra Pradesh,SCR
+DPDP,Dhapdhapi,West Bengal,ER
+DPJ,Dharmapuri,Tamil Nadu,SWR
+DPK,Dholipal,Rajasthan,NWR
+DPL,DANAULI PHLWRIA,Bihar,ECR
+DPLN,Diplana,Rajasthan,NWR
+DPRA,DHUP DHARA,Assam,NFR
+DPS,Dangoaposi,Jharkhand,SER
+DPSR,Dapsaura,Uttar Pradesh,NCR
+DPU,DIPHU,Assam,NFR
+DPW,Dhapewara,Madhya Pradesh,SECR
+DQN,Dhanera,Gujarat,NWR
+DRA,DULARIA,Madhya Pradesh,WCR
+DRB,Debari,Rajasthan,NWR
+DRD,DAHANU ROAD,Maharashtra,WR
+DRE,DHOGRI,Punjab,NR
+DRGJ,DARAGANJ,Uttar Pradesh,NER
+DRGM,DEORAGRAM,Madhya Pradesh,WCR
+DRHI,DAGARHKERI,Madhya Pradesh,WCR
+DRLA,DAURALA,Uttar Pradesh,NR
+DRN,DEORANIAN,Uttar Pradesh,NER
+DRPH,Devri P.H.,Madhya Pradesh,SECR
+DRS,DHARESHWAR,Rajasthan,NWR
+DRSN,DHURWASIN,Madhya Pradesh,SECR
+DRU,KADUR,Karnataka,SWR
+DRW,DHAREWADA,Gujarat,WR
+DRZ,Dalli Rajhara,Chhattisgarh,SECR
+DSA,DELHI SHAHDARA,Delhi NCT,NR
+DSJ,DELHI SAFDARJUNG,Delhi NCT,NR
+DSK,DUSKHEDA,Maharashtra,CR
+DSM,DARASURAM,Tamil Nadu,SR
+DSNB,Darsana Border,Bangladesh,?
+DSPN,Deshpran Ph,West Bengal,?
+DSR,DHANSIRI,Nagaland,NFR
+DTAE,DHATRIGRAM,West Bengal,ER
+DTC,DITOKCHERRA,Assam,NFR
+DTJ,Detroj,Gujarat,WR
+DTL,DARRITOLA,Chhattisgarh,SECR
+DTN,DHAMTAN SAHIB,Haryana,NR
+DTQ,Dantarda Kalan,Madhya Pradesh,NCR
+DTR,Dhamtari,Chhattisgarh,SECR
+DTRD,Diyatara Road,Rajasthan,?
+DTVL,DATIVLI,Maharashtra,CR
+DTW,DATEWAS,Punjab,NR
+DUB,DABTARA,Uttar Pradesh,NR
+DUH,Dudda,Karnataka,SWR
+DUI,DHURI JN,Punjab,NR
+DUJ,DUBRAJPUR,West Bengal,ER
+DUK,DUDIA,Rajasthan,NWR
+DULP,Daulatpur Haryana,Haryana,NR
+DUM,DHAURMUI JAGHNA,Rajasthan,WCR
+DUMK,Dumka,Jharkhand,ER
+DUMR,Dumra,Bihar,ECR
+DUR,DESUR,Karnataka,SWR
+DURP,Durgapuri,Madhya Pradesh,NCR
+DVA,Delvada,Gujarat,WR
+DVG,DAVANGERE,Karnataka,SWR
+DVH,Devi Halt,Madhya Pradesh,SECR
+DVN,DEVTHANA,Maharashtra,SCR
+DWDI,Dighwa Dubauli,Bihar,NER
+DWF,DUDH SAGAR WATER FALLS,Karnataka,SWR
+DWI,DINGWAHI,Uttar Pradesh,NCR
+DWJ,DWARKAGANJ,Uttar Pradesh,NR
+DWK,DWARKA,Gujarat,WR
+DWLE,Dhauni,Bihar,ER
+DWM,Darwha Moti Bagh Junction,Maharashtra,CR
+DWO,DOIWALA,Uttarakhand,NR
+DWR,DHARWAR,Karnataka,SWR
+DWT,Dewan Hat,West Bengal,NFR
+DWV,DIWANKHAVATI,Maharashtra,KR
+DWX,DEWAS,Madhya Pradesh,WR
+DWZ,Dantewara,Chhattisgarh,ECoR
+DXD,DIGOD,Rajasthan,WCR
+DXH,DUHAI,Uttar Pradesh,NR
+DXK,DHANA KHERLI,Uttar Pradesh,NCR
+DXN,DUDDHINAGAR,Uttar Pradesh,ECR
+DXR,DIGSAR,Gujarat,WR
+DY,DUMARIYA,Rajasthan,WCR
+DYE,DAYANAND NAGAR,Andhra Pradesh,SCR
+DYK,DUDHIA KHURD,Uttar Pradesh,NER
+DYP,Daryapur,Uttar Pradesh,NR
+DYS,DALAPATHY SAMUDRAM,Tamil Nadu,SR
+DYU,DIYURI,Uttar Pradesh,NER
+DZA,DASUYA,Punjab,NR
+DZB,Dahina Zainabad,Haryana,NWR
+DZK,Durgachak,West Bengal,SER
+DZKT,Durga Chak Town,West Bengal,SER
+EDD,EDDULADODDI,Andhra Pradesh,SCR
+EDU,ERIODU,Tamil Nadu,SR
+EKH,EKSARI HALT,Bihar,ECR
+EKN,Ezhukone,Kerala,SR
+EKR,Ekangarsarai,Bihar,ECR
+EL,ELAMANUR,Tamil Nadu,SR
+ELL,Eraligu,Assam,NFR
+ELM,ELIMALA,Kerala,SR
+ELP,Achalpur,Maharashtra,CR
+EN,ISAND,Gujarat,WR
+ENB,Ellenabad,Rajasthan,NWR
+EPR,Mumbai Elphinstone Road,Maharashtra,WR
+ER08,Kalinagar,West Bengal,ER
+ERL,ERANIEL,Tamil Nadu,SR
+ETAH,Etah,Uttar Pradesh,NCR
+ETK,ETAKKOT,Kerala,SR
+ETR,ELATTUR,Kerala,SR
+FA,FALNA,Rajasthan,NWR
+FAN,Fatehnagar,Rajasthan,NWR
+FAP,FAKHARPUR HALT,Uttar Pradesh,NR
+FDK,FARIDKOT,Punjab,NR
+FK,FEROK,Kerala,SR
+FKA,Fazilka,Punjab,NR
+FKB,FAKHRABAD,Andhra Pradesh,SCR
+FKG,FURKATING JN,Assam,NFR
+FLD,Phulad,Rajasthan,NWR
+FLM,Falimari,West Bengal,NFR
+FLU,Phulia,West Bengal,ER
+FN,Farukhnagar,Haryana,NR
+FNO,FUNGO HALT,Bihar,ECR
+FPS,Fatehpur Shekhawati,Rajasthan,NWR
+FRD,FARHEDI,Uttar Pradesh,NR
+FRDH,Faridaha Halt,Uttar Pradesh,NER
+FRH,Farhatnagar,Uttar Pradesh,NR
+FSG,PHURSUNGI,Maharashtra,CR
+FSP,FATEH SINGHPURA,Rajasthan,WCR
+FSR,FAQARSAR,Punjab,NR
+FSW,Fateh Singhwala,Rajasthan,NWR
+FTC,Fatehpur Chursi,Uttar Pradesh,NR
+FTD,Fatehabad Chowk Junction,Madhya Pradesh,WR
+FTH,FATUHI,Rajasthan,NR
+FTS,FATEHPUR SIKRI,Uttar Pradesh,NCR
+FZP,Firozpur City,Punjab,NR
+FZR,FIROZPUR CANT,Punjab,NR
+GAD,Gevra Road,Chhattisgarh,SECR
+GADH,Goaldih,Orissa,?
+GADM,Ganga Dham,Uttar Pradesh,NER
+GAH,Gawnaha,Bihar,ECR
+GAJB,GAJARA BAHARA,Madhya Pradesh,WCR
+GAJU,Gaju Halt,Uttar Pradesh,NR
+GAL,GHATLA,Rajasthan,NWR
+GALE,GANKAR,West Bengal,ER
+GALG,GoldingGanj,Bihar,?
+GAMI,Gogameri,Rajasthan,NWR
+GANI,GHARNI,Maharashtra,?
+GAR,GADARWARA,Madhya Pradesh,WCR
+GARA,Garha,Bihar,ECR
+GATD,Gautamdhara,Jharkhand,SER
+GAW,Gainjahwa,Uttar Pradesh,NER
+GBA,GARHBETA,West Bengal,SER
+GBB,GUBBI,Karnataka,SWR
+GBP,GULABPURA,Rajasthan,NWR
+GBRI,Gobarwahi,Maharashtra,SECR
+GCN,Gocharan,West Bengal,ER
+GCT,GHAZIPUR CITY,Uttar Pradesh,NER
+GDB,GIDDARBAHA,Punjab,NR
+GDD,Gadra Road,Rajasthan,NWR
+GDG,GADAG JN,Karnataka,SWR
+GDHA,GODHA,Uttar Pradesh,NR
+GDI,GUDGERI,Karnataka,SWR
+GDL,GONDAL,Gujarat,WR
+GDN,GANGAIKONDAN,Tamil Nadu,SR
+GDO,Goverdhan,Uttar Pradesh,NCR
+GDPL,GUNDLA POCHAMPALLI,Andhra Pradesh,SCR
+GDU,Gudru Halt,Madhya Pradesh,SECR
+GDV,GUDIVADA JN,Andhra Pradesh,SCR
+GDZ,Gundardehi,Chhattisgarh,SECR
+GEB,Garh Baruari,Bihar,ECR
+GED,GULEDAGUDDA RD,Karnataka,SWR
+GEDE,Gede,West Bengal,ER
+GEG,Gir Gadhara,Gujarat,WR
+GEK,GEGAL AKHRI,Rajasthan,NWR
+GELA,Ghadela Halt,Madhya Pradesh,SECR
+GG,GANDHIGRAM,Gujarat,WR
+GGC,GANGAPUR CITY,Rajasthan,WCR
+GGH,Ghogardiha,Bihar,ECR
+GGKR,GOVINDGARH KHOKHAR,Punjab,NR
+GGLE,GANGATIKURI,West Bengal,ER
+GGN,GURGAON,Haryana,NR
+GGO,Goram Ghat,Rajasthan,NWR
+GGR,GANGRAR,Rajasthan,NWR
+GGV,Ghovarash Ghona,West Bengal,ER
+GGY,Gagariya,Rajasthan,NWR
+GH,GHUGHULI,Uttar Pradesh,NER
+GHA,GOLEHWALA,Punjab,NR
+GHAI,GHATIGAON,Madhya Pradesh,WCR
+GHE,GHEVRA,Delhi NCT,NR
+GHG,GHAGGHAR,Punjab,NR
+GHGL,GHAGWAL,Jammu and Kashmir,NR
+GHH,GARHI HARSARU,Haryana,NR
+GHL,GOLHALLI,Karnataka,SWR
+GHNA,GOHANA,Haryana,NR
+GHPU,Gandhipuram Halt,Andhra Pradesh,SCR
+GHQ,GARHWA,Jharkhand,ECR
+GHRI,Ghori Halt,Uttar Pradesh,NR
+GHS,Guru Harsahai,Punjab,NR
+GHUM,Ghoom,West Bengal,NFR
+GIA,Garia,West Bengal,ER
+GIF,Gani Dham Halt,Bihar,ER
+GILA,GHIALA,Punjab,NR
+GILL,GILL,Punjab,NR
+GIN,GINIGERA,Karnataka,SWR
+GIO,Goriyan,Rajasthan,NWR
+GIR,Gainsari Junction,Uttar Pradesh,NER
+GIS,Garhi Sandra,Rajasthan,NCR
+GIW,Girdharpur,Rajasthan,NCR
+GIZ,Gidam,Chhattisgarh,ECoR
+GJMB,Ganjmuradabad,Uttar Pradesh,NR
+GJN,Gajner,Rajasthan,NWR
+GJS,Gajsinghpur,Rajasthan,NWR
+GJUT,GANGSAR JAITU,Punjab,NR
+GJW,Gajuwala,Punjab,NR
+GK,GOLA GOKARANATH,Uttar Pradesh,NER
+GKA,Gokhula,Bihar,ECR
+GKD,GADHAKDA,Gujarat,WR
+GKJ,GOLAKGANJ,Assam,NFR
+GKK,GOKAK ROAD,Karnataka,SWR
+GKL,GOKULPUR,West Bengal,SER
+GLA,GARLA,Andhra Pradesh,SCR
+GLBN,GUJRAN BALWA,Uttar Pradesh,NR
+GLD,Ghelda,Gujarat,WR
+GLE,Gajulaguden,Andhra Pradesh,SCR
+GLGT,Golaghat,Assam,NFR
+GLH,Gulaothi,Uttar Pradesh,NR
+GLMA,GULMA,West Bengal,NFR
+GLNA,GULANA,Rajasthan,NWR
+GLPT,GOALPARA TOWN,Assam,NFR
+GLTA,GAHLOTA,Rajasthan,NWR
+GLV,GULVANCHI,Maharashtra,CR
+GMD,GURAMKHEDI,Madhya Pradesh,WCR
+GMDN,GIRIMAIDAN,West Bengal,SER
+GMM,Gumman,Himachal Pradesh,NR
+GMN,GOREGAON,Maharashtra,WR
+GNA,GONEANA,Punjab,NR
+GNB,JNANA BHARTI HALT,Karnataka,SWR
+GNC,Gandhinagar Capital,Gujarat,WR
+GND,Govindgarh Malikpur,Rajasthan,NWR
+GNDI,GONDWALI,Madhya Pradesh,WCR
+GNGL,Gangauli,Uttar Pradesh,NER
+GNH,GANGAKHER,Maharashtra,SCR
+GNJ,GUNJI,Karnataka,SWR
+GNK,Garhnokha,Bihar,ECR
+GNL,Gongle,Maharashtra,SECR
+GNN,GANGINENI,Andhra Pradesh,SCR
+GNO,GOREGAON ROAD,Maharashtra,KR
+GNPR,Gunupur,Orissa,ECoR
+GNPT,Ganpatpura,Gujarat,WR
+GNR,GADIGANURU,Karnataka,SWR
+GNS,Ghonsor,Madhya Pradesh,SECR
+GNTR,Gauntra Halt,Uttar Pradesh,NR
+GNV,Gandevi,Gujarat,WR
+GNW,Gangiwara,Madhya Pradesh,CR
+GNZ,Gahndran Halt,Punjab,NR
+GOA,GOHAD ROAD,Madhya Pradesh,NCR
+GOD,GIDARPINDI,Punjab,NR
+GOF,Ghutiari Sharif,West Bengal,ER
+GOK,GOKARNA ROAD,Karnataka,KR
+GOLE,GOLE,Rajasthan,NWR
+GOP,GOP JAM,Gujarat,WR
+GOPA,Ghosipura,Madhya Pradesh,NCR
+GOPG,Gopalganj,Bihar,NER
+GOPL,GUNDLA POCHAMPALLI,Andhra Pradesh,SCR
+GOT,GOT,Uttar Pradesh,NER
+GOV,Govindpuri,Uttar Pradesh,NCR
+GPAE,GUPTIPARA,West Bengal,ER
+GPB,GHATPRABHA,Karnataka,SWR
+GPC,GHATPINDRAI,Madhya Pradesh,WCR
+GPJ,Gorapur,Andhra Pradesh,ECoR
+GPLG,Gopalpurgram,West Bengal,ER
+GPR,GHORPURI,Maharashtra,CR
+GPX,Gautampura Road,Madhya Pradesh,WR
+GQD,Gourdaha Halt,West Bengal,ER
+GQN,Garhani,Bihar,ECR
+GRB,GARHDHRUBESWAR,West Bengal,SER
+GRD,Giridih,Jharkhand,ER
+GRF,GAMBHIRI ROAD,Rajasthan,WR
+GRG,Guwarighat,Madhya Pradesh,SECR
+GRHM,Gir Hadmatiya,Gujarat,WR
+GRI,GURIYA,Rajasthan,NWR
+GRJA,GORINJA,Gujarat,WR
+GRKN,Gorakhnath,Orissa,ECoR
+GRMA,Ghormara,Jharkhand,ER
+GRMR,Garhi Manikpur,Uttar Pradesh,NR
+GRN,GURNAY,Punjab,NR
+GRO,GURRA,Madhya Pradesh,WCR
+GRPA,Garhpura,Bihar,ECR
+GRRG,GURLI RAMGARHWA,Uttar Pradesh,NER
+GRU,GAROPARA,West Bengal,NFR
+GS,GODHANESHWAR,Gujarat,WR
+GSB,GARNA SAHIB,Punjab,NR
+GSD,Ghosunda,Rajasthan,NWR
+GSDH,GARSANDA HALT,Jharkhand,ECR
+GSGB,Gosaingram,West Bengal,ER
+GSGJ,Ghausganj,Uttar Pradesh,NR
+GSL,GODAPIASAL,West Bengal,SER
+GSO,GHASO,Haryana,NR
+GSP,Gurdaspur,Punjab,NR
+GSPR,GOSALPUR,Madhya Pradesh,WCR
+GSR,Garhshankar,Punjab,NR
+GSW,GURSAR SHNEWALA,Punjab,NWR
+GTF,GUMTHAL,Uttar Pradesh,NR
+GTI,GHUTAI,Uttar Pradesh,NCR
+GTM,Ghatampur,Uttar Pradesh,NCR
+GTP,Ghatpuri,Uttar Pradesh,NER
+GTQ,Gumtali Halt,Punjab,NR
+GTRA,GOTRA HALT,Uttar Pradesh,NR
+GTT,GOMTA,Gujarat,WR
+GTU,GHAT NANDUR,Maharashtra,SCR
+GTWD,Ghatwad,Gujarat,WR
+GUA,Gua,Jharkhand,SER
+GUB,GULARBHOJ,Uttarakhand,NER
+GUH,GULDHAR,Uttar Pradesh,NR
+GUK,GUNTAKONDURU,Andhra Pradesh,SCR
+GULR,GULER,Himachal Pradesh,NR
+GUNS,GHUNAS,Punjab,NR
+GUP,GAURIPUR,Assam,NFR
+GURN,Gurudas Nagar,West Bengal,ER
+GUS,GHUMASAN,Gujarat,WR
+GUU,GUNDRATIMADUGU,Andhra Pradesh,SCR
+GUV,GURUVAYUR,Kerala,SR
+GUX,Gurhi,Madhya Pradesh,SCR
+GVA,Ganguwada,Andhra Pradesh,ECoR
+GVD,GHOLVAD,Maharashtra,WR
+GVH,Govind Garh,Rajasthan,NCR
+GVL,Gudlavalleru,Andhra Pradesh,SCR
+GWO,Gwalior NG,Madhya Pradesh,NCR
+GWS,GAUSHALA,Uttarakhand,NER
+GWV,GOWDAVALLI,Andhra Pradesh,SCR
+GWYR,Greenways Road,Tamil Nadu,SR
+GXG,Geong,Haryana,NR
+GYN,GYANPUR ROAD,Uttar Pradesh,NER
+GZN,NEW GHAZIABAD,Uttar Pradesh,NR
+GZS,GIANI ZAIL SINGH SANDHWAN,Punjab,NR
+GZT,GHAZIPUR GHAT,Uttar Pradesh,NER
+H,Venkatagiri Kote Halt,Karnataka,SWR
+HA,HARGAON,Uttar Pradesh,NER
+HAA,HARWADA,Karnataka,KR
+HAD,HARIPPAD,Kerala,SR
+HAH,Hosa Agrahara,Karnataka,SWR
+HAN,HINDAUN CITY,Rajasthan,WCR
+HAPA,HAPA,Gujarat,WR
+HAR,Hamirpur Road,Uttar Pradesh,NCR
+HAS,Hassan Junction,Karnataka,SWR
+HATI,HATI,Madhya Pradesh,WCR
+HBE,Habibpur,West Bengal,ER
+HBF,Hadobhangi Halt,Orissa,ECoR
+HBG,HOWBAGH JABALPUR,Madhya Pradesh,WCR
+HBL,HOMBAL,Karnataka,SWR
+HBN,Haibargaon,Assam,NFR
+HBP,HARPAR BOCHAHA,Bihar,ECR
+HBS,HEBSUR,Karnataka,SWR
+HBU,Halbarga,Karnataka,SCR
+HCNR,Harichandanpur,Orissa,ECoR
+HD,HARDA,Madhya Pradesh,WCR
+HDD,HADDINAGUNDU,Karnataka,SCR
+HDGR,HADGAON ROAD,Maharashtra,SCR
+HDK,HANDIA KHAS,Uttar Pradesh,NER
+HDM,Hirdamali,Maharashtra,SECR
+HDT,HARDATTPUR,Uttar Pradesh,NER
+HDW,HALDWANI,Uttarakhand,NER
+HEI,HEGGERE HALT,Karnataka,SWR
+HEM,HIMAYATNAGAR,Maharashtra,SCR
+HER,Her,Maharashtra,SCR
+HFG,Haflong Hill,Assam,NFR
+HGA,Hogla,West Bengal,ER
+HGI,HAGARI,Karnataka,SCR
+HGJ,HARDUAGANJ,Uttar Pradesh,NCR
+HGL,HARANGUL,Maharashtra,CR
+HHL,HIREHALI,Karnataka,SWR
+HHR,Hridaypur,West Bengal,ER
+HHT,Habanghata,Karnataka,SWR
+HIL,Hilsa,Bihar,ECR
+HIND,HIND,Uttar Pradesh,NR
+HIR,HARINAGAR,Bihar,ECR
+HJI,HOJAI,Assam,NFR
+HJL,HEJJALA,Karnataka,SWR
+HJO,Harangajao,Assam,NFR
+HKD,Hailakandi,Assam,?
+HKH,Haranya Kheri,Madhya Pradesh,WR
+HKL,HARKIA KHAL,Rajasthan,WR
+HKR,Kiwar Khed,Maharashtra,SCR
+HLAR,HOLE ALUR,Karnataka,SWR
+HLB,HADALA BHAL,Gujarat,WR
+HLD,Haludpukur,Jharkhand,SER
+HLDD,HALDI ROAD,Uttarakhand,NER
+HLDR,HALDAUR,Uttar Pradesh,NR
+HLE,Heelalige,Karnataka,SWR
+HLG,Hillgrove,Tamil Nadu,SR
+HLK,HOLALKERE,Karnataka,SWR
+HLN,Hole Narsipur,Karnataka,SWR
+HLR,Halisahar,West Bengal,ER
+HLV,Haliyuru,Karnataka,SWR
+HLW,Hirnawali,Rajasthan,NWR
+HLX,HILARA,Assam,NFR
+HLZ,Haldia,West Bengal,SER
+HM,HADMATIYA JN,Gujarat,WR
+HMG,HAMIRGARH,Rajasthan,NWR
+HMH,HANUMANGARH JN,Rajasthan,NWR
+HMI,HIMMATANA,Punjab,NR
+HMK,HINDUMALKOTE,Rajasthan,NR
+HMO,Hanumangarh Town,Rajasthan,NWR
+HMPR,HURMUJPUR HALT,Maharashtra,CR
+HMQ,HIMMATPURA,Haryana,NR
+HMRR,HAMARAPUR,Maharashtra,CR
+HMT,HIMMATNAGAR,Gujarat,WR
+HNA,HONNAVAR,Karnataka,KR
+HNB,Hasanabad,West Bengal,ER
+HNH,HANUMANAHALLI,Karnataka,SWR
+HNHL,Harnahalli,Karnataka,SWR
+HNK,HANAKERE,Karnataka,SWR
+HNL,HINGOLI DECCAN,Maharashtra,SCR
+HNM,HINAUTARAMBAN,Madhya Pradesh,WCR
+HNS,Hansi,Haryana,NWR
+HOH,HONAGANAHALLI,Karnataka,SWR
+HOJ,HAMITONGANJ,West Bengal,NFR
+HP,HARIPUR,Rajasthan,NWR
+HPA,Hampapura,Karnataka,SWR
+HPI,Harapatti,Bihar,?
+HPL,Haripal,West Bengal,ER
+HPLE,Hatpuraini,Bihar,ER
+HPP,HARPALPUR,Madhya Pradesh,NCR
+HPRD,HAPA ROAD,Gujarat,WR
+HPT,HOSPET JN,Karnataka,SWR
+HR,Harpalu,Rajasthan,NWR
+HRD,Harsud,Madhya Pradesh,WCR
+HRDR,HARSAR DEHRI,Himachal Pradesh,NR
+HRF,Hathras Kila,Uttar Pradesh,NCR
+HRG,Hirdagarh,Madhya Pradesh,CR
+HRM,Hadmadiya,Gujarat,WR
+HRNG,HARPUR NAG HALT,Bihar,ECR
+HRNR,HIRA NAGAR,Jammu and Kashmir,NR
+HRO,Harua Road,West Bengal,ER
+HRR,HARIHAR,Karnataka,SWR
+HRSR,Harish Nagar Halt,West Bengal,ER
+HRT,Harnaut,Bihar,ECR
+HRV,HARRAD,Madhya Pradesh,SECR
+HRW,HARRAWALA,Uttarakhand,NR
+HSA,HASIMARA,West Bengal,NFR
+HSB,Hasanbazar Halt,Bihar,ECR
+HSD,HOSDURGA ROAD,Karnataka,SWR
+HSI,HARSAULI,Rajasthan,NWR
+HSQ,HUSAINPUR,Punjab,NR
+HSR,Hisar,Haryana,NWR
+HSRA,Hosur,Tamil Nadu,SWR
+HSWS,Hansiawas,Rajasthan,NWR
+HSX,Hoshiarpur,Punjab,NR
+HT,Hotar,West Bengal,ER
+HTD,HATUNDI,Rajasthan,NWR
+HTGR,HATHIGADH,Gujarat,WR
+HTK,HATKANAGALE,Maharashtra,CR
+HTL,HATIKHALI,Assam,NFR
+HTNL,HITNAL,Karnataka,SWR
+HTW,Hathua,Bihar,NER
+HVL,HONNAVALLI ROAD,Karnataka,SWR
+HVR,HAVERI,Karnataka,SWR
+HW,HARIDWAR JN,Uttarakhand,NR
+HWT,HANWANT,Rajasthan,NWR
+HWX,HABAIPUR,Assam,NFR
+HYA,HADIAYA,Punjab,NR
+HYB,HYDERABAD DECCAN,Andhra Pradesh,SCR
+HYL,Hadyal,Rajasthan,NWR
+HZN,Hazrat Nagar Halt,Uttar Pradesh,NR
+HZR,Hafizpur,Uttar Pradesh,NR
+IBL,INDRABIL,West Bengal,SER
+ICL,Ichauli,Uttar Pradesh,NCR
+IDAR,Idar,Gujarat,WR
+IDGJ,IRADATGANJ,Uttar Pradesh,NCR
+IDJ,IDALHOND,Karnataka,SWR
+IDL,INDALVAI,Andhra Pradesh,SCR
+IDM,Indemau,Uttar Pradesh,NR
+IDP,INDUPALLI,Andhra Pradesh,SCR
+IDR,INDI ROAD,Karnataka,SWR
+IGL,IRINGAL,Kerala,SR
+IGTA,Ingohta,Uttar Pradesh,NCR
+IHP,INCHHAPURI,Haryana,NR
+IJ,ITAUNJA,Uttar Pradesh,NER
+IKD,Ikdori,Madhya Pradesh,NCR
+IKK,IKKAR,Uttarakhand,NR
+IKR,Iklehra,Madhya Pradesh,CR
+ILA,SILSIMAN,Tamil Nadu,SR
+IMR,IBRAHIMPUR,Karnataka,SWR
+INDB,INDORE JN BG,Madhya Pradesh,WR
+INDM,Indore Junction MG,Madhya Pradesh,WR
+INDR,Indira Nagar,Tamil Nadu,SR
+INK,INTAKANNE,Andhra Pradesh,SCR
+INP,INDAPUR,Maharashtra,KR
+IPR,Islampur,Bihar,ECR
+IQG,IQBAL GADH,Gujarat,NWR
+IRA,ISRANA,Haryana,NR
+IRN,Irgaon,Jharkhand,SER
+ISM,ISMAILA HARYANA,Haryana,NR
+ITE,Intiyathok,Uttar Pradesh,NER
+ITKY,Itky,Jharkhand,SER
+IVL,ILAVELANGAL,Tamil Nadu,SR
+IZN,IZZATNAGAR,Uttar Pradesh,NER
+J,JALNA,Maharashtra,SCR
+JA,JALIYA,Gujarat,WR
+JADR,Jadar,Gujarat,WR
+JAK,Jakanur,Karnataka,SWR
+JAL,JAWALI,Rajasthan,NWR
+JALD,JALIYA DEVANI,Gujarat,WR
+JAM,JAMNAGAR,Gujarat,WR
+JAMA,Jama,Jharkhand,ER
+JAO,JAORA,Madhya Pradesh,WR
+JARI,Jari,Gujarat,NWR
+JAT,JAMMU TAWI,Jammu and Kashmir,NR
+JBB,Jambur,Gujarat,WR
+JBD,Jalalabad,Punjab,NR
+JBO,Jamadobu,Jharkhand,SER
+JBP,JABALPUR,Madhya Pradesh,WCR
+JBS,Jadoli Ka Bas,Rajasthan,NCR
+JBU,Jabugam,Gujarat,WR
+JBW,Jhabelwali,Punjab,NR
+JCH,JETHA CHANDAN,Rajasthan,NWR
+JCN,Junichavand,Gujarat,WR
+JCNR,JUCHANDRA,Maharashtra,CR
+JCU,JAICHOLI,Rajasthan,WCR
+JCY,JIND CITY,Haryana,NR
+JDB,JAGDALPUR,Chhattisgarh,ECoR
+JDD,Jerthi Dadhia,Rajasthan,NWR
+JDH,JAM JODHPUR JN,Gujarat,WR
+JDL,JAGDEVWALA,Rajasthan,NWR
+JDN,JAGUDAN,Gujarat,WR
+JDNX,JOGINDER NAGAR,Himachal Pradesh,NR
+JDP,Jadabpur,West Bengal,ER
+JDPR,Jagdishpur,Jharkhand,?
+JDR,JIWDHARA,Bihar,ECR
+JDW,JARAUDA NARA,Uttar Pradesh,NR
+JEA,Nakaha Jungle,Uttar Pradesh,NER
+JGD,Jagadishpur,Jharkhand,ER
+JGE,JAGANNATH TEMPLE GATE,Kerala,SR
+JGG,JANGIGANJ,Uttar Pradesh,NER
+JGJN,JUGIJAN,Assam,NFR
+JGN,Jagraon,Punjab,NR
+JGNR,Jogendranagar,Tripura,NFR
+JGW,JOGIWALA,Punjab,NR
+JGZ,Jamgaon,Madhya Pradesh,SECR
+JHBN,JHAMATPUR BAHARAN,West Bengal,ER
+JHD,Jehanabad,Bihar,ECR
+JHDC,Jehanabad Court,Bihar,ECR
+JHK,JETHUKE,Punjab,NR
+JHL,JAKHAL JN,Haryana,NR
+JHT,JUNEHTA,Madhya Pradesh,WCR
+JHWR,Jhawar,Punjab,NR
+JI,JHUSI,Uttar Pradesh,NER
+JID,JAGI ROAD,Assam,NFR
+JIL,JALILA ROAD,Gujarat,WR
+JIND,JIND JN,Haryana,NR
+JIR,JIRA ROAD,Gujarat,WR
+JIT,JIRAT,West Bengal,ER
+JJA,JAJAN PATTI,Rajasthan,WCR
+JJG,JiaGanj,West Bengal,ER
+JJJ,Jaijon Doaba,Punjab,NR
+JJN,Jhunjhunun,Rajasthan,NWR
+JJP,Jhanjharpur,Bihar,?
+JJPR,Jhanjharpur Bazar Halt,Bihar,?
+JJR,JEJURI,Maharashtra,CR
+JJT,JAI JAI WANTI,Haryana,NR
+JJW,Jojwa,Gujarat,WR
+JK,Jakolari,Punjab,NR
+JKB,Jakhalabandha,Assam,NFR
+JKE,JUKEHI,Madhya Pradesh,WCR
+JKHI,Jakhod Khera,Haryana,NWR
+JKI,Kauriaa Jungle,Uttar Pradesh,?
+JKL,Jalal Khali,West Bengal,?
+JKM,JANKAMPET JN,Andhra Pradesh,SCR
+JKN,JAKHANIAN,Uttar Pradesh,NER
+JKNI,Jharkhandi,Uttar Pradesh,NER
+JKP,JHAREKAPUR,Uttar Pradesh,NER
+JKS,Jaksi,Gujarat,WR
+JKZ,Jitakheri,Haryana,?
+JLLO,Jhilo,Rajasthan,NWR
+JLM,JALIYA MATH,Gujarat,WR
+JLQ,JALPUR,Uttar Pradesh,?
+JLR,JETALSAR JN,Gujarat,WR
+JLY,Jhilmili,Madhya Pradesh,SECR
+JMB,Jambusar Junction,Gujarat,WR
+JMBC,Jambusar City,Gujarat,WR
+JMD,Jamdha,Maharashtra,CR
+JMI,JAMGURI,Assam,NFR
+JMK,JAMUNAMUKH,Assam,NFR
+JMKR,JAWLMUKHI ROAD,Himachal Pradesh,NR
+JMN,JAMUAWAN,Bihar,?
+JMNR,Jamner,Maharashtra,CR
+JMRA,Jamira,Assam,?
+JMS,JAMSAR,Rajasthan,?
+JMV,Jambara,Madhya Pradesh,CR
+JNA,JULANA,Haryana,NR
+JND,JUNAGADH JN,Gujarat,WR
+JNE,JANIYANA,Rajasthan,NWR
+JNK,Jhinkpani,Jharkhand,SER
+JNKR,Janakinagar,Bihar,ECR
+JNM,Jayanagar Majilpur Halt,West Bengal,ER
+JNN,Jamuniatand,Jharkhand,ECR
+JNO,Junnor Deo,Madhya Pradesh,CR
+JNT,Jaintipura,Punjab,?
+JNU,JAUNPUR JN,Uttar Pradesh,NR
+JNX,Jagnath Road Halt,Rajasthan,NWR
+JNZ,Jenal,Gujarat,NWR
+JO,JO JAGABOR,Gujarat,NWR
+JOA,JANWAL,Maharashtra,SCR
+JOBA,JOBA,Madhya Pradesh,WCR
+JOC,JOYCHANDI PAHAR,West Bengal,SER
+JOH,Juharpura,Rajasthan,NWR
+JOK,Jodhka,Haryana,?
+JOL,Jogal,Orissa,?
+JONA,Jonha,Jharkhand,SER
+JONR,Jeonara Ph,Madhya Pradesh,SECR
+JOR,Jalor,Rajasthan,NWR
+JOS,JOGESHWARI,Maharashtra,WR
+JPAH,Jagdishpur Halt,Bihar,ECR
+JPD,Jalalpur Dhai,Uttar Pradesh,?
+JPH,JHANTIPAHARI,West Bengal,?
+JPM,JIYAPURAM,Tamil Nadu,?
+JPO,Jora Alapur,Madhya Pradesh,NCR
+JPS,Jamalpur Shaikhan,Punjab,?
+JPV,Jamtara Paraswara,Madhya Pradesh,SECR
+JPZ,JOGIGHOPA,Assam,NFR
+JRBM,JIRIBAM,Assam,NFR
+JRG,Jugpura,Orissa,?
+JRJ,JARGAON,Uttar Pradesh,NR
+JRKN,Jorkian,Rajasthan,NWR
+JRKT,JADARAMA KUNTE,Karnataka,SWR
+JRL,Jharili,Haryana,NWR
+JRLE,JANGIPUR ROAD,West Bengal,ER
+JRLI,Jaroli,Orissa,?
+JRNA,Jirania,Tripura,NFR
+JRQ,JHAROKHAS,Uttar Pradesh,ECR
+JRS,JORAVASAN,Gujarat,WR
+JRT,JARTI,Orissa,?
+JRU,CHIKJAJUR JN,Karnataka,SWR
+JRX,Juriagaon,Assam,NFR
+JSA,Jasai,Rajasthan,?
+JSB,Yamuna South Bank,Uttar Pradesh,NCR
+JSC,Jalesar City,Uttar Pradesh,NCR
+JSD,Jaisingder,Rajasthan,?
+JSH,Jaswantgarh,Rajasthan,NWR
+JSKA,JATAULA SAMPHKA,Haryana,NR
+JSM,JAISALMER,Rajasthan,NWR
+JSP,JAYASINGPUR,Maharashtra,CR
+JSR,JASRA,Uttar Pradesh,NCR
+JSRD,Jhankad Sarala Road,Orissa,?
+JSS,JASIA,Haryana,?
+JSV,JARANDESHWAR,Maharashtra,CR
+JTG,Jatinga,Assam,NFR
+JTH,Jhoktahal Singh,Punjab,NR
+JTK,Jhitkia,West Bengal,NFR
+JTO,Jutogh,Himachal Pradesh,NR
+JTP,Jetpur,Gujarat,WR
+JTRD,JATH ROAD,Maharashtra,CR
+JTS,Jatusana,Haryana,NWR
+JTTN,Jorhat Town,Assam,NFR
+JTV,Jetalvad,Gujarat,WR
+JTW,JAITWAR,Madhya Pradesh,WCR
+JTY,JETHI,Gujarat,NWR
+JUA,JARAUNA,Uttar Pradesh,NR
+JUK,JAULKA,Maharashtra,SCR
+JUL,JHULASAN,Gujarat,WR
+JUP,Jhunpa,Rajasthan,?
+JVA,JAVALE,Maharashtra,CR
+JVL,Jamwala,Gujarat,WR
+JVN,JORAWARNAGAR JN,Gujarat,WR
+JVT,JIVANTI HALT,West Bengal,ER
+JWB,JAWAI BANDH,Rajasthan,NWR
+JWLS,JAWAN WALA SHEHAR,Himachal Pradesh,NR
+JWN,Jiwa Arain,Punjab,NR
+JWNR,Jawaharnagar,Tripura,NFR
+JWO,JAWAD ROAD,Rajasthan,WR
+JWP,JWALAPUR,Uttarakhand,NR
+JWS,JHARWASAA,Rajasthan,NWR
+JXN,JIRONA,Maharashtra,?
+JYM,JAI SAMAND ROAD,Rajasthan,NWR
+JYP,JEYPORE,Orissa,?
+KADH,Khairadih Halt,Bihar,ECR
+KADI,Kadi,Gujarat,WR
+KADR,Kadiyadra,Gujarat,WR
+KAG,KODAGANUR,Karnataka,SWR
+KAGR,KAGANGARH,Punjab,NR
+KAI,KAIRLA,Rajasthan,NWR
+KAJ,Kaliyaganj,West Bengal,NFR
+KAKN,Kaimarkalan,Madhya Pradesh,NCR
+KAL,Kallai,Tamil Nadu,SR
+KALD,Kalanad,Kerala,SR
+KALI,Kaili,Uttar Pradesh,NR
+KALN,Kalana,Rajasthan,NWR
+KALS,KALAS HALT,Karnataka,SWR
+KANO,Kanoh,Himachal Pradesh,NR
+KANS,Kansiya Nes,Gujarat,WR
+KAPM,Kottapalem,Andhra Pradesh,ECoR
+KARD,KAMAN ROAD,Maharashtra,CR
+KARH,Kakraha Rest House,Uttar Pradesh,NER
+KASH,Kulthamabdullashah Halt,Punjab,NR
+KASU,KASU,Maharashtra,CR
+KAT,KHATAULI,Uttar Pradesh,NR
+KATI,Kanthi P Halt,West Bengal,?
+KAU,Kachna,West Bengal,NFR
+KAVI,Kavi,Gujarat,WR
+KAW,KHAJRI,Madhya Pradesh,WCR
+KAWL,KANDWAL HALT,Himachal Pradesh,NR
+KAWR,KARWAR,Karnataka,KR
+KAWT,Kanwat,Rajasthan,NWR
+KAY,Karaimadai,Tamil Nadu,SR
+KAYR,KAYAR,Maharashtra,?
+KB,KHAIRATABAD,Uttar Pradesh,NER
+KBA,Kurabalakota,Andhra Pradesh,SCR
+KBE,KUREBHAR,Uttar Pradesh,NR
+KBGH,Karea Kadambagachhi,West Bengal,ER
+KBGN,Khubagaon,Maharashtra,CR
+KBI,KAMBRGANVI,Karnataka,SWR
+KBK,Khamil Ghat,Rajasthan,NWR
+KBL,KOPPAL,Karnataka,SWR
+KBPR,Kabakaputtur,Karnataka,SWR
+KBR,KABRAI,Uttar Pradesh,NCR
+KBSH,Krishna Ballabh,Jharkhand,ER
+KBU,KASU BEGU,Punjab,NR
+KCB,KUSLAMB,Maharashtra,CR
+KCF,KALCHINI,West Bengal,NFR
+KCHV,Kachchanvilai,Tamil Nadu,SR
+KCI,Kallkiri,Andhra Pradesh,SCR
+KCM,Kalasumudram,Andhra Pradesh,SCR
+KCNR,KACHNARA ROAD,Madhya Pradesh,WR
+KCO,Kachhia Bridge,Uttar Pradesh,NER
+KCP,Kalgupur,Karnataka,SCR
+KCR,KHONKER,Madhya Pradesh,WCR
+KCT,Kirakat,Uttar Pradesh,NER
+KCU,Kachhiaa,Uttar Pradesh,NER
+KCV,Krishnachandrapur,Orissa,SER
+KCY,Kaichar,West Bengal,ER
+KD,KUNDARKHI,Uttar Pradesh,NR
+KDBA,Kodimbala Halt,Karnataka,SWR
+KDBM,Khed Brahma,Gujarat,WR
+KDE,KORADACHERI,Tamil Nadu,SR
+KDF,KHUNDAUR,Uttar Pradesh,NR
+KDGI,KUDGI,Karnataka,SWR
+KDHA,KARCHHA,Madhya Pradesh,WR
+KDHI,Kaladehi,Madhya Pradesh,SECR
+KDHL,Kundhela,Gujarat,WR
+KDI,KUNDLI,Gujarat,WR
+KDJR,Kendujhargarh,Orissa,ECoR
+KDK,KOHDAD,Madhya Pradesh,CR
+KDL,Kankroli,Rajasthan,NWR
+KDLG,KUNDALGARH,Rajasthan,NWR
+KDM,KESAMUDRAM,Andhra Pradesh,SCR
+KDMR,KODIYAR MANDIR,Gujarat,WR
+KDN,KUDATINI,Karnataka,SWR
+KDO,KADAKOLA,Karnataka,SWR
+KDPS,KADIPUR SANI HA,Uttar Pradesh,NER
+KDQ,KADIPUR,Uttar Pradesh,NER
+KDRA,Kadampura,Bihar,ECR
+KDRD,KHULDIL ROAD,Uttar Pradesh,ECR
+KDRI,Kendri,Chhattisgarh,SECR
+KDRP,Kandarpur,Orissa,ECoR
+KDU,KADAMBUR,Tamil Nadu,SR
+KDZ,Kandaghat,Himachal Pradesh,NR
+KEB,KARAMBELI,Gujarat,WR
+KEG,KARENGI,Uttar Pradesh,NR
+KEJ,Kathleeghat,Himachal Pradesh,NR
+KEK,KARKHELI,Maharashtra,SCR
+KEMA,KUKMA,Gujarat,WR
+KEMR,KEMRI,Uttar Pradesh,NER
+KEP,Kelanpur,Gujarat,WR
+KEQ,KACHHPURA,Madhya Pradesh,WCR
+KER,KIRIHRAPUR,Uttar Pradesh,NER
+KESR,Kesri Singhpur,Rajasthan,NWR
+KEV,KELA DEVI,Rajasthan,WCR
+KEX,KHEKRA,Uttar Pradesh,NR
+KEZ,Kelzar,Maharashtra,SECR
+KFA,KOPARIA,Bihar,ECR
+KFD,KARANJADI,Maharashtra,KR
+KFH,Katphal,Maharashtra,CR
+KFK,KATKA,Uttar Pradesh,NER
+KFP,Kukra Khapa,Madhya Pradesh,SECR
+KFV,Kundara East,Kerala,SR
+KFY,KARAPGAON,Madhya Pradesh,WCR
+KGBS,Kishangarh Balawas,Haryana,NWR
+KGI,KENGERI,Karnataka,SWR
+KGKD,Kang Khurd,Punjab,NR
+KGLE,KHAGRAGHAT ROAD,West Bengal,ER
+KGM,KATHGODAM,Uttarakhand,NER
+KGMR,KANGRA MANDIR,Himachal Pradesh,NR
+KGN,Kurseong,West Bengal,NFR
+KGQ,KASARAGOD,Kerala,SR
+KGRA,KANGRA,Himachal Pradesh,NR
+KGW,KARIGANURU,Karnataka,SWR
+KGX,KANGINHAL,Karnataka,SWR
+KHA,Khaigaon,Madhya Pradesh,WCR
+KHAR,KHAR,Maharashtra,WR
+KHBJ,KHANNA BANJARI,Madhya Pradesh,WCR
+KHBV,KHARBAO,Maharashtra,CR
+KHC,KHORANA,Gujarat,WR
+KHD,KHODIYAR,Gujarat,WR
+KHDI,KHANDERI,Gujarat,WR
+KHED,KHED,Maharashtra,KR
+KHGR,Kashinagar Halt,West Bengal,ER
+KHH,KICHHA,Uttar Pradesh,NER
+KHHJ,Khatkar Kalan,Punjab,NR
+KHKT,KHOTKHOTI,Assam,NFR
+KHLL,KETOHALLI,Karnataka,SWR
+KHMA,Khatima,Uttarakhand,NER
+KHNM,Kunda Harnamganj,Uttar Pradesh,NR
+KHNP,Khanapur Deccan,Karnataka,SCR
+KHOH,KHOH,Uttar Pradesh,NCR
+KHRA,Khachera,Rajasthan,NWR
+KHRI,Kharkhari,Jharkhand,SER
+KHRK,Kharak,Haryana,NWR
+KHRS,KHARESHWAR ROAD,Gujarat,WR
+KHRY,KHAIRAHI,Uttar Pradesh,NCR
+KHTN,Khutauna,Bihar,ECR
+KHTU,Khatu,Rajasthan,NWR
+KHTX,KHED TEMPLE HALT,Rajasthan,NWR
+KHU,KHURHAND,Uttar Pradesh,NCR
+KHV,KARAINTHI,Haryana,NR
+KI,KONDAPALLI,Andhra Pradesh,SCR
+KIA,KHARI AMRAPUR,Gujarat,WR
+KIAT,KYATSANDRA,Karnataka,SWR
+KID,KHAIRAR JN,Uttar Pradesh,NCR
+KIE,Khiria Khurd,Uttar Pradesh,NER
+KII,KILLE,Tamil Nadu,SR
+KIJ,Kuldiha,Orissa,SER
+KILE,KANDIVLI,Maharashtra,WR
+KIN,Kapasan,Rajasthan,NWR
+KIP,KHALILPUR,Haryana,NR
+KIQ,Khai Phemeki,Punjab,NR
+KITN,KHIRI TOWN,Uttar Pradesh,NER
+KIU,KINANA,Haryana,NR
+KIY,Kalayat,Haryana,NR
+KJA,KHAJURHAT,Uttar Pradesh,NR
+KJC,Kasganj City,Uttar Pradesh,NER
+KJG,KARAJGI,Karnataka,SWR
+KJLU,KHARI JHALU,Uttar Pradesh,NR
+KJME,KAJORAGRAM,West Bengal,ER
+KJP,Khojeepura,Madhya Pradesh,NCR
+KJPD,Kurinjipadi,Tamil Nadu,SR
+KJS,Krishnarajasagar,Karnataka,SWR
+KJTW,KAJGAON TERHWAN,Uttar Pradesh,NR
+KJU,KUNTIGHAT,West Bengal,ER
+KJV,Khijadiya Junction,Gujarat,WR
+KJY,Khurja City,Uttar Pradesh,NR
+KJZ,KARONJI,Chhattisgarh,SECR
+KKAE,Kaikala,West Bengal,ER
+KKB,KARAK BEL,Madhya Pradesh,WCR
+KKD,Kalkund,Madhya Pradesh,WR
+KKDI,Karaikkudi Junction,Tamil Nadu,SR
+KKET,KAMRUP KHETRI,Assam,NFR
+KKG,KEKATUMAR,Maharashtra,SCR
+KKGT,Kalkalighat,Assam,NFR
+KKK,Khakharia,Gujarat,WR
+KKL,KALA BAKRA,Punjab,NR
+KKLR,KAIKOLUR,Andhra Pradesh,SCR
+KKLU,Kaklur,Chhattisgarh,ECoR
+KKN,KHIRKIYA,Madhya Pradesh,WCR
+KKNA,Khunkhuna,Rajasthan,NWR
+KKP,KOT KAPURA,Punjab,NR
+KKRL,Kakrala,Punjab,NR
+KKTA,Kollikhutaha,Bihar,ER
+KKV,Kunkavav Junction,Gujarat,WR
+KKW,KANKAVALI,Maharashtra,KR
+KKZ,Kottarakara,Kerala,SR
+KLAD,KALANAD HALT,Kerala,SR
+KLAR,KULPAHAR,Uttar Pradesh,NCR
+KLB,KIRAOLI,Uttar Pradesh,NCR
+KLCR,Katlicherra,Assam,?
+KLDI,KALDHARI,Andhra Pradesh,SCR
+KLE,Kaithal,Haryana,NR
+KLH,Khemli,Rajasthan,NWR
+KLI,Kauli,Punjab,NR
+KLK,Kalka,Haryana,NR
+KLKR,Kalikapur,West Bengal,ER
+KLL,KALOL JN,Gujarat,WR
+KLM,KADLIMATTI,Karnataka,SWR
+KLMC,KALAMBOLI,Maharashtra,CR
+KLMG,KALAMBOLI GOODS,Maharashtra,CR
+KLNA,KOLHANA HALT,Bihar,?
+KLNK,Kalanaur Kalan,Haryana,NWR
+KLNP,Kalinarayanpur,West Bengal,ER
+KLOD,Kelod,Maharashtra,SECR
+KLPG,KAMALPURGRAM,Chhattisgarh,SECR
+KLPM,KAILASAPURAM,Tamil Nadu,SR
+KLQ,Kilikollur,Kerala,SR
+KLRD,KALI ROAD,Gujarat,WR
+KLRS,KOLARAS,Madhya Pradesh,WCR
+KLSX,Kaulseri,Punjab,NR
+KLT,KULITALAI,Tamil Nadu,SR
+KLV,KELVA ROAD,Maharashtra,WR
+KLW,Kalwan Halt,West Bengal,ER
+KLWL,KILANWALI PUNJAB,Punjab,NR
+KLWN,KALWAN,Haryana,NR
+KLYH,Kallur Yedahli,Karnataka,SWR
+KLYT,Kolayat,Rajasthan,NWR
+KLZ,Keolari,Madhya Pradesh,SECR
+KM,KALEEM,Goa,SWR
+KMA,KAIMA,Madhya Pradesh,WCR
+KMAE,KHAMARGACHHI,West Bengal,ER
+KMAH,KAMATHE,Maharashtra,KR
+KMB,Kalv Amba,Gujarat,WR
+KMBL,KHAMBHALIYA,Gujarat,WR
+KMC,KAMAREDDI,Andhra Pradesh,SCR
+KMD,KODUMUDI,Tamil Nadu,SR
+KMDR,KARIMUDDIN PUR,Uttar Pradesh,NER
+KMLI,KAMLI,Gujarat,WR
+KMLM,Kelamangalam,Tamil Nadu,SWR
+KMLR,Kamalur,Chhattisgarh,ECoR
+KMNP,Kishan Manpura,Rajasthan,NWR
+KMNR,Kamalnagar,Karnataka,SCR
+KMP,KAMLAPUR,Uttar Pradesh,NER
+KMQ,KUMBLA,Kerala,SR
+KMRD,KALAMB ROAD,Maharashtra,CR
+KMSD,Kumar Sadra,Chhattisgarh,ECoR
+KMT,KHAMMAM,Andhra Pradesh,SCR
+KMTI,Kumarhatti,Himachal Pradesh,NR
+KMU,KUMBAKONAM,Tamil Nadu,SR
+KMV,KARMAD,Maharashtra,SCR
+KMZA,Kankra Mirzanagar,West Bengal,ER
+KN,KADALUNDI,Kerala,SR
+KNAD,Kanad,Gujarat,WR
+KNAR,KHANPUR AHIR,Rajasthan,NWR
+KNBR,Kanaibazar,Assam,NFR
+KNC,KANCHANPUR ROAD,Madhya Pradesh,WCR
+KNDI,KANDRORI,Himachal Pradesh,NR
+KNDL,Khandel,Rajasthan,NWR
+KNDP,KHANDIP,Rajasthan,WCR
+KNDR,Kandari,Gujarat,WR
+KNF,Khanudih,Jharkhand,SER
+KNG,Kathunangal,Punjab,NR
+KNGM,Kangam,Gujarat,WR
+KNGR,Kashinagar Halt,Orissa,ECoR
+KNGT,KARNAWAS,Haryana,NWR
+KNH,Konch,Uttar Pradesh,NCR
+KNJ,Krishnanagar City Junction,West Bengal,ER
+KNKT,KANAKOT,Gujarat,WR
+KNL,Kalanwali,Haryana,NWR
+KNLS,KANALAS JN,Gujarat,WR
+KNNA,Khinaniyan,Haryana,NWR
+KNNK,Kanina Khas,Haryana,NWR
+KNO,KUNDGOL,Karnataka,SWR
+KNP,KHANAPUR,Karnataka,SWR
+KNPL,Kandanur Puduvayal,Tamil Nadu,SR
+KNPS,Kendposi,Jharkhand,SER
+KNRG,KANHARGAON NAKA,Maharashtra,SCR
+KNSN,KARNA SUBARNA,West Bengal,ER
+KNSR,KANASAR,Rajasthan,NWR
+KNVT,KINWAT,Maharashtra,SCR
+KNW,KHANDWA,Madhya Pradesh,CR
+KNYR,Kaniuru Halt,Karnataka,SWR
+KODI,KODI,Maharashtra,SCR
+KODN,KODUMUNDA,Kerala,SR
+KODR,Kodinar,Gujarat,WR
+KOF,Marwar Kori,Rajasthan,NWR
+KOHR,Kohir Deccan,Andhra Pradesh,SCR
+KOL,KOLAD,Maharashtra,KR
+KOLI,KESHOLI,Rajasthan,WCR
+KOP,C SHAHU M RAJ KOLHAPUR TERM,Maharashtra,CR
+KOQ,KUTHUR,Tamil Nadu,SR
+KORA,Kora,Gujarat,WR
+KORI,Khori,Haryana,NWR
+KORL,Kural,Gujarat,WR
+KOTI,Koti,Himachal Pradesh,NR
+KOV,KIRLOSKARVADI,Maharashtra,CR
+KOY,KHEROL,Gujarat,WR
+KOZ,KOSMA,Uttar Pradesh,NCR
+KPA,Kanchrapara,West Bengal,ER
+KPDH,Kapurdha Halt,Madhya Pradesh,SECR
+KPE,Kauwapur,Uttar Pradesh,NER
+KPKD,Khapri Kheda,Maharashtra,SECR
+KPKI,QASIMPUR KHERI,Uttar Pradesh,NR
+KPLR,KOPARLAHAR,Himachal Pradesh,NR
+KPQ,KANNAPURAM,Kerala,SR
+KPRR,KOTAPAR ROAD,Chhattisgarh,ECoR
+KPV,KASHIPUR,Uttarakhand,NER
+KQD,KHAIRATABAD DCN,Andhra Pradesh,SCR
+KQI,KALACHAND,Assam,NFR
+KQK,KOTIKULAM,Kerala,SR
+KQL,KANDHLA,Uttar Pradesh,NR
+KQS,Kailaras,Madhya Pradesh,NCR
+KQV,Kinkhed,Maharashtra,CR
+KQY,KHARIKATIA,Assam,NFR
+KR,Kevdi,Gujarat,WR
+KRA,Karepalli,Andhra Pradesh,SCR
+KRBA,Korba,Chhattisgarh,SECR
+KRBO,Karaboh,Madhya Pradesh,SECR
+KRC,Kiroda,Rajasthan,NWR
+KRCD,KHARWA CHANDA,Rajasthan,NWR
+KRD,KARAD,Maharashtra,CR
+KRDH,Koradih,Maharashtra,SECR
+KRDL,Kirandul,Chhattisgarh,ECoR
+KRG,KOREGAON,Maharashtra,CR
+KRGA,KURANGA,Gujarat,WR
+KRH,KHAIRTHAL,Rajasthan,NWR
+KRHR,Kharar,Punjab,NR
+KRJA,Karanja,Maharashtra,CR
+KRJD,KARJODA,Gujarat,NWR
+KRJN,Karanjali Halt,West Bengal,ER
+KRJR,KARJARA,Bihar,ECR
+KRJT,Karanja Town,Maharashtra,CR
+KRKD,KARAKKAD,Kerala,SR
+KRKN,Karkend,West Bengal,SER
+KRKP,KYARKOP,Karnataka,SWR
+KRLR,KARAILA ROAD JN,Madhya Pradesh,ECR
+KRMD,Kuarmunda,Orissa,SER
+KRMG,Kumaramangalam,Tamil Nadu,SR
+KRMI,KARMALI,Goa,KR
+KRNH,Karanahalli,Karnataka,SWR
+KRNI,KRISHNAI,Assam,NFR
+KRNR,Krishnarajanagara,Karnataka,SWR
+KRNU,KONANUR,Karnataka,SWR
+KRO,KURAWAN,Madhya Pradesh,WCR
+KRP,Krishnapur,West Bengal,ER
+KRPR,KAREPUR,Maharashtra,SCR
+KRR,KARUR,Tamil Nadu,SR
+KRSL,Krishnashilla,Uttar Pradesh,ECR
+KRSW,Kohar Singhwala,Punjab,NR
+KRTL,Kartauli,Uttar Pradesh,NER
+KRTN,KIRTI NAGAR,Delhi NCT,NR
+KRUR,Keeranur,Tamil Nadu,SR
+KRW,KHARWA,Rajasthan,NWR
+KRXM,Krishnamohan Halt,West Bengal,ER
+KRY,Kadiri,Andhra Pradesh,SCR
+KRYA,KURRAIYA,Uttar Pradesh,NER
+KRZ,KHARAWAR,Haryana,NR
+KS,KHETA SARAI,Uttar Pradesh,NR
+KSA,KHASA,Punjab,NR
+KSAE,KOSAI,Maharashtra,SCR
+KSAI,Kosadi Halt,Gujarat,WR
+KSAR,KUDALA SANGAM,Karnataka,SWR
+KSBG,Khusta Buzurg,Maharashtra,CR
+KSBP,Keshabpur,West Bengal,SER
+KSC,KASHI CHAK,Bihar,ECR
+KSD,KESHOD,Gujarat,WR
+KSDE,KARSINDHU,Haryana,NR
+KSG,KISHANGARH,Rajasthan,NWR
+KSI,Kosli,Haryana,NWR
+KSJF,Kasganj Mg,Uttar Pradesh,NER
+KSMB,KASTLA KASMABAD,Bihar,ECR
+KSNR,KHUSHAL NAGAR,Uttar Pradesh,NER
+KSU,KUSHTAUR,West Bengal,SER
+KSUA,Kashipura,Gujarat,WR
+KT,KUMTA,Karnataka,KR
+KTAL,Kathalal,Gujarat,WR
+KTBR,Kasturba Nagar,Tamil Nadu,SR
+KTDD,KATAIYA DANDI,Uttar Pradesh,NCR
+KTE,KATNI,Madhya Pradesh,WCR
+KTF,KOT FATTEH,Punjab,NR
+KTGD,KOTH GANGAD,Gujarat,WR
+KTGM,Kayasthagram,Assam,NFR
+KTHA,KHUTAHA,Madhya Pradesh,WCR
+KTHD,Kothari Road,Chhattisgarh,SECR
+KTHU,KATHUA,Jammu and Kashmir,NR
+KTI,KANTI,Bihar,ECR
+KTK,KYATANEAKERI RD,Karnataka,SWR
+KTKD,KATANGI KHURD,Madhya Pradesh,WCR
+KTKH,Kotlakheri,Madhya Pradesh,WR
+KTKL,KOTLI KALAN,Punjab,NR
+KTKR,Kumtha Khurd,Maharashtra,SCR
+KTLA,KATKOLA JN,Gujarat,WR
+KTLR,KANTHALIYA ROAD,West Bengal,ER
+KTM,KUTRALAM,Tamil Nadu,SR
+KTMA,KOTMA,Madhya Pradesh,SECR
+KTNA,Kathana,Gujarat,WR
+KTNI,Kapustalni,Maharashtra,CR
+KTNR,Kirtyanand Nagar,Bihar,ECR
+KTO,KATORA,Chhattisgarh,SECR
+KTOA,KOTANA,Rajasthan,NWR
+KTPK,KOTHA PAKKI,Rajasthan,NR
+KTPM,Kotturpuram,Tamil Nadu,SR
+KTR,KOTHAR,Rajasthan,NWR
+KTRD,Katosan Road,Gujarat,WR
+KTRR,Kathara Road,Uttar Pradesh,NCR
+KTU,KUTTIPPURAM,Kerala,SR
+KTW,KOTDWARA,Uttarakhand,NR
+KTWS,Kathuwas,Haryana,NWR
+KTX,KATAKHAL JN,Assam,NFR
+KTY,Kotturu,Tamil Nadu,SWR
+KTYR,Kottaiyur,Tamil Nadu,SR
+KTZ,KHUTWANSA,Madhya Pradesh,WCR
+KU,KULIKARAI,Tamil Nadu,SR
+KUD,KUDACHI,Karnataka,SWR
+KUDA,KUNDAPURA,Karnataka,KR
+KUDL,KUDAL,Maharashtra,KR
+KUDN,Kudni,Punjab,NR
+KUG,KUSUGALI,Karnataka,SWR
+KUGT,Kumarghat,Tripura,NFR
+KUHI,Kuhi,Maharashtra,SECR
+KUL,KALLAYI,Kerala,SR
+KUMB,KUMARBAGH,Bihar,ECR
+KUND,Kund,Haryana,NWR
+KUP,KUP,Punjab,NR
+KUPR,Khurdpur,Punjab,NR
+KURJ,KHAJURAHO,Madhya Pradesh,NCR
+KURO,Korari,Uttar Pradesh,NR
+KUTI,Khumtai,Assam,NFR
+KUTL,Kuwanthal,Rajasthan,NWR
+KUTR,Kulathur,Tamil Nadu,SR
+KUV,Kundara,Kerala,SR
+KUX,Khirsadoh Junction,Madhya Pradesh,CR
+KV,Kayavarohan,Gujarat,WR
+KVA,KAVAS,Rajasthan,NWR
+KVC,KAPARPURA,Bihar,ECR
+KVE,KAVALANDE,Karnataka,SWR
+KVH,Khambhel,Gujarat,WR
+KVJ,KESHAVGANJ,Rajasthan,NWR
+KVK,KAVATHE MAHANKL,Maharashtra,CR
+KVL,KIZHELUR,Tamil Nadu,SR
+KVLR,Karuvalli,Tamil Nadu,SWR
+KVLS,Karakavalasa,Andhra Pradesh,ECoR
+KVM,Kavutaram,Andhra Pradesh,SCR
+KVNJ,Kapadvanj,Gujarat,WR
+KVO,Kevdi Road,Gujarat,WR
+KVS,KALSUR,Karnataka,SWR
+KVTA,KARUVATTA HALT,Kerala,SR
+KWAE,KATWA,West Bengal,ER
+KWB,Kaniwara,Madhya Pradesh,SECR
+KWDP,Kakdwip,West Bengal,ER
+KWF,Katwa,West Bengal,ER
+KWGN,Kawargaon,Chhattisgarh,ECoR
+KWH,KACHHWA ROAD,Uttar Pradesh,NER
+KWI,KIVARLI,Rajasthan,NWR
+KWJ,KHOJEWALA,Punjab,NR
+KWM,KAMPUR,Assam,NFR
+KWMD,KUMBHAWAS MUNDA,Haryana,NR
+KWW,Kuswa,Uttar Pradesh,NCR
+KXA,Kuanriya,Rajasthan,NWR
+KXD,Kokalda,Maharashtra,CR
+KXH,KAPURTHALA,Punjab,NR
+KXJ,Karimganj Junction,Assam,NFR
+KXK,Kharkhauda,Uttar Pradesh,NR
+KXL,KAMARBANDHA ALI,Assam,NFR
+KXO,KUDIKADU,Tamil Nadu,SR
+KXT,Ketti,Tamil Nadu,SR
+KXX,KATA ROAD,Maharashtra,SCR
+KY,KARELI,Madhya Pradesh,WCR
+KYBR,Khairatiya Bandh Road,Uttar Pradesh,NER
+KYH,Khairah,Bihar,NER
+KYI,Kalyani,West Bengal,ER
+KYNT,KALYANKOT,Rajasthan,NWR
+KYP,Kalyanpur,West Bengal,ER
+KYS,Kusumkasa,Chhattisgarh,SECR
+KYSD,KAIYAL SEDHAVI,Gujarat,WR
+KYV,KOYILVENNI,Tamil Nadu,SR
+KYY,Kariha,Punjab,NR
+KZA,KHADA,Uttar Pradesh,NER
+KZB,Kurumbur,Tamil Nadu,SR
+KZC,Kulukkalur,Kerala,SR
+KZE,KANHANGAD,Kerala,SR
+KZH,KILA ZAFARGARH,Haryana,NR
+KZI,KHANDRAWALI,Uttar Pradesh,NR
+KZPB,Kazipara Barasat,West Bengal,ER
+KZPR,KAZIPARA,West Bengal,ER
+KZQ,KHIMEL,Rajasthan,NWR
+KZS,KUAKHERA HALT,Uttar Pradesh,NR
+KZT,KULITTHURAI,Tamil Nadu,SR
+KZTW,KULITTURAI WEST,Tamil Nadu,SR
+KZW,KATAR SINGHWALA,Punjab,NR
+KZX,KHUDDA KORALA,Punjab,NR
+KZY,Kayalpattinam,Tamil Nadu,SR
+LAD,Lohardaga,Jharkhand,SER
+LAK,LAKHO,Bihar,ECR
+LAL,LUSHALA,Gujarat,WR
+LAP,Lohapur,West Bengal,ER
+LAT,Lathi,Gujarat,WR
+LAU,Ladnun,Rajasthan,NWR
+LAUL,LAUL,Maharashtra,CR
+LBG,LIMBGAON,Maharashtra,SCR
+LBO,Latabor,Chhattisgarh,SECR
+LBTL,Lebutala,West Bengal,ER
+LBW,Laiburwa Halt,Uttar Pradesh,NER
+LCAE,LALBAGH COURT ROAD,West Bengal,ER
+LCH,Linch,Gujarat,WR
+LCT,LANGCHOLIET,Assam,NFR
+LD,LONDA JN,Karnataka,SWR
+LDCY,LODI COLONY,Delhi NCT,NR
+LDD,Ladkhed,Maharashtra,CR
+LDE,Lokdhikhera,Madhya Pradesh,SECR
+LDK,Ladhuka,Punjab,NR
+LDM,Ledarmer,Rajasthan,NWR
+LDU,Lunidhar,Gujarat,WR
+LEDO,Ledo,Assam,NFR
+LEK,LAKHAKHERA,Madhya Pradesh,WCR
+LER,Lehra,Uttar Pradesh,NER
+LFG,Lower Haflong,Assam,NFR
+LGCE,LAGARGAWAN,Madhya Pradesh,WCR
+LGH,LALGARH JN,Rajasthan,NWR
+LGL,Lalgola,West Bengal,ER
+LGN,Lehgaon,Maharashtra,CR
+LGO,LalgopalGanj,Uttar Pradesh,NR
+LGT,LANGTING,Assam,NFR
+LH,LAHING,Assam,NFR
+LHA,LEHRA GAGA,Punjab,NR
+LHBK,LOTHAL BHURKI,Gujarat,WR
+LHD,LOHOGAD,Maharashtra,SCR
+LHL,LAHOAL,Assam,NFR
+LHLL,Lahli,Haryana,NWR
+LHM,LEHRA MUHABBAT,Punjab,NR
+LHN,LACHYAN,Maharashtra,SWR
+LHU,Loharu,Haryana,NWR
+LHW,Loharwara,Rajasthan,NWR
+LIG,Linga,Madhya Pradesh,SECR
+LING,Ling,Maharashtra,CR
+LKA,LANKA,Assam,NFR
+LKBL,LAKHABAWAL,Gujarat,WR
+LKDU,Lankalakoderu,Andhra Pradesh,SCR
+LKG,LAMSAKHANG,Assam,NFR
+LKKA,Lal Kuan,Uttarakhand,NER
+LKMN,Lokmanya Nagar,Madhya Pradesh,WR
+LKN,LAKHMINIA,Bihar,ECR
+LKPL,LAKDIKAPUL,Andhra Pradesh,SCR
+LKPR,Lakshmikantpur,West Bengal,ER
+LKQ,Laukaha Bazar,Bihar,ECR
+LKS,LUNKARANSAR,Rajasthan,NWR
+LKSH,LAKSHMINARAYANAPURAM,Andhra Pradesh,SCR
+LKT,HULKOTI,Karnataka,SWR
+LKU,LAL KUAN,Uttarakhand,NER
+LKW,Lakhewali,Punjab,NR
+LKX,LAKSHMIPUR,West Bengal,ER
+LKY,LAKHMAPUR,Karnataka,SWR
+LKZ,LAKADIYA,Gujarat,WR
+LLBR,Lalabazar,Assam,?
+LLJ,LalGanj,Uttar Pradesh,NR
+LLP,Lalitgram,Bihar,ECR
+LLU,LALRU,Punjab,NR
+LM,LIMBDI,Gujarat,WR
+LMA,LAMBIYA,Rajasthan,NWR
+LMB,Limbara,Gujarat,WR
+LMC,LAKHAMANCHI,Gujarat,WR
+LMD,LINGANENIDODDI,Andhra Pradesh,SCR
+LMG,LUMDING JN,Assam,NFR
+LMN,Lachhmanpur,Uttar Pradesh,NR
+LMNR,LAKSHMIBAI NAGAR,Madhya Pradesh,WR
+LMO,LILIYA MOTA,Gujarat,WR
+LMP,LAKHIMPUR,Uttar Pradesh,NER
+LMT,ALMATTI,Karnataka,SWR
+LMU,Limarua,Madhya Pradesh,SECR
+LNA,LAMANA,Rajasthan,NWR
+LNH,Lachhmangarh Sikar,Rajasthan,NWR
+LNK,LOHIAN KHAS JN,Punjab,NR
+LNN,LONAND,Maharashtra,CR
+LNO,Lohna Road,Bihar,ECR
+LNP,LANGARPETH,Maharashtra,CR
+LNS,LUNSU HALT,Himachal Pradesh,NR
+LNT,LINGTI,Maharashtra,?
+LO,LOLIYA,Gujarat,WR
+LOD,Lekoda,Madhya Pradesh,WR
+LOG,LOHGARA,Uttar Pradesh,NCR
+LOHA,Loha,Rajasthan,NWR
+LOK,Loknath,West Bengal,ER
+LOV,Lovedale,Tamil Nadu,SR
+LP,LALAPET,Tamil Nadu,SR
+LPJ,LALPUR JAM,Gujarat,WR
+LPN,LAOPANI,Assam,NFR
+LPNR,LAJPAT NAGAR,Delhi NCT,NR
+LPR,LILAPUR ROAD,Gujarat,WR
+LPTA,LONGPATIA,Assam,NFR
+LPU,Lakhpuri,Maharashtra,CR
+LPW,Loharpurwa,Uttar Pradesh,NER
+LR,LADPURA,Rajasthan,NWR
+LRD,LAR ROAD,Uttar Pradesh,NER
+LRI,Lihuri Halt,Andhra Pradesh,ECoR
+LRU,LALPUR UMRI,Rajasthan,WCR
+LSD,LUSADIYA,Gujarat,NWR
+LSG,Lawa Sardargarh,Rajasthan,NWR
+LSN,Lasina,Maharashtra,CR
+LSR,LASUR,Maharashtra,SCR
+LTA,Lamta,Madhya Pradesh,SECR
+LTD,LATHIDAD,Gujarat,WR
+LTK,Lathikata,Orissa,SER
+LTR,LAKHTAR,Gujarat,WR
+LTRR,LATUR ROAD,Maharashtra,SCR
+LUNI,LUNI JN,Rajasthan,NWR
+LUR,LATUR,Maharashtra,CR
+LUSA,LUSA,Uttar Pradesh,NCR
+LVR,Lokvidyapith Nagar,Uttar Pradesh,NER
+LWR,ALNAVAR JN,Karnataka,SWR
+LWS,LUKWASA,Madhya Pradesh,WCR
+LXA,LAKSWA,Assam,NFR
+LXR,LUNSERIYA,Gujarat,WR
+LYD,Layabad,Jharkhand,SER
+MAA,MAVAL,Rajasthan,NWR
+MAAR,Malhar,Rajasthan,?
+MABD,MAHBUBABAD,Andhra Pradesh,SCR
+MAD,MADDUR,Karnataka,SWR
+MADA,Maonda,Rajasthan,NWR
+MADR,MADURE,Maharashtra,KR
+MAE,Matheran,Maharashtra,CR
+MAH,Madhoganj,Uttar Pradesh,NR
+MAHE,MAHE,Puducherry,SR
+MAI,MEHSI,Bihar,ECR
+MAJN,MANGALORE JN,Karnataka,SR
+MAK,Mallikpur,West Bengal,ER
+MAKH,MOKHAMPURA,Rajasthan,NWR
+MALA,MALA,Uttar Pradesh,NER
+MANI,Mani Halt,Bihar,ECR
+MANK,MANKI,Karnataka,KR
+MANU,Manu,Tripura,NFR
+MANW,MANWA,Uttar Pradesh,NER
+MAO,MADGAON,Goa,KR
+MAQ,MANGALORE CNTL,Karnataka,SR
+MARD,Mavur Road,Tamil Nadu,SR
+MASK,MAISAR KHANA,Punjab,NR
+MAUR,MAUR,Punjab,NR
+MAV,MARIAMMANKOVIL,Tamil Nadu,SR
+MAX,Mangudi,Tamil Nadu,SR
+MAY,MARIAHU,Uttar Pradesh,NR
+MBA,MAHOBA,Uttar Pradesh,NCR
+MBB,Murshidabad,West Bengal,ER
+MBF,Munabao,Rajasthan,NWR
+MBG,MAIBANG,Assam,NFR
+MBGA,Marwar Bagra,Rajasthan,NWR
+MBH,Mobha Road,Gujarat,WR
+MBNL,Marwar Bhinmal,Rajasthan,NWR
+MBO,Mairabari,Assam,NFR
+MBP,MOHIBULLAPUR,Uttar Pradesh,NER
+MBS,MADHOSINGH,Uttar Pradesh,NER
+MBSK,Marwar Balia,Rajasthan,NWR
+MBT,MARWAR BIRTHI,Rajasthan,NWR
+MBU,MELPATTAM BAKKAM,Tamil Nadu,SR
+MBV,Mirzapur Bachhaud,Haryana,NWR
+MBW,Malwara,Rajasthan,NWR
+MBY,MANDI DABWALI,Haryana,NWR
+MC,MANDAPAM CAMP,Tamil Nadu,SR
+MCF,Manik Chauree Halt,Chhattisgarh,SECR
+MCJ,MANJATTIDAL,Tamil Nadu,SR
+MCLA,Macherla,Andhra Pradesh,SCR
+MCLE,MANCHILI,Andhra Pradesh,SCR
+MCPK,Chepauk,Tamil Nadu,SR
+MCPT,Chintadripet,Tamil Nadu,SR
+MCQ,MIRCHADHORI,Madhya Pradesh,ECR
+MCU,Mulacalacheruvu,Andhra Pradesh,SCR
+MCV,MACHARYA,Uttar Pradesh,NR
+MD,MADAR,Rajasthan,NWR
+MDB,MANDOR,Rajasthan,NWR
+MDBP,Madhabpur,West Bengal,ER
+MDCR,Masaudhi Court Halt,Bihar,?
+MDD,MALAD,Maharashtra,WR
+MDDG,Malad Gaon,Maharashtra,CR
+MDE,Makhdumpur Gaya,Bihar,ECR
+MDF,MURADI,West Bengal,SER
+MDGR,Manendragarh,Madhya Pradesh,SECR
+MDHA,Madhada,Gujarat,WR
+MDKD,MADHUKUNDA,West Bengal,SER
+MDL,MANDAL,Rajasthan,NWR
+MDLA,MUNDLANA,Haryana,NR
+MDLE,Mandar Hill,Bihar,ER
+MDLL,MUDDALINGAHALLI,Karnataka,SWR
+MDN,MIDNAPORE,West Bengal,SER
+MDNP,Madanpur Halt,Jharkhand,ER
+MDNR,MODINAGAR,Uttar Pradesh,NR
+MDPA,MANDPIYA,Rajasthan,NWR
+MDPB,MADHOPUR PUNJAB,Punjab,NR
+MDPR,MODPUR,Gujarat,WR
+MDR,MADHIRA,Andhra Pradesh,SCR
+MDRA,MEDRA,Gujarat,WR
+MDRR,MADHAVNAGAR ROA,Madhya Pradesh,WCR
+MDS,MANDASOR,Madhya Pradesh,WR
+MDSA,Modasa,Gujarat,WR
+MDT,MADARIHAT,West Bengal,NFR
+MDVB,Mandar Vidyapith Halt,Bihar,ER
+MDVL,MANDAVALLI,Andhra Pradesh,SCR
+MDVR,MADHAVNAGAR,Maharashtra,CR
+ME,MASAIPET,Andhra Pradesh,SCR
+MED,MEDCHAL,Andhra Pradesh,SCR
+MEJ,VANCHIMANIYACHI,Tamil Nadu,SR
+MEKM,Melakkonnakkulam,Tamil Nadu,SR
+MEM,MAU AIMMA,Uttar Pradesh,NR
+MEQ,MALETHU KANAK,Uttar Pradesh,NR
+MES,MADURAI EAST,Tamil Nadu,SR
+MET,MALERKOTLA,Punjab,NR
+MEW,Marhaura,Bihar,NER
+MEX,MUKERIAN,Punjab,NR
+MFJ,Muftiganj,Uttar Pradesh,NER
+MFM,MAHALAM,Punjab,NR
+MFQ,MAHROI,Madhya Pradesh,WCR
+MFR,Mandla Fort,Madhya Pradesh,SECR
+MFX,MADARAHA,Uttar Pradesh,NCR
+MG,Modelgram,Punjab,NR
+MGAE,Morgram,West Bengal,ER
+MGB,Mudigubba,Andhra Pradesh,SCR
+MGC,MUGAT,Maharashtra,SCR
+MGD,MUGAD,Karnataka,SWR
+MGE,MIGRENDISA,Assam,NFR
+MGF,Mandagere,Karnataka,SWR
+MGG,MANGLIYA GAON,Madhya Pradesh,WR
+MGI,Manigachi,Bihar,ECR
+MGKM,Mungiakami,Tripura,NFR
+MGL,MANGELA,Karnataka,?
+MGLE,MANIGRAM,West Bengal,ER
+MGLP,MANGOLPURI,Delhi NCT,NR
+MGM,Muragacha,West Bengal,ER
+MGO,MAHISGAON,Maharashtra,CR
+MGR,Munger,Bihar,ER
+MGRP,MEGH RAJ PURA,Himachal Pradesh,NR
+MGRR,MAGARPUR,Uttar Pradesh,NCR
+MGT,Magra Hat,West Bengal,ER
+MGVK,Malegaon Vyenku,Maharashtra,SECR
+MGWD,Mahngarwal Doaba,Punjab,NR
+MGWN,MAHGAWAN HALT,Uttar Pradesh,NR
+MGX,Mailongdisa,Assam,NFR
+MHAD,Mohadi Pragane Laling,Maharashtra,CR
+MHBG,Mahadev Buzurg,Uttar Pradesh,NER
+MHBZ,Mahtha Bazar,Uttar Pradesh,NER
+MHC,Masrakh,Bihar,NER
+MHDA,MAHDEIYA,Madhya Pradesh,ECR
+MHDP,Mahadevpara,Gujarat,WR
+MHF,Mohari Junction,Rajasthan,NCR
+MHI,Manihari,Bihar,NFR
+MHJ,MAHAJAN,Rajasthan,NWR
+MHL,MAHWAL,Bihar,ECR
+MHMB,MAHIMBA,Maharashtra,SCR
+MHN,Mahanadi,West Bengal,NFR
+MHO,MAHPUR,Uttar Pradesh,NER
+MHOW,Mhow,Madhya Pradesh,WR
+MHQ,Mahuda,Jharkhand,SER
+MHRG,Mahendragarh,Haryana,NWR
+MHRL,Mahrail,Bihar,ECR
+MHTR,MALIHATI TALIBPUR ROAD,West Bengal,ER
+MHU,Manheru,Haryana,NWR
+MHUA,Mahudha,Gujarat,WR
+MHUR,Mohanpur,Jharkhand,ER
+MHV,MAHUVA JN,Gujarat,WR
+MIAL,Milaoli,Madhya Pradesh,NCR
+MIAN,MIANGRAM,West Bengal,ER
+MIH,MIHRAWAN,Uttar Pradesh,NR
+MIJ,Majhdia,West Bengal,ER
+MIM,Maniram,Uttar Pradesh,NER
+MIN,Mihinpurwa,Uttar Pradesh,NER
+MINA,MIYANA,Madhya Pradesh,WCR
+MIO,Molisar,Rajasthan,NWR
+MIQ,MIRHAKUR,Uttar Pradesh,NCR
+MIRA,MIRA ROAD,Maharashtra,WR
+MIW,Mighauna,Uttar Pradesh,NER
+MJ,MARWAR JN,Rajasthan,NWR
+MJE,MUJNAL,West Bengal,NFR
+MJG,MAJHAGAWAN,Madhya Pradesh,WCR
+MJHL,MAJADA HALT,Uttar Pradesh,NR
+MJHR,MAJHIARI,Uttar Pradesh,NCR
+MJL,MAJHOWLIA,Bihar,ECR
+MJN,Makum Junction,Assam,NFR
+MJNL,MAJRI NANGAL,Rajasthan,NWR
+MJO,MAJORDA,Goa,KR
+MJPB,Manjhra Purab,Uttar Pradesh,NER
+MJS,MANJESHWAR,Kerala,SR
+MJV,Manjhagarh,Bihar,NER
+MJZ,Majhola Pakarya,Uttarakhand,NER
+MKD,MARKUNDI,Madhya Pradesh,WCR
+MKDD,MUKUNDWADI HALT,Maharashtra,SCR
+MKDN,Morkadhana,Madhya Pradesh,CR
+MKH,MALAKHERA,Rajasthan,NWR
+MKHI,Makhi,Uttar Pradesh,NR
+MKHR,MARWAR KHARA,Rajasthan,NWR
+MKI,BAPUDHAM MOTIHARI,Bihar,ECR
+MKLI,MAKRAULI,Haryana,NR
+MKM,Marikuppam,Karnataka,SWR
+MKP,MANIKPUR JN,Uttar Pradesh,NCR
+MKR,MADDIKERA,Andhra Pradesh,SCR
+MKRA,MAKRERA,Rajasthan,NWR
+MKRD,Machhakunda,Orissa,ECoR
+MKRL,Moti Koral,Gujarat,WR
+MKS,Muktsar,Punjab,NR
+MKSR,Mokalsar,Rajasthan,NWR
+MKT,Mukhtiar Balwar,Madhya Pradesh,WR
+MKY,MEKKUDI,Tamil Nadu,SR
+MLAR,MALANPUR,Madhya Pradesh,NCR
+MLB,MODNIMB,Maharashtra,CR
+MLC,MALKISAR,Rajasthan,NWR
+MLDE,MADLAUDA,Haryana,NR
+MLG,MALHARGARH,Madhya Pradesh,WR
+MLGH,Mandalgarh,Rajasthan,WCR
+MLGT,MALLAPPA GATE,Andhra Pradesh,SCR
+MLH,MANAKLAO,Rajasthan,NWR
+MLHA,MALIYA HATINA,Gujarat,WR
+MLHS,Light House,Tamil Nadu,SR
+MLI,MANGALIYAWAS,Rajasthan,NWR
+MLKA,Maluka,Jharkhand,SER
+MLKH,Mulewal Khaihra,Punjab,NR
+MLMG,MALLEMADUGU,Andhra Pradesh,SCR
+MLN,MAILANI,Uttar Pradesh,NER
+MLP,MALLAPUR,Karnataka,SWR
+MLQ,Malkera Junction,Jharkhand,SER
+MLSA,MALLASANDRA,Karnataka,SWR
+MLSR,Malsar,Gujarat,WR
+MLSU,MALSAILU,Maharashtra,SCR
+MLTR,Melattur,Kerala,SR
+MLW,Mallanwan,Uttar Pradesh,NR
+MLX,Mullanpur,Punjab,NR
+MLYA,Maliya,West Bengal,ER
+MLZ,MALARNA,Rajasthan,WCR
+MM,MUMBAI MAHIM JN,Maharashtra,WR
+MMC,MAHAMANDIR,Rajasthan,NWR
+MMD,Maheshmunda,Jharkhand,ER
+MME,Mul Marora,Maharashtra,SECR
+MMG,Madhyamgram,West Bengal,ER
+MMH,MAHADANAPURAM,Tamil Nadu,SR
+MML,MADAN MAHAL,Madhya Pradesh,WCR
+MMM,MANDAPAM,Tamil Nadu,SR
+MMP,MAMBALAPPATTU JN,Tamil Nadu,SR
+MMY,MARWAR MATHANYA,Rajasthan,NWR
+MNDR,MANDI DHANAURA,Uttar Pradesh,NR
+MNDY,Mandaveli,Tamil Nadu,SR
+MNGT,MYSORE NEW GOOD,Karnataka,SWR
+MNGV,Mota Miya Mangrol,Gujarat,WR
+MNHA,Mindha,Rajasthan,NWR
+MNHL,MAJHAIRAN HIMACHAL,Himachal Pradesh,NR
+MNI,MANGAON,Maharashtra,KR
+MNJR,Manjhlepur,Uttar Pradesh,NR
+MNKB,MIYONKA BARA,Rajasthan,NWR
+MNKN,MANIKALAN HALT,Uttar Pradesh,NR
+MNL,MINCHNAL,Karnataka,SWR
+MNLI,Manali Halt,Tamil Nadu,SR
+MNM,MANAMADURAI JN,Tamil Nadu,SR
+MNME,Manamadurai East,Tamil Nadu,SR
+MNO,MEHNAR ROAD,Bihar,ECR
+MNQ,MAINPURI,Uttar Pradesh,NCR
+MNS,Manshahi,Bihar,NFR
+MNSR,MANAKSAR,Rajasthan,NWR
+MNWL,MANWAL,Jammu and Kashmir,NR
+MNZ,MANANI,Uttar Pradesh,NR
+MOAR,Manipur Bagan,Assam,?
+MOB,MANOHARABAD,Andhra Pradesh,SCR
+MOBD,Moabund,Assam,NFR
+MOG,MOHIUDDINNAGAR,Bihar,ECR
+MOGA,Moga,Punjab,NR
+MOI,MORI BERA,Rajasthan,NWR
+MOJ,MOHANA,Madhya Pradesh,WCR
+MOL,MULI ROAD,Gujarat,WR
+MOM,Maman,Uttar Pradesh,NR
+MOMU,Molakalmuru,Karnataka,SWR
+MON,Modran,Rajasthan,NWR
+MONJ,MONGLAJHORA,Assam,NFR
+MOPR,MOHANPURA,Rajasthan,NR
+MORA,MORAIYA,Gujarat,WR
+MOT,MALOUT,Punjab,NR
+MOTA,MOTA,Uttar Pradesh,NCR
+MOTC,MOTICHUR,Uttarakhand,NR
+MOZ,MUZAFFARNAGAR,Uttar Pradesh,NR
+MP,MELAPPALAIYAM,Tamil Nadu,SR
+MPC,Muttampatti,Tamil Nadu,SWR
+MPE,Malatipur,West Bengal,ER
+MPG,Manpur Nagaria,Uttar Pradesh,NER
+MPJ,Madanpur,West Bengal,ER
+MPKT,CHENNAI PARK TOWN,Tamil Nadu,SR
+MPL,Madanapalle Road,Andhra Pradesh,SCR
+MPLE,MAHIPAL,West Bengal,ER
+MPLM,MARTHIPALAYAM,Tamil Nadu,SR
+MPLR,MAHIPAL ROAD,West Bengal,ER
+MPML,Mohapani Mal,Madhya Pradesh,SECR
+MPN,Madhyampur,West Bengal,ER
+MPRD,Mathurapur Road,West Bengal,ER
+MPT,Mangalampeta,Andhra Pradesh,SCR
+MPUE,MAINPURI KACHRI,Uttar Pradesh,NCR
+MQ,Mannargudi,Tamil Nadu,SR
+MQC,MUNDKA,Delhi NCT,NR
+MQL,MIRKHAL,Maharashtra,SCR
+MQP,Makrandpur,Uttar Pradesh,NER
+MQQ,Markahandi U Halt,Madhya Pradesh,SECR
+MQS,Malsian Shahkot,Punjab,NR
+MQW,Mallannagar,Uttar Pradesh,NER
+MQX,MERALGRAM,Jharkhand,ECR
+MQZ,MOTA JADRA,Gujarat,WR
+MRB,MUNIRABAD,Karnataka,SWR
+MRD,Manund,Gujarat,WR
+MRDD,Mordar,Madhya Pradesh,SCR
+MRDW,MURDESHWAR,Karnataka,KR
+MRF,Marpalli,Andhra Pradesh,SCR
+MRG,Margherita,Assam,NFR
+MRHA,Murahara,Bihar,?
+MRHT,MORANHAT,Assam,NFR
+MRIJ,Murliganj,Bihar,ECR
+MRJ,MIRAJ JN,Maharashtra,CR
+MRJD,Marajdwa,Bihar,ECR
+MRL,MAROLI,Gujarat,WR
+MRLI,Murli Halt,Jharkhand,ER
+MRPR,MAU RANIPUR,Uttar Pradesh,NCR
+MRTL,MIRTHAL,Punjab,NR
+MRTY,MURTI,Maharashtra,SCR
+MRU,MUMBAI MATUNGA ROAD,Maharashtra,WR
+MRV,MARSUL,Maharashtra,SCR
+MRWS,Marwar Ranawas,Rajasthan,NWR
+MRX,MURUD,Maharashtra,CR
+MRZA,MIRZA,Assam,NFR
+MSD,BOMBAY MASJID,Maharashtra,CR
+MSDL,Mahisadal,West Bengal,SER
+MSH,MAHESANA JN,Gujarat,WR
+MSP,MANSURPUR,Uttar Pradesh,NR
+MSQ,Marwar Ratanpur,Gujarat,NWR
+MSR,MASUR,Maharashtra,CR
+MSRP,MURHESI RAMPUR,Uttar Pradesh,WCR
+MSS,Masarahalli,Karnataka,SWR
+MSSD,Maheshari Sandhuan,Punjab,NR
+MSTH,Misrikh Tirath,Uttar Pradesh,NR
+MSZ,MANSA,Punjab,NR
+MT,Matera,Uttar Pradesh,NER
+MTA,MATHELA,Madhya Pradesh,WCR
+MTAP,Matania Anantpur,West Bengal,ER
+MTC,MEERUT CITY,Uttar Pradesh,NR
+MTCN,Triplicane,Tamil Nadu,SR
+MTFA,MERTALA PHALEYA,West Bengal,ER
+MTH,MATAUNDH,Uttar Pradesh,NCR
+MTHP,MITHAPUR,Gujarat,WR
+MTJL,Motijheel,Madhya Pradesh,NCR
+MTJR,MOTERJHAR,Assam,NFR
+MTM,Machilipatnam,Andhra Pradesh,SCR
+MTMI,MOTIMARI,Andhra Pradesh,SCR
+MTMY,Thirumayilai,Tamil Nadu,SR
+MTND,Mattagajpur,Orissa,ECoR
+MTNL,MUTTARASANALLUR,Tamil Nadu,SR
+MTP,Mettupalayam,Tamil Nadu,SR
+MTPC,MOTIPURA CHAUKI,Rajasthan,WCR
+MTPR,Raimehatpur,Himachal Pradesh,NR
+MTR,MOTIPUR,Bihar,ECR
+MTT,Mutupet,Tamil Nadu,SR
+MTV,Matalkunta,Andhra Pradesh,SCR
+MUD,MURADNAGAR,Uttar Pradesh,NR
+MUE,MUDKHED,Maharashtra,SCR
+MUGN,MAHUTGAON,Assam,NFR
+MUGR,Manuguru,Andhra Pradesh,SCR
+MUH,Murthiha,Uttar Pradesh,NER
+MUKE,MUKKALI,Kerala,SR
+MULK,MULKI,Karnataka,KR
+MUO,MASANGAON,Madhya Pradesh,WCR
+MUPA,MUPA,Assam,NFR
+MUQ,MARUDUR,Tamil Nadu,SR
+MUT,MEERUT CANT,Uttar Pradesh,NR
+MUUA,MAHUAWA KHURD,Uttar Pradesh,NER
+MUV,MANDUADIH,Uttar Pradesh,NER
+MUZ,MOHIUDDINPUR,Uttar Pradesh,NR
+MV,MAYILADUTURAI JN,Tamil Nadu,SR
+MVC,Mavinkere,Karnataka,SWR
+MVD,MULVAD,Karnataka,SWR
+MVF,MANABAR,Orissa,ECoR
+MVG,MALIGURA,Orissa,ECoR
+MVI,MORBI,Gujarat,WR
+MVJ,MAVLI JN,Rajasthan,NWR
+MVN,MILAVITTAN,Tamil Nadu,SR
+MVO,MANWATH ROAD,Maharashtra,SCR
+MVP,MOKHASA KALVPDI,Andhra Pradesh,SCR
+MVS,MANAVASI,Tamil Nadu,SR
+MVW,Mallividu,Andhra Pradesh,ECoR
+MWA,MANDWA,Madhya Pradesh,CR
+MWF,MAGARDAHA,Uttar Pradesh,ECR
+MWJ,MARWASGRAM,Madhya Pradesh,WCR
+MWK,Mordad Tanda,Maharashtra,CR
+MWM,MALLESWARAM,Karnataka,SWR
+MWR,Mahansar,Rajasthan,NWR
+MWRN,Madwarani,Chhattisgarh,SECR
+MWT,MARWAR LOHWAT,Rajasthan,NWR
+MWW,MAHWA,Rajasthan,NWR
+MWX,MALLANWALA KHAS,Punjab,NR
+MX,Mumbai Mahalakshmi,Maharashtra,WR
+MXA,MARAUDA,Chhattisgarh,SECR
+MXH,MAKHU,Punjab,NR
+MXL,MOKHOLI,Rajasthan,WCR
+MXN,MARIANI JN,Assam,NFR
+MXO,MORTHALA,Rajasthan,NWR
+MXP,Malupota,Punjab,NR
+MXR,MAHUR,Assam,NFR
+MXY,MAHUARIYA,Uttar Pradesh,ECR
+MY,MALLIYAM,Tamil Nadu,SR
+MYA,MANDYA,Karnataka,SWR
+MYD,MANDERDISA,Assam,NFR
+MYE,Mandhali,Punjab,NR
+MYHT,Mayurhat,West Bengal,ER
+MYK,MAYAKONDA,Karnataka,SWR
+MYL,MALLIYALA,Andhra Pradesh,SCR
+MYR,MAIHAR,Madhya Pradesh,WCR
+MYS,MYSORE JN,Karnataka,SWR
+MYU,MAYANOOR,Tamil Nadu,SR
+MYX,METYAL SOHAR,West Bengal,SER
+MZA,MEZENGA S,Assam,NFR
+MZGI,MANZURGARHI,Uttar Pradesh,NCR
+MZH,MAUHARI,Madhya Pradesh,SECR
+MZHL,MAJHAOLI,Madhya Pradesh,WCR
+MZL,MIRZAPALI,Andhra Pradesh,SCR
+MZQ,MAJGAON ASSAM,Assam,NFR
+MZRT,Murtajapur Town,Maharashtra,CR
+MZU,Marandahalli,Tamil Nadu,SWR
+MZW,MANJHWE,Bihar,ECR
+NAB,Nagbhir Junction,Maharashtra,SECR
+NADA,Nada,Gujarat,WR
+NAG,NAGARGALI,Karnataka,SWR
+NAI,Nangi,West Bengal,ER
+NAL,Nal Halt,Rajasthan,?
+NAM,NAMRUP,Assam,NFR
+NAN,NANDGAON ROAD,Maharashtra,KR
+NANA,NANA,Rajasthan,NWR
+NANR,Naranpur,Orissa,ECoR
+NAS,Nasrala,Punjab,NR
+NAU,NADAPURAM ROAD,Kerala,SR
+NAWN,NAWAN,Rajasthan,NWR
+NB,NIMBHORA,Maharashtra,CR
+NBA,Nabha,Punjab,NR
+NBE,New Barrackpore,West Bengal,ER
+NBGH,Nowbagh,Maharashtra,CR
+NBH,NIMBAHERA,Rajasthan,WR
+NBKH,NABA GRAM KANKU,West Bengal,ER
+NBL,NIMBAL,Karnataka,SWR
+NBPH,New Balarampur Halt,West Bengal,ER
+NBU,NARASAMBUDHI,Karnataka,SWR
+NBUE,NIBKARORI,Uttar Pradesh,NCR
+NCH,NAKACHARI,Assam,NFR
+NCJ,NAGERCOIL JN,Tamil Nadu,SR
+NCP,Nishchindapur,West Bengal,ER
+NCPM,Nishchindapur Market Halt,West Bengal,ER
+NCR,Nagore,Tamil Nadu,SR
+NCU,Nallacheruvu,Andhra Pradesh,SCR
+NDAE,NABADWIP DHAM,West Bengal,ER
+NDBT,NANDPUR BHATAULI,Himachal Pradesh,NR
+NDE,NANDRE,Maharashtra,CR
+NDH,Nindhar Benar,Rajasthan,NWR
+NDJ,NANDGANJ,Uttar Pradesh,NER
+NDKR,Nandakumar P.H.,West Bengal,?
+NDM,NIDAMANURU,Andhra Pradesh,SCR
+NDNI,Nidhani,Madhya Pradesh,SECR
+NDPR,NANDAPUR,Maharashtra,SCR
+NDT,Nathdwara,Rajasthan,NWR
+NDU,Nadauj,Bihar,ECR
+NDV,NIDVANDA,Karnataka,SWR
+NDW,Nadwan,Bihar,ECR
+NDY,Nandi Halt,Karnataka,SWR
+NED,HUZUR SAHIB NANDED,Maharashtra,SCR
+NEI,NEOLI,Maharashtra,CR
+NEM,NEMEM,Kerala,SR
+NEMA,Nema Halt,Bihar,?
+NEW,NIVARI,Uttar Pradesh,NCR
+NGA,NINGALA JN,Gujarat,WR
+NGAN,Nagaon,Assam,NFR
+NGE,NAGAR,Chhattisgarh,SECR
+NGL,NANGAL,Uttar Pradesh,NR
+NGLT,NAGLATULA,Rajasthan,NCR
+NGNT,NEW GUNTUR,Andhra Pradesh,SCR
+NGR,ANNIGERI,Karnataka,SWR
+NGRS,NAGROTA SURIYAM,Himachal Pradesh,NR
+NGRT,NAGROTA,Himachal Pradesh,NR
+NGT,NAGAPPATTINAM,Tamil Nadu,SR
+NGTG,New Gitaldaha,West Bengal,NFR
+NGTN,NAGOTHANE,Maharashtra,CR
+NGW,Nauganwan,Madhya Pradesh,WR
+NGX,Nigan,West Bengal,ER
+NHF,Nihasta Halt,Uttar Pradesh,NR
+NHK,NAHARKATIYA,Assam,NFR
+NHM,NANDOL DEHEGAM,Gujarat,WR
+NHR,Nohar,Rajasthan,NWR
+NHY,NAGANAHALLI,Karnataka,SWR
+NID,NIDUR,Tamil Nadu,SR
+NIDI,NIDI,Maharashtra,CR
+NIG,NAIGAON,Maharashtra,WR
+NIIJ,NILAJE,Maharashtra,CR
+NIL,Nilambur Road,Kerala,SR
+NILE,NIMTITA,West Bengal,ER
+NIP,Nizampur,Rajasthan,NWR
+NIR,Nainpur Junction,Madhya Pradesh,SECR
+NIRA,NIRA,Maharashtra,CR
+NIV,NIVASAR,Maharashtra,KR
+NJA,Nagjua,Jharkhand,SER
+NJN,NAOJAN,Assam,NFR
+NJT,NAGERCOIL TOWN,Tamil Nadu,SR
+NKB,NAGRAKOTA,West Bengal,NFR
+NKD,NEKONDA,Andhra Pradesh,SCR
+NKE,NARKATIAGANJ JN,Bihar,ECR
+NKL,Nalikul,West Bengal,ER
+NKR,Nimar Kheri,Madhya Pradesh,WR
+NKRA,Nokhra,Rajasthan,?
+NKW,Nilakantheswar,Orissa,ECoR
+NKX,NAKTISEMRA,Chhattisgarh,ECoR
+NLBR,Nilambazar,Assam,NFR
+NLD,Nalanda,Bihar,ECR
+NLE,NILESHWAR,Kerala,SR
+NLH,NAULTHA,Haryana,NR
+NLI,NAMLI,Madhya Pradesh,WR
+NLN,NAILALUNG,Assam,NFR
+NLQ,Nangal Pathani Halt,Haryana,NWR
+NLRD,NECKLACE ROAD,Andhra Pradesh,SCR
+NLSF,NIYALISH PARA,West Bengal,ER
+NM,Naimisharanya,Uttar Pradesh,NR
+NMA,Nirmali,Bihar,ECR
+NMD,NOMODA,Rajasthan,WCR
+NMDR,Nimdanri,West Bengal,ER
+NMGT,NIMSHIRGAON TAMDALGE,Maharashtra,CR
+NMGY,Numaligarh,Assam,NFR
+NMH,NIMACH,Madhya Pradesh,WR
+NMJ,NIDAMANGALAM,Tamil Nadu,SR
+NMK,Nim Ka Thana,Rajasthan,NWR
+NMKA,Namkhana,West Bengal,ER
+NMN,Namanasamudram,Tamil Nadu,SR
+NMT,NAMTIALI,Assam,NFR
+NMZ,NEW MAL JN,West Bengal,NFR
+NNE,NONERA,Madhya Pradesh,NCR
+NNGE,NARANGI,Assam,NFR
+NNGL,Naya Nangal,Punjab,NR
+NNKR,Nanaksar,Punjab,NR
+NNL,Narnaul,Haryana,NWR
+NNN,NANGUNERI,Tamil Nadu,SR
+NNNL,NANDANI LAGUNIA,Bihar,ECR
+NNO,NANGLOI,Delhi NCT,NR
+NNP,Nanpara Junction,Uttar Pradesh,NER
+NNU,Nangal Mundi,Haryana,NWR
+NNW,NARAYANPUR TATWAR,Rajasthan,WCR
+NNX,NANAUTA,Uttar Pradesh,NR
+NOH,Nigohi,Uttar Pradesh,NER
+NOLI,NOLI,Uttar Pradesh,NR
+NOMD,Noamundi,Jharkhand,SER
+NPB,Nagapattinam Beach,Tamil Nadu,SR
+NPK,NORTH PANAKUDI,Tamil Nadu,SR
+NPM,NELLAIKUPPAM,Tamil Nadu,SR
+NPNR,NEPANAGAR,Madhya Pradesh,CR
+NPR,Nepalganj Road,Uttar Pradesh,NER
+NPRD,NAGPUR ROAD,Chhattisgarh,SECR
+NPS,Napasar,Rajasthan,NWR
+NPT,NARASINGAMPET,Tamil Nadu,SR
+NPU,Nadiapur,Tripura,NFR
+NPV,Narpatganj,Bihar,ECR
+NPX,NARINDARPURA,Punjab,NR
+NRD,NARODA,Gujarat,WR
+NRGR,NARANJIPUR,Madhya Pradesh,WR
+NRI,NARAINA,Rajasthan,NWR
+NRJ,Narimogaru,Karnataka,SWR
+NRK,NARAIKKINAR,Tamil Nadu,SR
+NRKE,Nari Khetri,Rajasthan,NWR
+NRKP,Narkopi,Jharkhand,SER
+NRM,Nurmahal,Punjab,NR
+NRNR,Nurnagar,Uttar Pradesh,NR
+NRO,Nakodar Junction,Punjab,NR
+NROD,NARI ROAD,Gujarat,WR
+NRPD,Narayanpet Road,Karnataka,SCR
+NRPM,Narayanpur Murli Halt,Bihar,ECR
+NRPR,Narendrapur Halt,West Bengal,ER
+NRUR,Nareshwar Road,Gujarat,WR
+NRV,NARIYAR,Bihar,ECR
+NRVR,NARAINA VIHAR,Delhi NCT,NR
+NRW,NARWANA JN,Haryana,NR
+NRWI,Narwasi,Rajasthan,NWR
+NRY,Nyoriya Husenpur,Uttar Pradesh,NER
+NS,Narasapur,Andhra Pradesh,SCR
+NSA,Nishangara,Uttar Pradesh,NER
+NSD,NASIRABAD,Rajasthan,NWR
+NSF,Nasibpur,West Bengal,ER
+NSL,NAGARSOL,Maharashtra,SCR
+NSP,NALLA SOPARA,Maharashtra,WR
+NSS,Nawanshahr Doaba Junction,Punjab,NR
+NSU,NISUI,Uttar Pradesh,NR
+NTA,Netra,West Bengal,ER
+NTG,NURSRATABAD KHARKHAR,Uttar Pradesh,NR
+NTM,Narthamalai,Tamil Nadu,SR
+NTR,NITTUR,Karnataka,SWR
+NTS,Nattrasankottai,Tamil Nadu,SR
+NTSK,NEW TINSUKIA JN,Assam,NFR
+NTT,NATHAPETTAI,Tamil Nadu,SR
+NTU,NIGATPUR,Uttar Pradesh,NER
+NTV,Nautanwa,Uttar Pradesh,NER
+NTW,NANJANGUD TOWN,Karnataka,SWR
+NTZ,NATHWANA,Rajasthan,NWR
+NU,NARSINGHPUR,Madhya Pradesh,WCR
+NUA,Nua,Rajasthan,NWR
+NUD,NAVAGADH,Gujarat,WR
+NUH,Naugarh,Uttar Pradesh,NER
+NUIH,Neuri Halt,Bihar,ECR
+NUJ,Nujella,Andhra Pradesh,SCR
+NUPR,NURPUR ROAD,Punjab,NR
+NUQ,NAGAR UNTARI,Jharkhand,ECR
+NVC,NAGALWANCHA,Andhra Pradesh,SCR
+NVF,NAGAVANGALA,Karnataka,SWR
+NVG,Nawagaon,Madhya Pradesh,CR
+NVL,Neyveli,Tamil Nadu,SR
+NVLN,NAWALGOHAN,Maharashtra,SCR
+NVRD,NAVADE ROAD,Maharashtra,CR
+NVS,NAVSARI,Gujarat,WR
+NVT,NAVIPET,Andhra Pradesh,SCR
+NVU,NAVALUR,Karnataka,SWR
+NWA,Nagarwara,Madhya Pradesh,SECR
+NWB,NIWAS ROAD,Madhya Pradesh,WCR
+NWD,NAWADIH,Bihar,ECR
+NWH,Nawalgarh,Rajasthan,NWR
+NWMS,NOAPARA MAHISHA,West Bengal,ER
+NWR,NIWAR,Madhya Pradesh,WCR
+NXR,Nagsar,Uttar Pradesh,ECR
+NYG,Nayagarh,Orissa,?
+NYH,NAYANDAHALLI,Karnataka,SWR
+NYY,NEYYATTINKARA,Kerala,SR
+NZB,NIZAMABAD,Andhra Pradesh,SCR
+NZH,Nidaghatta,Karnataka,?
+NZR,NAZIRA,Assam,NFR
+NZT,Nazareth,Tamil Nadu,SR
+OBM,Obalapuram,Andhra Pradesh,SWR
+OBR,OBRA DAM,Uttar Pradesh,ECR
+OCH,ODHANIYA CHACHA,Rajasthan,NWR
+OD,Od,Gujarat,WR
+ODB,OODLABARI,West Bengal,NFR
+ODM,ONDAGRAM,West Bengal,SER
+OEL,OEL,Uttar Pradesh,NER
+OGM,Oorgaum,Karnataka,SWR
+OKD,OKHA MADHI,Gujarat,WR
+OKHA,OKHA,Gujarat,WR
+OM,Omkareshwar Road,Madhya Pradesh,WR
+OND,Aunlajori Junction,Orissa,SER
+ONR,Coonoor,Tamil Nadu,SR
+ORC,ORCHHA,Uttar Pradesh,NCR
+ORDI,ORDI,Rajasthan,WR
+ORKI,ORKI,Rajasthan,NR
+OSA,AUSA ROAD,Maharashtra,CR
+OSN,OSIYAN,Rajasthan,NWR
+OSRA,Osra,Madhya Pradesh,WR
+OTD,Ootwar,Rajasthan,NCR
+OTN,OATING,Assam,NFR
+OTR,MOTURU,Andhra Pradesh,SCR
+PAD,PARDI,Gujarat,WR
+PAGM,Pennada Agraharam,Andhra Pradesh,SCR
+PAL,PALASNER,Madhya Pradesh,WCR
+PALI,Pali,Rajasthan,NWR
+PALM,PALAIYAM,Tamil Nadu,SR
+PALR,PALUR,Tamil Nadu,SR
+PANP,PANDAVAPURA,Karnataka,SWR
+PAPM,PALAT POTARAM,Andhra Pradesh,SCR
+PAQ,PADIYA NAQLA,Uttarakhand,NER
+PARD,PATHRAD,Maharashtra,SCR
+PARH,PARAKHEDA,Madhya Pradesh,WCR
+PAS,PASUR,Tamil Nadu,SR
+PASA,PARASHSHALA,Kerala,SR
+PASG,Panisagar,Tripura,NFR
+PAU,PURNA JN,Maharashtra,SCR
+PAV,Pedana,Andhra Pradesh,SCR
+PAVI,Pavi,Gujarat,WR
+PAW,PANDABESWAR,West Bengal,ER
+PAY,PAYYANUR,Kerala,SR
+PAZ,PAYANGADI,Kerala,SR
+PBA,PIARDOBA,West Bengal,SER
+PBE,PILIBHIT JN,Uttar Pradesh,NER
+PBJM,Pabnawa Jasmahinder Halt,Haryana,NR
+PBM,PAMBAN JN,Tamil Nadu,SR
+PBN,PARBHANI JN,Maharashtra,SCR
+PBR,PORBANDAR,Gujarat,WR
+PBS,Purab Sarai,Bihar,ER
+PBV,Paliba,Orissa,ECoR
+PBW,PANTNAGAR,Uttarakhand,NER
+PCC,Prachi Road Junction,Gujarat,WR
+PCH,PACHHAPUR,Karnataka,SWR
+PCL,Pulicherla,Andhra Pradesh,SCR
+PCLI,Palachauri,Madhya Pradesh,CR
+PCMK,Pacharmalikpura,Rajasthan,NWR
+PCO,Palayankottai,Tamil Nadu,SR
+PCP,PALSAP,Maharashtra,CR
+PCR,PANCHRA,West Bengal,ER
+PCT,PANCHTALAVDA ROAD,Gujarat,WR
+PCU,PUTLACHERUVU,Andhra Pradesh,SCR
+PCV,Palakkodu,Tamil Nadu,SWR
+PCX,Pagla Chandi,West Bengal,ER
+PCZ,Pocharam,Andhra Pradesh,SCR
+PD,PHARADAHAN,Uttar Pradesh,NER
+PDD,PADUBIDRI,Karnataka,KR
+PDE,Pindrai,Madhya Pradesh,SECR
+PDG,PARADGAON,Maharashtra,SCR
+PDH,PADADHARI,Gujarat,WR
+PDKT,Pudukkottai,Tamil Nadu,SR
+PDL,PENDEKALLU,Andhra Pradesh,SCR
+PDNR,PADNUR,Karnataka,SWR
+PDPH,Padapahar Junction,Jharkhand,SER
+PDPK,PADMAPUKAR,West Bengal,SER
+PDPR,Purandarpur,Uttar Pradesh,NER
+PDQ,PADLA,Rajasthan,NWR
+PDR,Payagpur,Uttar Pradesh,NER
+PDRA,Padra,Gujarat,WR
+PDS,Pindarsi,Haryana,NR
+PDSN,Peddasana,Andhra Pradesh,ECoR
+PDV,PANDARAVADAI,Tamil Nadu,SR
+PDX,Payradanga,West Bengal,ER
+PDY,Puducherry,Puducherry,SR
+PDZ,PILIODA,Rajasthan,WCR
+PEC,Pencharthal,Tripura,NFR
+PED,Pipardahi,Madhya Pradesh,SECR
+PEE,Paterhi,Bihar,NER
+PEH,Pathardih Junction,Jharkhand,ECR
+PEN,PEN,Maharashtra,CR
+PERN,PERNEM,Goa,KR
+PEU,PERSSANNUR,Kerala,SR
+PFL,PIPRALA,Gujarat,WR
+PFM,PHAPHAMAU JN,Uttar Pradesh,NR
+PFT,Pothahi,Bihar,ECR
+PFU,Padua,Orissa,ECoR
+PG,PERGAON,Maharashtra,SCR
+PGC,Panchgachia,Bihar,ECR
+PGG,PENGANGA,Maharashtra,SCR
+PGI,PARPANANGADI,Kerala,SR
+PGK,PILI BANGAN,Rajasthan,NWR
+PGL,PAGDHAL,Madhya Pradesh,WCR
+PGN,PERUGAMANI,Tamil Nadu,SR
+PGP,Panduranga Pura,Andhra Pradesh,SCR
+PGR,PUGALUR,Tamil Nadu,SR
+PGTN,PALGHAT TOWN,Kerala,SR
+PHC,PANCHOT,Gujarat,WR
+PHI,PANIKHAITI,Assam,NFR
+PHM,Patapatnam,Andhra Pradesh,ECoR
+PHRH,PANCH RUKHI,Himachal Pradesh,NR
+PHS,Ferozeshah,Punjab,NR
+PHU,Pahur,Maharashtra,CR
+PHWR,Pehowa Road,Haryana,NR
+PHX,PATHAKPUR,Uttar Pradesh,NR
+PIH,Parhihara,Rajasthan,NWR
+PIJ,Pij,Gujarat,WR
+PIL,Piler,Andhra Pradesh,SCR
+PIP,PIPLIA,Madhya Pradesh,WR
+PIRO,Piro,Bihar,ECR
+PIS,Piska,Jharkhand,SER
+PIT,Palitana,Gujarat,WR
+PIZ,PINGLI,Maharashtra,SCR
+PJ,Peppeganj,Uttar Pradesh,NER
+PJA,PAJIAN,Punjab,NR
+PJH,Pirjhalar,Madhya Pradesh,WR
+PJK,PANJ KOSI,Rajasthan,NR
+PJLE,Panjwara Road,Bihar,ER
+PJR,PANGRI,Maharashtra,CR
+PKB,PATHARKHOLA S,Assam,NFR
+PKBS,Peeplee-ka-bas,Rajasthan,NWR
+PKDE,PILU KHERA,Haryana,NR
+PKGM,Phakhoagram,Assam,NFR
+PKK,PAKKI,Punjab,NR
+PKL,PAPINAYAKNAHALI,Karnataka,SWR
+PKM,Periyanaikanpalayam,Tamil Nadu,SR
+PKNA,PAKHNA,Uttar Pradesh,NCR
+PKNS,POKHARNI NARASIMHA,Maharashtra,SCR
+PKO,Palakollu,Andhra Pradesh,SCR
+PKP,Pallikkara,Kerala,SR
+PKQ,Pattikkad,Kerala,SR
+PKRD,PAKARA ROAD,Madhya Pradesh,WCR
+PKT,Pattukottai,Tamil Nadu,SR
+PKZ,PIPLI PAKHI KALAN,Punjab,NR
+PL,Mumbai Lower Parel,Maharashtra,WR
+PLA,Palia,Madhya Pradesh,WR
+PLC,Phalodi Junction,Rajasthan,NWR
+PLCJ,PHALODI JN,Rajasthan,NWR
+PLF,Piali,West Bengal,ER
+PLG,PALGHAR,Maharashtra,WR
+PLH,Parlakhemundi,Orissa,ECoR
+PLI,PETTAIVAYATALAI,Tamil Nadu,SR
+PLK,PALIA KALAN,Uttar Pradesh,NER
+PLM,PANELI MOTI,Gujarat,WR
+PLMX,PALAMPUR HIMACHAL,Himachal Pradesh,NR
+PLP,PHULPUR,Uttar Pradesh,NR
+PLS,PIPALSANA,Uttar Pradesh,NER
+PLSG,Palasingi,Andhra Pradesh,ECoR
+PLSN,Palsana,Rajasthan,NWR
+PLT,Pirthala Llauda,Haryana,NR
+PLV,PALSI,Maharashtra,CR
+PLVA,PALLEVADA,Andhra Pradesh,SCR
+PLWR,Phulwaria,Uttar Pradesh,NER
+PLY,Plassey,West Bengal,ER
+PM,PALAM,Delhi NCT,NR
+PMGN,Pimpalgaon,Maharashtra,CR
+PMH,Parao Mahna,Punjab,NR
+PMI,PAIMAR,Bihar,ECR
+PMK,PARAMAKKUDI,Tamil Nadu,SR
+PMKT,PIMPALKHUTI,Maharashtra,CR
+PML,PAPANASAM,Tamil Nadu,SR
+PMM,PARSEHRA MAL,Uttar Pradesh,NER
+PMO,Pandoli,Rajasthan,NWR
+PMQ,Parna Nand,Punjab,NR
+PMY,PALI MARWAR,Rajasthan,NWR
+PMYA,PARMINIYA HALT,Bihar,ECR
+PN,PANSAR,Gujarat,WR
+PNB,PANBARI,Assam,NFR
+PNCB,Pancheberia,West Bengal,ER
+PNDP,PANDILLAPALLI,Andhra Pradesh,SCR
+PNF,PANGAON,Maharashtra,SCR
+PNGI,Panangudi,Tamil Nadu,SR
+PNGM,PANCHGRAM,Assam,NFR
+PNGR,PINGORA,Rajasthan,WCR
+PNHI,PANHAI,Uttar Pradesh,NCR
+PNHR,PANIHAR,Madhya Pradesh,WCR
+PNJ,Padriganj,Madhya Pradesh,SECR
+PNPR,PUNNAPURA,Kerala,SR
+PNRA,PANIARA,Uttar Pradesh,NER
+PNSA,Punsia,Bihar,ER
+PNT,PANITOLA,Assam,NFR
+PNU,PALANPUR JN,Gujarat,WR
+PNVL,PANVEL,Maharashtra,CR
+PNVT,PANCHARATNA,Assam,NFR
+PO,PARANGIPETTAI,Tamil Nadu,SR
+POA,Palikona,Andhra Pradesh,SCR
+POHE,Pohe,Maharashtra,CR
+POK,POKRAN,Rajasthan,NWR
+POKL,PEOKOL,Uttar Pradesh,NER
+POR,PIPALDA ROAD,Rajasthan,WCR
+POZ,POTUL,Maharashtra,SCR
+PP,PURANPUR,Uttar Pradesh,NER
+PPA,PIPRA,Bihar,ECR
+PPB,Partabpura,Punjab,NR
+PPC,PIPRAICH,Uttar Pradesh,NER
+PPCK,Pipalwali Chowk,Madhya Pradesh,NCR
+PPDE,PANDU PINDARA,Haryana,NR
+PPF,PIPLAJ,Rajasthan,NWR
+PPH,PIPRI DIH,Uttar Pradesh,NER
+PPI,PIPARIYA,Madhya Pradesh,WCR
+PPKD,PAPRAKUND,Uttar Pradesh,ECR
+PPLI,PIPLI,Gujarat,WR
+PPN,Punpun,Bihar,ECR
+PPNS,PAPPINISSERY,Kerala,SR
+PPU,PIPARPUR,Uttar Pradesh,NR
+PPV,Pratapganj,Bihar,ECR
+PPVL,PIRAPPANVALASAI,Tamil Nadu,SR
+PPW,Pachperwa,Uttar Pradesh,NER
+PPY,PAPATAPALLI,Andhra Pradesh,SCR
+PQA,Pipla Halt,Maharashtra,SECR
+PQE,Pawapuri Road,Bihar,ECR
+PQN,Pariawan Kalakankar Road,Uttar Pradesh,NR
+PQT,Puniyavant,Gujarat,WR
+PQY,PABLI KHAS,Uttar Pradesh,NR
+PR,MUMBAI PAREL,Maharashtra,CR
+PRAR,PAROR,Himachal Pradesh,NR
+PRBZ,Parsa Bazar,Bihar,ECR
+PRDG,PORADANGA HALT,West Bengal,ER
+PRDL,Paradol,Madhya Pradesh,SECR
+PRDP,Paradip,Orissa,ECoR
+PRES,Pattabiram East,Tamil Nadu,SR
+PRG,PRAYAG,Uttar Pradesh,NR
+PRGD,Perungudi,Tamil Nadu,SR
+PRGT,Pargothan,Maharashtra,CR
+PRI,PATHRI,Uttarakhand,NR
+PRJ,PRANTIJ,Gujarat,WR
+PRKA,Parikha,Gujarat,WR
+PRKE,PURUA KHERA,Uttar Pradesh,NR
+PRKH,PARKANHATTI,Karnataka,SWR
+PRL,POLUR,Tamil Nadu,SR
+PRLI,PARLI VAIJNATH,Maharashtra,SCR
+PRM,PIRUMADARA,Uttarakhand,NER
+PRNC,Purnia Court,Bihar,ECR
+PRNG,Pritam Nagar,Madhya Pradesh,WR
+PRNR,Porjanpur,Orissa,?
+PRSL,Pandrasali,Jharkhand,SER
+PRSP,PRASADPUR,Uttar Pradesh,NER
+PRSR,Paharsar,Rajasthan,NWR
+PRT,PANRUTI,Tamil Nadu,SR
+PRTL,Pirtala,West Bengal,ER
+PRTN,Pratapnagar,Gujarat,WR
+PRTP,PARTAPUR,Uttar Pradesh,NR
+PRU,PARLU,Rajasthan,NWR
+PRZ,Parsa,Uttar Pradesh,NER
+PSAE,PURBASTHALI,West Bengal,ER
+PSD,PARSODA,Maharashtra,SCR
+PSJ,Patasahi,Orissa,SER
+PSK,Paradsinga Halt,Madhya Pradesh,SECR
+PSL,PARISAL,Rajasthan,NWR
+PSLI,Parsoli,Rajasthan,WCR
+PSLP,PASALAPUDI,Andhra Pradesh,SCR
+PSX,Patansaongi Town Halt,Maharashtra,SECR
+PT,PATLI,Haryana,NR
+PTA,Patiala,Punjab,NR
+PTAE,PATULI,West Bengal,ER
+PTB,PATTAMBI,Kerala,SR
+PTD,Petlad Junction,Gujarat,WR
+PTE,Patiala Cantt.,Punjab,NR
+PTG,Patna Ghat,Bihar,ECR
+PTK,PATHANKOT,Punjab,NR
+PTKD,Patharkandi,Assam,NFR
+PTLI,PATHAULI,Uttar Pradesh,NCR
+PTN,PATAN,Gujarat,WR
+PTNR,PATEL NAGAR,Delhi NCT,NR
+PTP,Patal Pani,Madhya Pradesh,WR
+PTPR,Pratabpur,Uttar Pradesh,NER
+PTRD,PATAUDI ROAD,Haryana,NR
+PTRE,Patara,Uttar Pradesh,NCR
+PTRJ,PATTI RAJPURA HALT,Himachal Pradesh,NR
+PTRL,PATHRALA,Punjab,NWR
+PTRT,Pathrot,Maharashtra,CR
+PTS,Patansaongi,Maharashtra,SECR
+PTU,PARTUR,Maharashtra,SCR
+PTWA,PATWARA,Madhya Pradesh,WCR
+PTYR,Patiyara,Uttar Pradesh,NR
+PTZ,Patsul,Maharashtra,SCR
+PUC,PUDUCHATIRAM,Tamil Nadu,SR
+PUE,Palari,Madhya Pradesh,SECR
+PUF,Pauta,Uttar Pradesh,NER
+PUL,RAMPURA PHUL,Punjab,NR
+PUM,PALLIPPURAM,Kerala,SR
+PUMU,Penumarru,Andhra Pradesh,SCR
+PUPR,PUNNAPRA,Kerala,SR
+PUQ,Puranigudam,Assam,NFR
+PUU,Punalur,Tamil Nadu,SR
+PUW,Patuwas Mehrana,Haryana,NWR
+PUX,Parasia,Madhya Pradesh,CR
+PUY,Phulaguri,Assam,NFR
+PVI,Peravurani,Tamil Nadu,SR
+PVL,PASUPATIKOVIL,Tamil Nadu,SR
+PVR,PANDHARPUR,Maharashtra,CR
+PVZ,Parvezpur,Rajasthan,NWR
+PW,Pirwa,Rajasthan,NWR
+PWK,PIPARIYA KALAN,Madhya Pradesh,WCR
+PXR,Palpara,West Bengal,ER
+PYD,PALLIYADI,Tamil Nadu,SR
+PYM,PANDIYAPURAM,Tamil Nadu,SR
+PYOL,PAYYOLI,Kerala,SR
+PYV,PAZHAYA SEEVARAM,Tamil Nadu,SR
+QLD,QUILANDI,Kerala,SR
+QLM,KULEM,Goa,SWR
+QMRS,Kayamsar,Rajasthan,NWR
+QRP,KILA RAIPUR,Punjab,NR
+QSR,KANSRAO,Uttarakhand,NR
+QTP,Quatabpur,Haryana,NR
+RA,RAMPARDA,Gujarat,WR
+RAGM,RAJAGAMBIRAM,Tamil Nadu,SR
+RAH,Ramgarh,Rajasthan,NCR
+RAHA,Raha,Assam,NFR
+RAJP,RAJAPUR ROAD,Maharashtra,KR
+RAK,Ramkot,Uttar Pradesh,NR
+RAKL,RETHORAKALAN,Madhya Pradesh,NCR
+RAL,Repalle,Andhra Pradesh,SCR
+RAMP,Rampuri,Madhya Pradesh,SECR
+RANI,RANI,Rajasthan,NWR
+RAS,Ras,Gujarat,WR
+RAU,Rau,Madhya Pradesh,WR
+RBG,RAYBAG,Karnataka,SWR
+RBGJ,ROBERTS GANJ,Uttar Pradesh,NCR
+RBJ,Raibojha,Uttar Pradesh,NER
+RBK,REOTI BAHORA KHERA,Uttar Pradesh,NR
+RBN,Raghubans Nagar,Bihar,ECR
+RBR,RIBADA,Gujarat,WR
+RBS,RUPBAS,Rajasthan,NCR
+RCA,Rentachintala,Andhra Pradesh,SCR
+RCF,KAPURTHALA RAIL COACH FACTORY,Punjab,NR
+RCJ,RANYAL JASMIYA,Madhya Pradesh,WR
+RCP,Ramachandrapur,Uttar Pradesh,NR
+RCRA,Ramchaura,Uttar Pradesh,NER
+RCTC,Raghunathpur,Orissa,ECoR
+RDD,RIKHABDEV ROAD,Rajasthan,NWR
+RDG,Rayadurg,Andhra Pradesh,SWR
+RDHP,RADHANPUR,Gujarat,WR
+RDI,KARDI,Karnataka,SWR
+RDK,Rasheedpura Khori,Rajasthan,NWR
+RDP,Radhikapur,West Bengal,NFR
+RDRA,RAMDEVRA,Rajasthan,NWR
+RDV,Radha Balampur,Uttar Pradesh,NR
+RDY,REDIPALAYAM,Tamil Nadu,SR
+RE,REWARI,Haryana,NWR
+REJ,Rejinagar,West Bengal,ER
+RENH,RENHAT,Madhya Pradesh,WCR
+REWA,REWA,Madhya Pradesh,WCR
+RG,RAJGHAT NARORA,Uttar Pradesh,NR
+RGA,Rajgoda,West Bengal,SER
+RGB,RAMGANGA,Uttar Pradesh,NR
+RGD,Rajgir,Bihar,ECR
+RGH,RAMGARHWA,Bihar,ECR
+RGI,RAMGIRI,Karnataka,SWR
+RGJ,RaiGanj,West Bengal,NFR
+RGJI,RANGJULI,Assam,NFR
+RGLI,RANGAULI,Uttar Pradesh,NCR
+RGO,ROTEGAON,Maharashtra,SCR
+RGQ,RAIGADH ROAD,Gujarat,NWR
+RGS,Ringas Junction,Rajasthan,NWR
+RGU,Ragaul,Uttar Pradesh,NCR
+RGV,Rathopur,Bihar,ECR
+RGX,Raghunathbari,West Bengal,SER
+RHA,Ranaghat Junction,West Bengal,ER
+RHG,RAJGARH,Rajasthan,NWR
+RHI,Rakhi,Rajasthan,NWR
+RHMA,Rahama,Orissa,ECoR
+RHN,ROSHANPUR,Uttar Pradesh,NER
+RHU,Rahon,Punjab,NR
+RHW,ROHIRA GHALUGHRA,Punjab,NR
+RIGA,RIGA,Bihar,ECR
+RIM,Rajim,Chhattisgarh,SECR
+RJ,Rawat Ganj,Uttar Pradesh,NER
+RJAK,RAJNAGAR,Madhya Pradesh,NCR
+RJI,RAJAWARI,Uttar Pradesh,NER
+RJK,RAJA KA SAHASPUR,Uttar Pradesh,NR
+RJL,Rajmahal,Jharkhand,ER
+RJQ,Rajendranagar,Madhya Pradesh,WR
+RJR,Rajaldesar,Rajasthan,NWR
+RJS,RAJIYASAR,Rajasthan,NWR
+RJT,RAJKOT JN,Gujarat,WR
+RJU,Rajula City,Gujarat,WR
+RJW,RAJEVADI,Maharashtra,CR
+RKD,RUKADI,Maharashtra,CR
+RKH,RAKHIYAL,Gujarat,WR
+RKI,RAMKANALI JN,West Bengal,SER
+RKJE,Rakhitpur,Jharkhand,ECR
+RKO,RAMAKRISHNAPURAM GATE,Andhra Pradesh,SCR
+RKR,RANIKUND RARAH,Rajasthan,WCR
+RKSH,RISHIKESH,Uttarakhand,NR
+RKX,RUKHI,Haryana,NR
+RKY,KOTHARIYA,Gujarat,WR
+RKZ,RAJKIAWAS,Rajasthan,NWR
+RLA,RAJULA JN,Gujarat,WR
+RLG,RELANGI,Andhra Pradesh,SCR
+RLP,HARLAPUR,Karnataka,SWR
+RLR,RAILA ROAD,Rajasthan,NWR
+RLS,ROMANA ALBEL SINGH,Punjab,NR
+RLX,Ramanujampalli,Andhra Pradesh,SCR
+RM,Rajmane,Maharashtra,CR
+RMB,Rampura Beri,Rajasthan,NWR
+RMC,Ram Chaura Road,Uttar Pradesh,NR
+RMD,RAMANATHAPURAM,Tamil Nadu,SR
+RMF,RAMNA,Jharkhand,ECR
+RMGJ,RAMGANJ,Uttar Pradesh,NR
+RMGM,RAMANAGARAM,Karnataka,SWR
+RMH,RANGMAHAL,Rajasthan,NWR
+RMJK,RAM NAGAR J K,Jammu and Kashmir,NR
+RMM,RAMESWARAM,Tamil Nadu,SR
+RMN,Raman,Punjab,NWR
+RMO,Ramakona,Madhya Pradesh,SECR
+RMP,RAHIMATPUR,Maharashtra,CR
+RMPH,Rampahari,Madhya Pradesh,NCR
+RMR,RAMNAGAR,Uttarakhand,NER
+RMRB,Ramnagar Bengal,West Bengal,?
+RMSR,RAMSINGHPUR,Rajasthan,NWR
+RMV,RAMAVARAPPADU,Andhra Pradesh,SCR
+RMX,Ramsar,Rajasthan,NWR
+RN,RATNAGIRI,Maharashtra,KR
+RNA,ROHANA KALAN,Uttar Pradesh,NR
+RNB,Ranpura,Rajasthan,NCR
+RNBD,RANA BORDI,Gujarat,WR
+RNE,RANJANI,Maharashtra,SCR
+RNGG,Rangaliting,Assam,NFR
+RNIR,Rajnarainpur,Uttar Pradesh,NER
+RNIS,Ranolishishu,Rajasthan,NWR
+RNJ,Runija,Madhya Pradesh,WR
+RNQ,RENUKUT,Uttar Pradesh,ECR
+RNR,RANIBENNUR,Karnataka,SWR
+RNRD,RANIPUR ROAD,Uttar Pradesh,NCR
+RNT,RANTHAMBHORE,Rajasthan,WCR
+RNV,Raniwara,Rajasthan,NWR
+RNW,Renwal,Rajasthan,NWR
+ROHA,ROHA,Maharashtra,CR
+ROHN,ROHEDNAGAR HALT,Haryana,NR
+ROK,ROHTAK JN,Haryana,NR
+ROL,Rajuli,Maharashtra,SECR
+RORA,RORA,Uttar Pradesh,NCR
+ROS,RAJOSI,Rajasthan,NWR
+RPB,Rupasibari,Assam,NFR
+RPHR,Raipur Hariyana Junction,Haryana,NR
+RPI,RUPAHELI,Rajasthan,NWR
+RPLY,Rupauli,Bihar,ECR
+RPMN,RAMPURMANI HARA,Uttar Pradesh,NR
+RPP,Ranu Pipri,Gujarat,WR
+RPV,Rajapatti,Bihar,NER
+RPZ,Ranapratapnagar,Rajasthan,NWR
+RR,RICHHA ROAD,Uttar Pradesh,NER
+RRB,BIRUR JN,Karnataka,SWR
+RRE,Rahul Road,Bihar,ECR
+RRJ,RAMARAJU PALLI,Andhra Pradesh,SCR
+RRP,Rairangpur,Orissa,SER
+RRS,Raghuraj Singh,Uttar Pradesh,NR
+RRW,Roranwala,Punjab,NR
+RS,Risia,Uttar Pradesh,NER
+RSA,Risama,Chhattisgarh,SECR
+RSG,RAMSAGAR,West Bengal,SER
+RSH,Ratan Shahr,Rajasthan,NWR
+RSJ,RAYSER,Madhya Pradesh,WCR
+RSNR,Rai Singh Nagar,Rajasthan,NWR
+RSWT,Ramgarh Shekhawati,Rajasthan,NWR
+RSYI,RASAYANI,Maharashtra,CR
+RT,ROHAT,Rajasthan,NWR
+RTB,RAJA TALAB,Uttar Pradesh,NER
+RTBR,Ratabari,Assam,NFR
+RTG,Rangtong,West Bengal,NFR
+RTGH,Ratangarh Junction,Rajasthan,NWR
+RTJ,Rantej,Gujarat,WR
+RTK,Ramtek,Maharashtra,SECR
+RTR,RAMNATHPUR,Uttar Pradesh,NER
+RUI,Rukni,West Bengal,SER
+RUJ,RANUJ,Gujarat,WR
+RUP,Rupahigaon,Assam,NFR
+RUPC,RUDRAPUR CITY,Uttarakhand,NER
+RUR,RANPUR,Gujarat,WR
+RUSD,Runnisaidpur,Bihar,ECR
+RUT,RATNAL,Gujarat,WR
+RV,RAVER,Maharashtra,CR
+RVK,RAJA BHAT KHAWA,West Bengal,NFR
+RVT,Revelganj Ghat,Bihar,NER
+RW,Rankua,Gujarat,WR
+RWH,Rowriah Sdg,Assam,NFR
+RWL,RAIWALA,Uttarakhand,NR
+RWO,RANAVAV,Gujarat,WR
+RXL,RAXAUL JN,Bihar,ECR
+RXN,Ramsan,Gujarat,NWR
+RXR,RANGAPAHAR,Nagaland,NFR
+RXRX,RANGAPAHAR CRS,Nagaland,NFR
+RXW,Ratangarh West,Rajasthan,NWR
+RY,RAYAKA,Gujarat,WR
+RYC,Rayakkottai,Tamil Nadu,SWR
+RYP,RAYANAPAD,Andhra Pradesh,SCR
+RYT,RAYAT PURA,Madhya Pradesh,NCR
+RZJ,RAZAGANJ,Uttar Pradesh,NER
+S,SHRIRANGAPATNA,Karnataka,SWR
+SAC,SANICHARA,Madhya Pradesh,NCR
+SAD,Sonada,West Bengal,NFR
+SAF,SALKHAPUR,Uttar Pradesh,NR
+SAG,SANGRUR,Punjab,NR
+SAGM,SAGMA,Madhya Pradesh,WCR
+SAH,SAPHALE,Maharashtra,WR
+SAHA,Sarahula,Uttar Pradesh,ECR
+SAHI,SATHI,Bihar,ECR
+SAHP,SAHIJPUR,Gujarat,WR
+SAHR,SAHERI,Uttar Pradesh,NER
+SAK,Sak Bahadurpur,Gujarat,WR
+SAKA,Simariya Kajanwada,Madhya Pradesh,SECR
+SALE,SALAR,West Bengal,ER
+SALI,SALI,Rajasthan,NWR
+SAPE,SAPE WAMNE,Maharashtra,KR
+SAPR,SARANGPUR ROAD,Gujarat,WR
+SAPT,Sugapahari,Jharkhand,ER
+SASG,Sasan Gir,Gujarat,WR
+SASN,SAS NAGAR MOHALI,Punjab,NR
+SASR,Sausar,Madhya Pradesh,SECR
+SAV,SAVDA,Maharashtra,CR
+SAWN,Sohansra,Haryana,NWR
+SAZ,Samni,Gujarat,WR
+SB04,Mana,Chhattisgarh,?
+SBC,BANGALORE CITY JN,Karnataka,SWR
+SBD,SLEEMANABAD RD,Madhya Pradesh,WCR
+SBGR,Subhas Gram,West Bengal,ER
+SBH,SULEBHAVI,Karnataka,SWR
+SBHR,Subrahmanya Road,Karnataka,SWR
+SBK,SHAHBAZ KULI,Uttar Pradesh,NER
+SBL,Sabalgarh,Madhya Pradesh,NCR
+SBLT,SHRI BHADRIYA LATHI,Rajasthan,NWR
+SBM,SONBARSA KACHERI,Bihar,ECR
+SBNM,Subarnamrigi,West Bengal,ER
+SBNR,SHRI VIJAINAGAR,Rajasthan,NWR
+SBV,SIMRI BHAKHTIYARPUR,Bihar,ECR
+SBW,Shewbabudih,Jharkhand,SER
+SBY,Solan Brewery,Himachal Pradesh,NR
+SBZ,SISWA BAZAR,Uttar Pradesh,NER
+SCA,SALCHAPRA,Assam,NFR
+SCE,Senchoa Junction,Assam,NFR
+SCH,SACHIN,Gujarat,WR
+SCKR,SALICHAUKA ROAD,Madhya Pradesh,WCR
+SCL,SILCHAR,Assam,NFR
+SCN,SONDHA ROAD,Madhya Pradesh,NCR
+SCO,SATUNA,Maharashtra,SCR
+SCP,SIRNAPALLI,Andhra Pradesh,SCR
+SCPD,SUCHIPIND,Punjab,NR
+SCQ,Sham Chaurasi,Punjab,NR
+SD,SIDHAULI,Uttar Pradesh,NER
+SDBH,Sindri Block Hut,Jharkhand,ECR
+SDC,SAIDABAD,Uttar Pradesh,NER
+SDD,SINDHAWADAR,Gujarat,WR
+SDF,Sudsar,Rajasthan,NWR
+SDG,SAHADAI BUZURG,Bihar,ECR
+SDGH,Sri Dungargarh,Rajasthan,NWR
+SDGM,SARDARGRAM,Gujarat,WR
+SDH,SARADHNA,Rajasthan,NWR
+SDHR,Sandhanidhar,Gujarat,WR
+SDI,Sagardighi,West Bengal,ER
+SDLP,Sadulpur Junction,Rajasthan,NWR
+SDMD,Sudamdih,West Bengal,SER
+SDMK,Sidmukh,Rajasthan,NWR
+SDNR,Seydunganallur,Tamil Nadu,SR
+SDPR,SARDAR PATEL ROAD,Delhi NCT,NR
+SDRA,Sudharana,Haryana,NWR
+SDRN,Shendurni,Maharashtra,CR
+SDS,Sadulshahr,Rajasthan,NWR
+SDT,SADAT,Uttar Pradesh,NER
+SDVL,SOLDEVANAHALLI,Karnataka,SWR
+SDZ,Sindhar,Punjab,NR
+SED,SHEDBAL,Karnataka,SWR
+SEI,SHENDRI,Maharashtra,CR
+SEJ,SARKHEJ,Gujarat,WR
+SELU,SELU,Maharashtra,SCR
+SEN,SENAPURA,Karnataka,KR
+SEPR,SHERPUR,Uttar Pradesh,NR
+SEQ,SEKHA,Punjab,NR
+SES,SEMARI,Rajasthan,NWR
+SET,SETTIHALLY,Karnataka,SWR
+SEU,SENDRA,Rajasthan,NWR
+SEV,SITHALAVAI,Tamil Nadu,SR
+SEW,SEHAL,Uttar Pradesh,NER
+SEX,Seroni Road,Madhya Pradesh,NCR
+SEY,Seoni,Madhya Pradesh,SECR
+SFA,SANHERA HALT,Uttar Pradesh,NR
+SFDE,SAFIDON,Haryana,NR
+SFE,Sanodiya,Rajasthan,NWR
+SFM,SUNAM,Punjab,NR
+SFNR,Saifinagar Halt,Madhya Pradesh,WR
+SFPR,Safipur,Uttar Pradesh,NR
+SFR,SAFRAI,Assam,NFR
+SFX,SAFILGUDA,Andhra Pradesh,SCR
+SG,SHAHGARH,Uttar Pradesh,NER
+SGA,Shergarh,Punjab,NWR
+SGAM,SAREIGRAM,Madhya Pradesh,WCR
+SGBA,Sir Gurudas Banerjee Halt,West Bengal,ER
+SGBJ,SURGAON BANJARI,Madhya Pradesh,WCR
+SGD,SONGADH,Gujarat,WR
+SGDP,Sagadapata,Orissa,ECoR
+SGF,SANGAT,Punjab,NWR
+SGKM,Srungavruksham,Andhra Pradesh,SCR
+SGL,SAGAULI JN,Bihar,ECR
+SGLA,SANGOLA,Maharashtra,CR
+SGLM,SENGULAM,Tamil Nadu,SR
+SGM,SOLGAMPATTI,Tamil Nadu,SR
+SGNR,SHRI GANGANAGAR,Rajasthan,NWR
+SGP,SOHAGPUR,Madhya Pradesh,WCR
+SGPA,Sugapahari,Jharkhand,ER
+SGR,SANGMESHWAR,Maharashtra,KR
+SGRA,SANGARIA,Rajasthan,NWR
+SGRE,SULGARE,Maharashtra,CR
+SGRL,SINGRAULI,Madhya Pradesh,ECR
+SGRR,SANGAR,Jammu and Kashmir,NR
+SGS,Shoghi,Himachal Pradesh,NR
+SGUJ,SILIGURI JN,West Bengal,NFR
+SGUT,SILIGURU TOWN,West Bengal,NFR
+SGV,Sargachhi,West Bengal,ER
+SGW,SINGWAL,Rajasthan,NWR
+SHAN,SRINIVASA NAGAR,Andhra Pradesh,SCR
+SHBA,SAHEBTALA,West Bengal,ER
+SHBL,SHIBLUN,West Bengal,ER
+SHC,SAHARSA JN,Bihar,ECR
+SHF,Shirud,Maharashtra,CR
+SHH,SHAPUR JN,Gujarat,WR
+SHIV,SHINDAWANE,Maharashtra,CR
+SHK,SHEIKPURA,Bihar,ECR
+SHKY,Saharsa Kutchery Halt,Bihar,ECR
+SHM,KOLKATA SHALIMAR,West Bengal,SER
+SHMI,SHIROOR,Karnataka,KR
+SHN,Suchan Kotli,Haryana,NWR
+SHR,SIHORA ROAD,Madhya Pradesh,WCR
+SHRD,SAIJ SERTHA RD,Gujarat,WR
+SHRG,Sri Ramgarh Halt,Rajasthan,NWR
+SHSK,SAHARSRAKUND,Maharashtra,SCR
+SHTS,Sambhal Hatim Sarai,Uttar Pradesh,NR
+SHTT,Silghat Town,Assam,NFR
+SHV,SHIVANI,Karnataka,SWR
+SHZ,Summer Hill,Himachal Pradesh,NR
+SID,SIDDHPUR,Gujarat,WR
+SIF,SIRLI,Maharashtra,SCR
+SII,SITIMANI,Karnataka,SWR
+SIKR,Sikar Junction,Rajasthan,NWR
+SILO,Silao,Bihar,ECR
+SIM,SHRI AMIRGADH,Rajasthan,NWR
+SINR,Sinor,Gujarat,WR
+SIPA,Singhookharia,Jharkhand,SER
+SIRA,Sirhi Itara,Uttar Pradesh,NCR
+SIRD,Sird,Rajasthan,?
+SIU,Singur,West Bengal,ER
+SIW,SHIRRAVDE,Maharashtra,CR
+SIY,Sirry,Chhattisgarh,SECR
+SIZ,Shrikhanda,West Bengal,ER
+SJDA,SANJUJE DA AREY,Goa,SWR
+SJF,SAJANVAR ROAD,Gujarat,WR
+SJGH,SARAI JAGDISH,Uttar Pradesh,NER
+SJJ,Sanjha,Bihar,ER
+SJL,SANGAM JAGARLAMUDI,Andhra Pradesh,SCR
+SJM,Sajuma,Andhra Pradesh,NR
+SJN,SANJAN,Gujarat,WR
+SJNP,SUJANPUR,Punjab,NR
+SJPA,Sujalpur,West Bengal,?
+SJPM,SUJATA PURAM HALT,Karnataka,SWR
+SJPR,Surjyapur,West Bengal,ER
+SJQ,SURAJPUR ROAD,Chhattisgarh,SECR
+SJS,SHAMLAJI ROAD,Gujarat,NWR
+SJSM,Salemgarhmasani,Rajasthan,NWR
+SJTR,Sojitra,Gujarat,WR
+SJV,Sanjhauli Halt,Bihar,ECR
+SK,SAKHUN,Rajasthan,NWR
+SKAP,SK Para,Tripura,NFR
+SKBR,SHANKARPUR BHADAURA,Madhya Pradesh,WCR
+SKF,SAKHOTI TANDA,Uttar Pradesh,NR
+SKGH,SAKTESGARH,Uttar Pradesh,NCR
+SKHK,Sukhasan Kothi,Bihar,ECR
+SKJ,SAHIBPUR KAMAL JN,Bihar,ECR
+SKK,SIKKAL,Tamil Nadu,SR
+SKLR,Sakleshpur,Karnataka,SWR
+SKND,Sukinda Road,Orissa,ECoR
+SKNR,Shakar Nagar,Andhra Pradesh,SCR
+SKR,SAKHPUR,Gujarat,WR
+SKSO,Sikosa,Chhattisgarh,SECR
+SKTN,Shakti Nagar,Uttar Pradesh,ECR
+SKU,Sikroda,Madhya Pradesh,NCR
+SKVL,SANKVAL,Goa,SWR
+SKW,Sheikhupur,Uttar Pradesh,NER
+SKX,SARKARA,Uttarakhand,NER
+SKY,Shikara,Madhya Pradesh,SECR
+SL,SURATHKAL,Karnataka,KR
+SLB,SALBONI,West Bengal,SER
+SLGE,SULERJAVALGE,Karnataka,SWR
+SLGH,SHELGOAN H,Maharashtra,SCR
+SLGR,SIMALUGURI JN,Assam,NFR
+SLHA,SALHANA,Madhya Pradesh,WCR
+SLHP,SULAH HIMACHAL PRADESH,Himachal Pradesh,NR
+SLI,SANGLI,Maharashtra,CR
+SLM,Somalapuram,Andhra Pradesh,SWR
+SLON,Salona,Assam,NFR
+SLP,SALPA,Maharashtra,CR
+SLPM,Shivalingapuram,Andhra Pradesh,ECoR
+SLR,Salogra,Himachal Pradesh,NR
+SLU,SASALU,Karnataka,SWR
+SLWR,SILAWAR,Uttar Pradesh,NR
+SLX,SELENG HAT,Assam,NFR
+SMAE,SAMUDRAGARH,West Bengal,ER
+SMBJ,SHRI MAHABIRJI,Rajasthan,WCR
+SMBX,SAMBA,Jammu and Kashmir,NR
+SMC,Samnapur,Madhya Pradesh,SECR
+SMDP,SHAHABAD MOHAMADPUR,Delhi NCT,NR
+SMDR,Simodara,Gujarat,WR
+SMDT,Semmandappatti,Tamil Nadu,SWR
+SME,Shimoga,Karnataka,SWR
+SMET,Shimoga Town,Karnataka,SWR
+SMF,SAMAR GOPALPUR,Haryana,NR
+SMGR,Samaguri,Assam,NFR
+SMKR,Sham Kauria,Bihar,NER
+SMKT,Somankatti,Karnataka,SWR
+SML,Shimla,Himachal Pradesh,NR
+SMLG,Shimiliaguda,Andhra Pradesh,ECoR
+SMLT,SAMLOTI,Himachal Pradesh,NR
+SMM,SALIYAMANGALAM,Tamil Nadu,SR
+SMNE,SOMTANE,Maharashtra,CR
+SMNH,SOMNATH,Gujarat,WR
+SMNN,Shri Makri Nath Nagar,Rajasthan,NWR
+SMP,SHAMBHUPURA,Rajasthan,WR
+SMPA,Shampura,Rajasthan,WCR
+SMPR,Shri Madhopur,Rajasthan,NWR
+SMQL,SHAMLI,Uttar Pradesh,NR
+SMR,SAMDHARI JN,Rajasthan,NWR
+SMSR,Samaswara,Madhya Pradesh,SECR
+SMTG,Saheed Matangini,West Bengal,SER
+SMTN,Somthan,Maharashtra,CR
+SMV,Sumaoli,Madhya Pradesh,NCR
+SMX,Simurali,West Bengal,ER
+SN,Sukna,West Bengal,NFR
+SNA,Sadanapura,Gujarat,WR
+SNAD,Saniyad,Gujarat,WR
+SNAP,SONA ARJUNPUR,Uttar Pradesh,NR
+SNAR,Srinagar Rajasthan,Rajasthan,WCR
+SNB,Satnaur Badesron,Punjab,NR
+SNBD,Sunderabad,Madhya Pradesh,WR
+SNDD,SINDHUDURG,Maharashtra,KR
+SNDT,Sindri Town,Jharkhand,?
+SNDY,SANDAI,Uttar Pradesh,NER
+SNE,SHENOLI,Maharashtra,CR
+SNGR,SANGANAPUR,Maharashtra,SCR
+SNH,SAUNSHI,Karnataka,SWR
+SNHR,SANKHAI,Gujarat,WR
+SNKG,SANKARAGUMMANUR HALT,Andhra Pradesh,SCR
+SNKR,Sanka,West Bengal,SER
+SNLR,SANTALPUR,Gujarat,WR
+SNMY,Sindri Marshalling Yard,Jharkhand,ECR
+SNPR,SINGARPUR,Rajasthan,NCR
+SNRD,MUMBAI SANDHURST ROAD,Maharashtra,CR
+SNRR,SANSARPUR,Madhya Pradesh,WCR
+SNSI,SAINAGAR SHIRDI,Maharashtra,CR
+SNSN,SONASAN,Gujarat,WR
+SNTD,Santaldih,West Bengal,SER
+SNTH,Sonthaliya,Rajasthan,NWR
+SNU,Sangrampur,West Bengal,ER
+SNV,Sondad,Maharashtra,SECR
+SNX,SANEH ROAD,Uttar Pradesh,NR
+SNYN,SONIYANA,Rajasthan,NWR
+SNZ,Sherganj,Uttar Pradesh,NER
+SOA,SANOSRA,Gujarat,WR
+SOAE,SOMRA BAZAR,West Bengal,ER
+SOD,SOJAT ROAD,Rajasthan,NWR
+SOE,Sheopur Kalan,Madhya Pradesh,NCR
+SOF,Saota,West Bengal,ER
+SOG,SURATGARH JN,Rajasthan,NWR
+SOH,SIROHI ROAD,Rajasthan,NWR
+SOHL,Sohal,Punjab,NR
+SOI,Sonaripur,Uttar Pradesh,NER
+SOJ,SAROJINI NAGAR,Delhi NCT,NR
+SOJN,SIHOR GUJARAT,Gujarat,WR
+SOL,Solan,Himachal Pradesh,NR
+SONI,SONI,Madhya Pradesh,NCR
+SONR,Saoner Junction,Maharashtra,SECR
+SOQ,SOMPUR ROAD,Karnataka,SWR
+SOS,SOMESAR,Rajasthan,NWR
+SOT,Shohratgarh,Uttar Pradesh,NER
+SOU,Supaul,Bihar,ECR
+SOW,Suhsarai,Bihar,ECR
+SOY,Sukrimangela,Madhya Pradesh,SECR
+SPB,Sonekpur Halt,Uttar Pradesh,NR
+SPD,SUPEDI,Gujarat,WR
+SPDM,SINGHPUR DUMRA,Madhya Pradesh,NCR
+SPDR,SHEOPRASADNAGER,Chhattisgarh,SECR
+SPGL,Sarai Gopal,Uttar Pradesh,NR
+SPGR,SAMPIGE ROAD,Karnataka,SWR
+SPK,SAPEKHATI,Assam,NFR
+SPL,SUNDARAPERUMAL KOVIL,Tamil Nadu,SR
+SPLE,SUJNIPARA,West Bengal,ER
+SPP,SHAHPUR PATOREE,Bihar,ECR
+SPPR,SHUDNIPUR,Uttar Pradesh,NR
+SPR,Sonarpur Junction,West Bengal,ER
+SPRA,Sillipur,Rajasthan,NCR
+SPRM,Sitapuram Halt,Orissa,ECoR
+SPS,Shripat Shrikhand,West Bengal,ER
+SPV,Sivapur,Karnataka,SWR
+SPX,SAPATGRAM,Assam,NFR
+SPY,Sarsonpuri,Chhattisgarh,SECR
+SPZ,SAMPLA,Haryana,NR
+SQD,SATTIRAKKUDI,Tamil Nadu,SR
+SQE,SAMRLA,Maharashtra,SCR
+SQF,SUKRITIPUR,Assam,NFR
+SQJ,Saila Khurd,Punjab,NR
+SQK,Shankar,Punjab,NR
+SQL,SONTALAI,Madhya Pradesh,WCR
+SQR,SULTANPUR LODI,Punjab,NR
+SQW,Sidhwalia,Bihar,NER
+SR,SABLI ROAD,Gujarat,WR
+SRA,SEMRA,Bihar,ECR
+SRBA,Saragbundia,Chhattisgarh,SECR
+SRDR,Sardarshahr,Rajasthan,NWR
+SRDW,SHRIMAD DWARAKAPURI,Uttar Pradesh,NCR
+SRF,Sagar Jambagaru,Karnataka,SWR
+SRGH,Surajgarh,Rajasthan,NWR
+SRGR,Saraygarh,Bihar,ECR
+SRGT,SURENDRANAGAR GATE,Gujarat,WR
+SRID,SHRIDHAM,Madhya Pradesh,WCR
+SRJ,SHANKARGARH,Madhya Pradesh,NCR
+SRJM,SIRJAM,West Bengal,SER
+SRJN,Sirajnagar Halt,West Bengal,ER
+SRK,SAMRAU,Rajasthan,NWR
+SRKN,Sherekan,Rajasthan,NWR
+SRM,Sarna,Punjab,NR
+SRMN,Semraon,Bihar,ECR
+SRMP,Sirsi Mukhdumpr,Uttar Pradesh,NR
+SRMT,Sirmuttra,Rajasthan,NCR
+SRN,Soron,Uttar Pradesh,NER
+SRNK,Soron,Uttar Pradesh,NER
+SRNT,SARNATH,Uttar Pradesh,NER
+SRPJ,SWARUPGANJ,Rajasthan,NWR
+SRPR,SARUPSAR JN,Rajasthan,NWR
+SRRG,SURERGOTH,Rajasthan,NWR
+SRSI,Sarsi,Bihar,ECR
+SRSL,Sirsala,Rajasthan,NWR
+SRT,SATUR,Tamil Nadu,SR
+SRTE,Soorothee,Rajasthan,NCR
+SRTN,SIBSAGAR TOWN,Assam,NFR
+SRU,SALEMPUR JN,Uttar Pradesh,NER
+SRVN,Sravanur,Karnataka,SWR
+SRVX,SURAVALI,Goa,KR
+SRW,Shri Karanpur,Rajasthan,NWR
+SRY,SIRARI,Bihar,ECR
+SRZ,SARDARGARH,Rajasthan,NWR
+SSA,Sirsa,Haryana,NWR
+SSB,SHAKURBASTI,Delhi NCT,NR
+SSC,Shahi,Uttar Pradesh,NER
+SSF,Sirsuphal,Maharashtra,CR
+SSGJ,SURSARAIGHAT JH,Madhya Pradesh,WCR
+SSI,Shirsai,Maharashtra,CR
+SSKA,SISARKA,Uttar Pradesh,NR
+SSKL,Suskal,Gujarat,?
+SSNH,SREE SARADANAGAR HALT,Karnataka,SWR
+SSNR,Satsang Nagar Halt,Jharkhand,ER
+SSP,Santoshpur,West Bengal,ER
+SSPD,Sadashivapet Road,Andhra Pradesh,SCR
+SSPH,Satish Samanta P.H.,West Bengal,?
+SSR,SARERI,Rajasthan,NWR
+SSRD,Shasan Road,West Bengal,ER
+SSV,SASVAD ROAD,Maharashtra,CR
+SSZ,SADDA SINGHWALA,Punjab,NR
+STA,SATNA,Madhya Pradesh,WCR
+STB,Shantipur,West Bengal,ER
+STBJ,Sitabanji,Orissa,ECoR
+STC,SANTA CRUZ,Maharashtra,WR
+STD,Satrod,Haryana,NWR
+STDR,Satadhar,Gujarat,WR
+STE,Sagarkatte,Karnataka,SWR
+STF,Sikta,Bihar,ECR
+STH,Sethal,Uttar Pradesh,NER
+STNL,Satnali,Haryana,NWR
+STP,SITAPUR,Uttar Pradesh,NER
+STPM,S NARAYANAPURAM,Andhra Pradesh,SCR
+STR,SATARA,Maharashtra,CR
+STSN,SHAITAN SINGH NAGAR,Rajasthan,NWR
+STVA,SATYAVADA,Andhra Pradesh,SCR
+STZ,Satraon,Uttar Pradesh,NER
+SUBR,Subhagpur,Uttar Pradesh,NER
+SUCH,SUCHINDRAM,Tamil Nadu,SR
+SUIA,SURAINCHA,Uttar Pradesh,NER
+SUJH,Sujangarh,Rajasthan,NWR
+SUJR,SUJRA,Uttar Pradesh,NR
+SUKU,Suku,Orissa,ECoR
+SUL,SULADHAL,Karnataka,SWR
+SULH,Sulhani,Punjab,NR
+SUNM,SUNAMAI HALT,Uttar Pradesh,NR
+SUNR,SURENDRANAGAR,Gujarat,WR
+SUP,Srungavarapukota,Andhra Pradesh,ECoR
+SURI,SIURI,West Bengal,ER
+SURP,Suratpura,Rajasthan,NWR
+SURR,Surera,Rajasthan,NWR
+SUT,SUTLANA,Rajasthan,NWR
+SUX,SUDIYUR,Tamil Nadu,SR
+SVB,Savni,Gujarat,WR
+SVC,Siwan Kachari,Bihar,NER
+SVD,SARWARI,Maharashtra,SCR
+SVDC,Sivadevunichkla,Andhra Pradesh,SCR
+SVGA,Sivaganga,Tamil Nadu,SR
+SVH,Sonadanga,West Bengal,ER
+SVHE,SISVINHALLI,Karnataka,SWR
+SVKD,SAVAR KUNDLA,Gujarat,WR
+SVL,Sevaliya,Gujarat,WR
+SVM,SANVERDAM CHUCH,Goa,SWR
+SVN,SIVUNGAON,Maharashtra,SCR
+SVNR,SAVANUR,Karnataka,SWR
+SVO,Sanvrad,Rajasthan,NWR
+SVPI,SHIVPURI,Madhya Pradesh,WCR
+SVQ,SIVOK,West Bengal,NFR
+SVV,Srivaikuntam,Tamil Nadu,SR
+SVW,SHIVNI SHIVAPUR,Maharashtra,SCR
+SVX,SAVARDA,Maharashtra,KR
+SW,SEHRAMAU,Uttar Pradesh,NER
+SWAR,SEWAR,Rajasthan,WCR
+SWC,SHIVRAMPUR,Uttar Pradesh,NCR
+SWD,Sanawad,Madhya Pradesh,WR
+SWDE,SIWAHA,Haryana,NR
+SWE,SIWAITH,Uttar Pradesh,NR
+SWG,Sidhwan,Punjab,NR
+SWI,SWAMIMALAI,Tamil Nadu,SR
+SWNI,Siwani,Rajasthan,NWR
+SWNR,SEWA NAGAR,Delhi NCT,NR
+SWO,Sonwara,Himachal Pradesh,NR
+SWQ,Sangwi,Maharashtra,CR
+SWV,SAWANTWADI ROAD,Maharashtra,KR
+SWW,Shahanagar Timarua,Uttar Pradesh,NCR
+SWX,Saidanwala,Punjab,NR
+SXB,SAMBRE,Karnataka,SWR
+SXC,Sondalia,West Bengal,ER
+SXE,SILA KHERI HALT,Haryana,NR
+SXF,SOBHAPUR,Madhya Pradesh,WCR
+SXP,SANKOPARA,West Bengal,ER
+SXR,SERNDANUR,Tamil Nadu,SR
+SXS,SHOBHASAN,Gujarat,WR
+SY,SIRKAZHI,Tamil Nadu,SR
+SYC,SARAI CHANDI,Uttar Pradesh,NR
+SYE,Sindewahi,Maharashtra,SECR
+SYF,Semai,Madhya Pradesh,NCR
+SYH,SAIYEDPUR BHTRI,Uttar Pradesh,NER
+SYL,SALPURA,Rajasthan,WCR
+SYQ,SINHAN,Gujarat,WR
+SZ,SALAWAS,Rajasthan,NWR
+SZA,SAROTRA ROAD,Gujarat,NWR
+SZH,Saonga Halt,Madhya Pradesh,SECR
+SZK,SUR KHAND KA KHEDA,Rajasthan,NWR
+SZN,Shahbaznagar,Uttar Pradesh,NER
+SZP,Shahjahanpur,Uttar Pradesh,NER
+SZR,SARUPATHAR,Assam,NFR
+SZV,Sivadi,Tamil Nadu,SWR
+SZY,Silak Jhori,Chhattisgarh,ECoR
+TA,TANUR,Kerala,SR
+TAA,TADLA PUSAPALLI,Andhra Pradesh,SCR
+TABU,Talaburu,Jharkhand,SER
+TAK,Tarakeswar,West Bengal,ER
+TAM,Tilaivilagam,Tamil Nadu,SR
+TAPA,TAPA,Punjab,NR
+TAS,Thasra,Gujarat,WR
+TAT,Tummanamgutta,Andhra Pradesh,SCR
+TAV,Talala Junction,Gujarat,WR
+TAY,TALAIYUTHU,Tamil Nadu,SR
+TAZ,TARGAON,Maharashtra,CR
+TB,Tharbitia,Bihar,ECR
+TBA,Timba Road,Gujarat,WR
+TBAE,TRIBENI,West Bengal,ER
+TBD,Telibandha,Chhattisgarh,SECR
+TBN,TIMARNI,Madhya Pradesh,WCR
+TBTN,THANA BHAWAN TN,Uttar Pradesh,NR
+TBX,Tilbhum,Tripura,NFR
+TCN,Tiruchendur,Tamil Nadu,SR
+TCT,Tiruchitrambalam,Tamil Nadu,SR
+TDH,Tindharia,West Bengal,NFR
+TDO,TANDA URMAR,Punjab,NR
+TDPR,TIRUPADRIPULYUR,Tamil Nadu,SR
+TDR,TIRUVIDAIMARUTHUR,Tamil Nadu,SR
+TEA,Taregna,Bihar,ECR
+TEK,Tekkali Halt,Andhra Pradesh,ECoR
+TELY,Telia,Bihar,?
+TEN,TIRUNELVELI,Tamil Nadu,SR
+TEP,Tempa,Maharashtra,SECR
+TER,THAIR,Maharashtra,CR
+TGB,Tangarbasuli,Jharkhand,SER
+TGE,THEKERAGURI,Assam,NFR
+TGL,TUGGALI,Andhra Pradesh,SCR
+TGRL,Tangiriapal,Orissa,ECoR
+TGT,TINAI GHAT,Karnataka,SWR
+TGU,TARIGOPPULA,Andhra Pradesh,SCR
+THA,Tehta,Bihar,ECR
+THAN,THAN JN,Gujarat,WR
+THBN,THANA BHAWAN,Uttar Pradesh,NR
+THE,Thawe Junction,Bihar,NER
+THEA,Thalera,Rajasthan,WCR
+THJ,TALHERI BUZURG,Uttar Pradesh,NR
+THKU,Thallak,Karnataka,SWR
+THM,THALYAT HAMIRA,Rajasthan,NWR
+THN,TOLAHUNSE,Karnataka,SWR
+THP,Taherpur,West Bengal,ER
+THPR,TIPPAPUR,Andhra Pradesh,SCR
+THR,Thara,Madhya Pradesh,NCR
+THVM,THIVIM,Goa,KR
+THW,THARWAI,Uttar Pradesh,NR
+THX,TOVALAI,Tamil Nadu,SR
+THZI,Takazhi,Kerala,SR
+TIA,TILAYA,Bihar,ECR
+TIBI,Tibi,Rajasthan,NWR
+TIC,TIMMACHIPURAM,Tamil Nadu,SR
+TID,TAGDI,Gujarat,WR
+TII,Tingrai,Assam,NFR
+TIL,TILRATH,Bihar,ECR
+TIP,TATTAPPARAI,Tamil Nadu,SR
+TIR,TIRUR,Kerala,SR
+TIW,TIVARI,Rajasthan,NWR
+TJ,THANJAVUR,Tamil Nadu,SR
+TJD,TAJPUR DEHMA,Uttar Pradesh,NER
+TJH,Tajgadh,Gujarat,WR
+TJNR,Taj Nagar,Haryana,NR
+TK,TUMKUR,Karnataka,SWR
+TKA,TEHARKA,Uttar Pradesh,NCR
+TKBN,TSAKIBANDA,Andhra Pradesh,SWR
+TKC,THAKURKUCHI,Assam,NFR
+TKE,Tarikere Junction,Karnataka,SWR
+TKF,Taki Road,West Bengal,ER
+TKH,Thakurtola,Orissa,SER
+TKHA,TAKHA,Uttar Pradesh,NCR
+TKLB,Takli Bhansali,Maharashtra,SECR
+TKLE,Tikani,Bihar,ER
+TKLN,Tarrakalan,Madhya Pradesh,NCR
+TKO,TAKKOLAM,Tamil Nadu,SR
+TKOT,TOKKOTTU,Karnataka,SR
+TKP,Takipur,West Bengal,ER
+TKQ,TRIKARPUR,Kerala,SR
+TKR,TAKARI,Maharashtra,CR
+TKRA,Tikra Ph,West Bengal,?
+TKRP,Tikauli Rawatpur,Uttar Pradesh,NR
+TKRU,TAKHRAU,Uttar Pradesh,NCR
+TKT,TIKKOTTI,Kerala,SR
+TKU,Tanakallu,Andhra Pradesh,SCR
+TKYR,TIKARIA,Madhya Pradesh,WCR
+TL,TILONIYA,Rajasthan,NWR
+TLC,Talchhapar,Rajasthan,NWR
+TLE,Talgaria,Jharkhand,SER
+TLGP,Talguppa,Karnataka,SWR
+TLI,Tulwara Jhil,Rajasthan,NWR
+TLMG,TALMADUGU,Andhra Pradesh,?
+TLMR,Teliamura,Tripura,NFR
+TLR,Tulsipur,Uttar Pradesh,NER
+TLRA,TALARA,Himachal Pradesh,NR
+TLS,Bettahalsoor,Karnataka,SWR
+TLV,TALVADYA,Madhya Pradesh,WCR
+TLX,Taldi,West Bengal,ER
+TLY,THALASSERY,Kerala,SR
+TMA,Tamuria,Bihar,ECR
+TMB,Temburu,Andhra Pradesh,ECoR
+TMD,TALMADLA,Andhra Pradesh,SCR
+TME,TUTI MELUR,Tamil Nadu,SR
+TMKA,Tomka,Orissa,ECoR
+TMLP,TIRUMALPUR,Tamil Nadu,SR
+TMS,Tumsar Town,Maharashtra,SECR
+TMU,TIRUMANTHIKUNAM,Tamil Nadu,SR
+TMZ,Tamluk,West Bengal,SER
+TN,TUTICORIN,Tamil Nadu,SR
+TNDE,Thanesar City,Haryana,NR
+TNGI,Tungi Halt,Bihar,?
+TNGL,TORANAGALLU,Karnataka,SWR
+TNGM,TONDALAGOPAVARAM,Andhra Pradesh,SCR
+TNK,Tirunellikaval,Tamil Nadu,SR
+TNKU,TANUKU,Andhra Pradesh,SCR
+TNLR,Thondaimanallur,Tamil Nadu,SR
+TNM,TIRUVANNAMALAI,Tamil Nadu,SR
+TNRU,TENNERU,Andhra Pradesh,SCR
+TNUE,TINDAULI,Uttar Pradesh,NCR
+TNX,Tarak Nagar,West Bengal,ER
+TOD,TALOD,Gujarat,WR
+TOK,THOKUR,Karnataka,KR
+TOM,TONDAMANPATTI,Tamil Nadu,SR
+TORA,Torniya,Gujarat,WR
+TP,TIRUCHIRAPPALLI FORT,Tamil Nadu,SR
+TPB,Trilokpur,Uttar Pradesh,NER
+TPC,TIRUPPACHETTI,Tamil Nadu,SR
+TPE,TIRUCHIRAPPALLI PALAKKARAI,Tamil Nadu,SR
+TPK,TIPKAI,Assam,NFR
+TPN,Tapona,Maharashtra,CR
+TPND,TALOJA PANCHAND,Maharashtra,CR
+TPNI,Tuiya Pani,Madhya Pradesh,SECR
+TPO,Tantpur,Rajasthan,NCR
+TPP,Toppur,Tamil Nadu,SWR
+TPQ,Topokal,Chhattisgarh,ECoR
+TPU,Tanakpur,Uttarakhand,NER
+TPY,Tadakalpudi,Andhra Pradesh,SCR
+TPZ,TAPRI JN,Uttar Pradesh,NR
+TQA,Takia,Uttar Pradesh,NR
+TQL,Theh Qalandar,Punjab,NR
+TQN,TIKUNIA,Uttar Pradesh,NER
+TR,TARU,Maharashtra,SCR
+TRB,TIRUVERUMBUR,Tamil Nadu,SR
+TRBE,Tarabari,Assam,NFR
+TRDI,Tirodi,Madhya Pradesh,SECR
+TRG,Tarighat,Uttar Pradesh,ECR
+TRM,TIRUNAGESVARAM,Tamil Nadu,SR
+TRMN,Taramani,Tamil Nadu,SR
+TRN,TARAON,Uttar Pradesh,NER
+TRPL,TRIPAL HALT,Himachal Pradesh,NR
+TRWT,TARAVATA,Madhya Pradesh,WCR
+TSAH,Tata Sijua Halt,Jharkhand,SER
+TSD,Tahsil Bhadra,Rajasthan,NWR
+TSK,Tinsukia Junction,Assam,NFR
+TSL,Taksal,Himachal Pradesh,NR
+TSS,TALLI SAIDASAHU,Punjab,NR
+TT,TITTE,Tamil Nadu,SR
+TTB,TITABAR,Assam,NFR
+TTI,TURTIPAR,Uttar Pradesh,NER
+TTLA,TETELIA,Assam,NFR
+TTP,Tiruturaipudi Junction,Tamil Nadu,SR
+TTQ,Thathankulam,Tamil Nadu,SR
+TTR,TIPTUR,Karnataka,SWR
+TTW,Titwa,Madhya Pradesh,SECR
+TTZ,Tukaithad,Maharashtra,SCR
+TUA,TIRUNNAVAYA,Kerala,SR
+TUD,Talodhi Road,Maharashtra,SECR
+TUN,TOHANA,Haryana,NR
+TUNG,Tung,West Bengal,NFR
+TUV,Tuvvur,Kerala,SR
+TUWA,Tuwa,Gujarat,WR
+TUY,THIRUTHURAIYUR,Tamil Nadu,SR
+TVG,TAVARGATTI,Karnataka,SWR
+TVI,Taradevi,Himachal Pradesh,NR
+TVL,TADWAL,Maharashtra,SWR
+TVN,TIRUPPUVANAM,Tamil Nadu,SR
+TVR,THIRUVARUR JN,Tamil Nadu,SR
+TWB,Talwandi,Punjab,NR
+TWL,TILWARA,Rajasthan,NWR
+TWV,Thuwavi,Gujarat,WR
+TXD,Tyada,Andhra Pradesh,ECoR
+TXM,TANDAVAPURA,Karnataka,SWR
+TY,TULUKAPATI,Tamil Nadu,SR
+TYAE,TENYA,West Bengal,ER
+TYM,Tirumayam,Tamil Nadu,SR
+TYMR,Tiruvanmiyur,Tamil Nadu,SR
+TZR,TURKI ROAD,Madhya Pradesh,WCR
+TZTB,Tezpore,Assam,NFR
+UA,UPLETA,Gujarat,WR
+UAA,UPPALA,Kerala,SR
+UAM,Udagamandalam,Tamil Nadu,SR
+UB,Uska Bazar,Uttar Pradesh,NER
+UBL,HUBLI JN,Karnataka,SWR
+UBN,Ubarni,Uttar Pradesh,NR
+UBR,UMBARGAM ROAD,Gujarat,WR
+UCA,UCHANA,Haryana,NR
+UCB,UNCHI BASSI,Punjab,NR
+UCP,UCHIPPULI,Tamil Nadu,SR
+UCR,Unchahar Junction,Uttar Pradesh,NR
+UD,UDUPI,Karnataka,KR
+UDGR,Udgir,Maharashtra,SCR
+UDM,UNDASA MADHAWPU,Madhya Pradesh,WR
+UDR,AMDARA ROAD,Madhya Pradesh,WCR
+UDZ,UDAIPUR CITY,Rajasthan,NWR
+UGP,UGARPUR,Uttar Pradesh,NCR
+UGR,UGAR KHURD,Karnataka,SWR
+UGU,Ugu,Uttar Pradesh,NR
+UGWE,Ugwe,Maharashtra,SCR
+UHL,Una Himachal,Himachal Pradesh,NR
+UHP,UDHAMPUR,Jammu and Kashmir,NR
+UHR,UNCHHERA,Madhya Pradesh,WCR
+UIH,Umaria Ispa Halt,Madhya Pradesh,SECR
+UJ,UJALVAV,Gujarat,WR
+UJA,UNJHA,Gujarat,WR
+UJH,Ujhani,Uttar Pradesh,NER
+UKA,UKHRA,West Bengal,ER
+UKC,UKSHI,Maharashtra,KR
+UKH,UKHALI,Maharashtra,SCR
+UKLR,Ukilerhat Halt,West Bengal,ER
+UKN,Uklana,Haryana,NR
+UKR,UDALKACHAR,Madhya Pradesh,SECR
+ULA,Umra Nala,Madhya Pradesh,SECR
+ULL,ULLAL,Karnataka,SR
+UM,UMARDASHI,Gujarat,WR
+UMD,USMANABAD,Maharashtra,CR
+UMG,Uttangal Mangalam,Tamil Nadu,SR
+UMH,Umreth,Gujarat,WR
+UMM,UMRAM,Andhra Pradesh,SCR
+UMN,AMBLIYASAN,Gujarat,WR
+UMNR,UMESHNAGAR,Bihar,ECR
+UMPD,Umarpada,Gujarat,WR
+UMRA,UMRA,Rajasthan,NWR
+UMRI,UMRI,Maharashtra,SCR
+UNA,Una,Gujarat,WR
+UNDI,UNDI,Andhra Pradesh,SCR
+UNI,Unai Vansada Road,Gujarat,WR
+UNK,UNKAL,Karnataka,SWR
+UNLA,UNAULA,Uttar Pradesh,NER
+UOI,UMROLI,Maharashtra,WR
+UPI,UPLAI,Maharashtra,CR
+UPL,UPPALUR,Andhra Pradesh,SCR
+UPR,USMANPUR,Maharashtra,SCR
+UPW,UPPALAVAI,Andhra Pradesh,SCR
+URGA,Urga,Chhattisgarh,SECR
+URL,UNJALUR,Tamil Nadu,SR
+URP,Udairampur,West Bengal,ER
+URPR,UGRASENPUR,Uttar Pradesh,NR
+URR,Umred,Maharashtra,SECR
+UTL,UTARLAI,Rajasthan,NWR
+UTN,Uttar Radhanagar Halt,West Bengal,ER
+UVD,UDVADA,Gujarat,WR
+UWNR,Udwant Nagar Halt,Bihar,ECR
+VAA,Bhaga Junction,Jharkhand,SER
+VAE,Vadali,Gujarat,WR
+VAL,VADAL,Gujarat,WR
+VAN,Vadhvana,Gujarat,WR
+VAPI,VAPI,Gujarat,WR
+VAPM,VALAPATTANAM,Kerala,SR
+VASO,Vaso,Gujarat,WR
+VB,VILLIYAMBAKKAM,Tamil Nadu,SR
+VBN,VALLABHNAGAR,Rajasthan,NWR
+VBW,VAIBHAVWADI RD,Maharashtra,KR
+VD,VAGDIYA,Gujarat,WR
+VDGN,VADGAON NILA,Maharashtra,SCR
+VDH,VEDCHHA,Gujarat,WR
+VDKS,Vadanam Kurussi Halt,Kerala,SR
+VDL,VITHISVARANKOL,Tamil Nadu,SR
+VDNP,Baijnath Andoli,Bihar,ECR
+VDV,Vadiya Devli,Gujarat,WR
+VEER,VEER,Maharashtra,KR
+VEI,VELLIYANI,Tamil Nadu,SR
+VEK,VELLARAKKAD,Kerala,SR
+VEL,Vellanur,Tamil Nadu,SR
+VEN,VERNA,Goa,KR
+VEP,Velpuru Road,Andhra Pradesh,SCR
+VGN,VANGAON,Maharashtra,WR
+VI,Villianur,Puducherry,SR
+VID,VILAVADE,Maharashtra,KR
+VINH,VINHERE,Maharashtra,KR
+VJA,VEJANDLA,Andhra Pradesh,SCR
+VJD,VIJPADI ROAD,Gujarat,WR
+VJK,VEJALKA,Gujarat,WR
+VJPJ,VIJAYPUR JAMMU,Jammu and Kashmir,NR
+VJR,VIJAYANAGAR,Maharashtra,SWR
+VKA,Verka Junction,Punjab,NR
+VKG,Vavadi Khurd,Gujarat,WR
+VKL,Vankal,Gujarat,WR
+VKNR,VALMIKINAGAR RD,Bihar,ECR
+VKP,VARAKALPATTU,Tamil Nadu,SR
+VLA,BAVLA,Gujarat,WR
+VLC,Velachha,Gujarat,WR
+VLCY,Velachery,Tamil Nadu,SR
+VLD,Vayalpad,Andhra Pradesh,SCR
+VLDR,Valadar,Gujarat,WR
+VLI,VALLIKUNNU,Kerala,SR
+VLKN,Velankanni,Tamil Nadu,?
+VLL,VELLAYIL,Kerala,SR
+VLN,Vilegaon,Maharashtra,CR
+VLP,VILE PARLE,Maharashtra,WR
+VLR,VELLORE CANT,Tamil Nadu,SR
+VLTR,Vadali Luter Road,Gujarat,WR
+VLU,Vadalur,Tamil Nadu,SR
+VLV,Vallivedu,Andhra Pradesh,SCR
+VLY,VALLIYUR,Tamil Nadu,SR
+VMD,Vadlamannadu,Andhra Pradesh,SCR
+VMM,Valaramanikkam,Tamil Nadu,SR
+VMP,VALLAMPADUGAI,Tamil Nadu,SR
+VMU,Vemuru,Andhra Pradesh,SCR
+VNB,Vaniyambalam,Kerala,SR
+VND,VENDRA,Andhra Pradesh,SCR
+VNK,Binaiki,Madhya Pradesh,SECR
+VNN,BHANAUR,Uttar Pradesh,NR
+VNR,DEVANUR,Karnataka,SWR
+VNRD,VANI ROAD,Gujarat,WR
+VOL,Virol,Gujarat,WR
+VP,VIRAPUR,Andhra Pradesh,SCR
+VPG,VENTRAPRAGADA,Andhra Pradesh,SCR
+VPH,Vachaspati Nagar,Bihar,ECR
+VPN,VIDYAPATINAGAR,Bihar,ECR
+VPO,BHUPIA MAU,Uttar Pradesh,NR
+VPU,VELPURU,Andhra Pradesh,SCR
+VPZ,Vailapuzha,Kerala,SR
+VQD,VIRAMDAD,Gujarat,WR
+VR,VIRAR,Maharashtra,WR
+VRA,Valavanur,Tamil Nadu,SR
+VRB,VISHRAMBAG,Maharashtra,CR
+VRG,VIKRAMNAGAR,Madhya Pradesh,WR
+VRH,VIRBHADRA,Uttarakhand,NR
+VRJ,Vadaj,Gujarat,WR
+VRKD,Varkhedi,Maharashtra,CR
+VRL,VERAVAL,Gujarat,WR
+VRLR,VIRANI ALUR,Tamil Nadu,SR
+VRQ,VIRARAKKIYAM,Tamil Nadu,SR
+VRR,VIRPUR,Gujarat,WR
+VRV,VIRAVADA,Gujarat,NWR
+VRX,VARAHI,Gujarat,WR
+VSG,VASCO DA GAMA,Goa,SWR
+VSI,Vishvamitri,Gujarat,WR
+VSPR,BISHNUPRIYA,West Bengal,ER
+VST,BIJAYSOTA,Madhya Pradesh,WCR
+VSU,BISHNUPUR,West Bengal,SER
+VSW,Visavadar,Gujarat,WR
+VT,VELLORE TOWN,Tamil Nadu,SR
+VTE,Venkatagiri Kote Halt,Karnataka,SWR
+VTG,Bhetaguri,West Bengal,NFR
+VTJ,VARTEJ,Gujarat,WR
+VTL,Vadtal Swaminarayan,Gujarat,WR
+VTN,VAITARNA,Maharashtra,WR
+VTP,VASTRAPUR,Gujarat,WR
+VTV,VALANTARAVAL,Tamil Nadu,SR
+VUL,Virul,Maharashtra,CR
+VV,VALIVADE,Maharashtra,CR
+VVA,VARVALA,Gujarat,WR
+VVB,VIVEKA VIHAR,Delhi NCT,NR
+VVD,Vavdi,Gujarat,WR
+VVKP,VIVEKANAND PURI HALT,Delhi NCT,NR
+VVM,Viravasaram,Andhra Pradesh,SCR
+VVV,VAVERA,Gujarat,WR
+VXM,Vellipalayam,Tamil Nadu,SR
+VZPH,Vazeerpur Halt,Uttar Pradesh,NER
+WAB,BALWA,Gujarat,WR
+WANI,WANI,Maharashtra,CR
+WARUD,Warud,Maharashtra,CR
+WC,WADHWAN CITY,Gujarat,WR
+WDA,WADRENGDISA,Assam,NFR
+WDG,Wadegaon,Maharashtra,SECR
+WDJ,Wanderjatana,Punjab,NR
+WDL,WANDAL,Karnataka,SWR
+WDLN,WADWAL NAGNATH,Maharashtra,SCR
+WDM,WYNDHAMGANJ,Uttar Pradesh,ECR
+WDR,WADIARAM,Andhra Pradesh,SCR
+WEL,Wellington,Tamil Nadu,SR
+WENA,Wena,Bihar,ECR
+WGA,WAGHODA,Madhya Pradesh,CR
+WGI,Waghai,Gujarat,WR
+WH,WEST HILL,Kerala,SR
+WHM,WASHIM,Maharashtra,SCR
+WJ,WALAJABAD,Tamil Nadu,SR
+WKR,WANKANER JN,Gujarat,WR
+WKRC,WANKANER CITY,Gujarat,WR
+WL,WARANGAL,Andhra Pradesh,SCR
+WLH,VALHA,Maharashtra,CR
+WND,Wan Road,Maharashtra,SCR
+WNG,WANEGAON,Maharashtra,SCR
+WRD,Warudkhed,Maharashtra,CR
+WRGN,WARIGAON NEWADA,Uttar Pradesh,NR
+WRS,WARIS ALEGANJ,Bihar,ECR
+WSA,Wadsa,Maharashtra,SECR
+WSD,WASUD,Maharashtra,CR
+WSJ,WANSJALIYA,Gujarat,WR
+WTJ,JAM WANTHALI,Gujarat,WR
+WTR,WATHAR,Maharashtra,CR
+WZJ,WAZERGANJ,Bihar,ECR
+XBAC,Bachharpur Halt,Bihar,ECR
+XBKJ,Bikramganj,Bihar,ECR
+Y,YELIYUR,Karnataka,SWR
+YDK,Yedekumeri,Karnataka,SWR
+YDM,Yedamangala,Karnataka,SWR
+YDP,Yedapalli,Andhra Pradesh,SCR
+YDV,Yadvendranagar,Uttar Pradesh,NER
+YEAM,Yogendra Dham Halt,Uttar Pradesh,NER
+YFP,YUSUFPUR,Uttar Pradesh,NER
+YGA,Yerra Goppa Halt,Karnataka,SWR
+YGL,YELGUR,Andhra Pradesh,SCR
+YLG,YALVIGI,Karnataka,SWR
+YP,ERRUPALEM,Andhra Pradesh,SCR
+YSI,YEDESHI,Maharashtra,CR
+YTL,Yavatmal,Maharashtra,CR
+ZARP,ZARAP,Maharashtra,KR
+ZB,Zahirabad,Andhra Pradesh,SCR
+ZKV,Zankhvav,Gujarat,WR
+ZNP,Zindpura,Uttar Pradesh,NER
+ZP,Zarpur Pali,Haryana,NWR
+ZPI,Zampini,Andhra Pradesh,SCR
+ZW,ZAWAR,Rajasthan,NWR

@@ -161,6 +161,11 @@ RPF portal ─► parse rows ─► clean photo (EXIF/GPS stripped, faces blurre
   tracked items vanish at once. Daily runs re-check the last 90 days; the Sunday run re-checks everything.
 * **Portal staleness.** At the time of writing the portal's newest article is from **2025-03-05**, so the daily job
   finds nothing new until RPF resumes publishing. The run log records `portal stale` when this happens.
+* **Retention.** Unclaimed articles are held for 3 months (`rpf.retention_days: 90`); anything older is archived with reason
+  `retention_expired`, which also means a historical backfill goes straight to the archive and not the public gallery.
+* **Station names.** One spelling per station (`khoya/stations.py`, reference list `data/stations.csv` from datameet, CC0):
+  the portal's "Ahmadabad" / "Bhavnagar Trmus" / "Bmby Church Gte" become "Ahmedabad" / "Bhavnagar" / "Mumbai Churchgate", and
+  the search box and filters accept the variants too.
 * **Train names.** Exact train number first. Name-only matching is fuzzy and refuses ambiguous names (up/down trains
   share a name). Trains newer than the 2016 dataset go to `data/rpf_unmatched_trains.csv` for review, never guessed.
 * **Privacy.** Custodian phone numbers go only to the private database, never to the repo or the app. Every photo is

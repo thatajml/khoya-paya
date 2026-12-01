@@ -35,6 +35,13 @@ STATION_ALIASES = {
 }
 
 
+# Add the shared spelling variants ("ahmadabad" -> "Ahmedabad", "bmby church gte" -> ...) from khoya.stations.
+from khoya.stations import ALIASES as _SHARED_ALIASES  # noqa: E402
+
+for _alias, _canonical in _SHARED_ALIASES.items():
+    STATION_ALIASES.setdefault(_alias, _canonical)
+
+
 @dataclass
 class ParsedQuery:
     clip_text: str | None

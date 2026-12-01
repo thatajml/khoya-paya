@@ -33,6 +33,7 @@ from khoya import __version__
 from khoya.config import load_params, resolve
 from khoya.loader import load_encoder, load_index, search_kwargs
 from khoya.query import parse_query
+from khoya.stations import canonical_station
 
 STATIC = Path(__file__).parent / "static"
 
@@ -114,7 +115,7 @@ async def search(
 
     parsed = parse_query(description, st.index.stations)
     train_no = (train_no or "").strip() or parsed.train_no
-    station = (station or "").strip() or parsed.station
+    station = canonical_station(station) or parsed.station  # one spelling per station, whatever the user typed
 
     lost = None
     if lost_date:
