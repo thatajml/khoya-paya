@@ -52,7 +52,7 @@ def main() -> int:
     old = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
 
     files = {}
-    for rel in model_files(m["variant"]).values():
+    for rel in model_files(m["variant"], m.get("text_variant")).values():
         dest = out_dir / rel
         cached = old.get("revision") == m["revision"] and rel in old.get("files", {})
         if cached and dest.exists() and sha256(dest) == old["files"][rel]["sha256"]:
@@ -61,10 +61,11 @@ def main() -> int:
             download(f"{endpoint}/{m['hf_repo']}/resolve/{m['revision']}/{rel}", dest)
         files[rel] = {"sha256": sha256(dest), "bytes": dest.stat().st_size}
 
-    manifest = {"hf_repo": m["hf_repo"], "revision": m["revision"], "variant": m["variant"], "files": files}
+    manifest = {"hf_repo": m["hf_repo"], "revision": m["revision"], "variant": m["variant"],
+                "text_variant": m.get("text_variant") or m["variant"], "files": files}
     manifest_path.write_text(json.dumps(manifest, indent=2))
     total_mb = sum(f["bytes"] for f in files.values()) / 1e6
-    print(f"Model ready in {out_dir} ({total_mb:.0f} MB, variant={m['variant']})")
+    print(f"Model ready in {out_dir} ({total_mb:.0f} MB, image={m['variant']}, text={m.get('text_variant') or m['variant']})")
     return 0
 
 

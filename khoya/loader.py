@@ -11,6 +11,7 @@ def load_encoder(params: dict) -> ClipEncoder:
     return ClipEncoder(
         resolve(params, params["model"]["dir"]),
         variant=params["model"]["variant"],
+        text_variant=params["model"].get("text_variant"),
         threads=params.get("serving", {}).get("intra_op_threads", 1),
     )
 

@@ -21,12 +21,15 @@ DEFAULT_STD = [0.26862954, 0.26130258, 0.27577711]
 MAX_TOKENS = 77
 
 
-def model_files(variant: str) -> dict[str, str]:
-    """Files we need from the Hugging Face repo, for a given precision variant."""
+def model_files(variant: str, text_variant: str | None = None) -> dict[str, str]:
+    """Files we need from the Hugging Face repo. `text_variant` lets the text tower use a different
+    precision than the image tower (int8 text quantisation measurably hurts retrieval; see README)."""
     suffix = "" if variant == "fp32" else f"_{variant}"
+    tv = text_variant or variant
+    text_suffix = "" if tv == "fp32" else f"_{tv}"
     return {
         "vision": f"onnx/vision_model{suffix}.onnx",
-        "text": f"onnx/text_model{suffix}.onnx",
+        "text": f"onnx/text_model{text_suffix}.onnx",
         "tokenizer": "tokenizer.json",
         "preprocessor": "preprocessor_config.json",
     }
@@ -49,9 +52,10 @@ def _pick_output(session: ort.InferenceSession, preferred: str) -> str:
 
 
 class ClipEncoder:
-    def __init__(self, model_dir: str | Path, variant: str = "quantized", threads: int = 1):
+    def __init__(self, model_dir: str | Path, variant: str = "quantized", threads: int = 1,
+                 text_variant: str | None = None):
         model_dir = Path(model_dir)
-        files = model_files(variant)
+        files = model_files(variant, text_variant)
 
         opts = ort.SessionOptions()
         opts.intra_op_num_threads = threads

@@ -38,3 +38,11 @@ def test_index_and_metrics(built):
                 "text_category_precision_at_5", "latency_image_query_p50_ms"):
         assert key in metrics
     assert 0 <= metrics["img2img_recall_at_5"] <= 1
+
+
+def test_text_tower_can_use_a_different_precision_than_the_image_tower():
+    from khoya.clip_onnx import model_files
+    f = model_files("quantized", "fp32")
+    assert f["vision"] == "onnx/vision_model_quantized.onnx" and f["text"] == "onnx/text_model.onnx"
+    assert model_files("quantized") == model_files("quantized", None)      # default unchanged
+    assert model_files("fp32")["text"] == "onnx/text_model.onnx"

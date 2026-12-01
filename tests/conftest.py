@@ -102,7 +102,7 @@ def project(tmp_path_factory) -> Path:
     params["data"]["human_eval_csv"] = "data/eval_queries.csv"
     params["eval"]["gates"] = {"img2img_recall_at_5": 0.3}
 
-    files = model_files(params["model"]["variant"])
+    files = model_files(params["model"]["variant"], params["model"].get("text_variant"))
     model_dir = root / "artifacts/model"
     make_fake_vision(model_dir / files["vision"])
     make_fake_text(model_dir / files["text"])

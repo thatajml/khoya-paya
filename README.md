@@ -179,6 +179,23 @@ RPF portal ─► parse rows ─► clean photo (EXIF/GPS stripped, faces blurre
 Local commands: `python -m pipeline.trains` (refresh the train table), `python -m pipeline.daily_sync --dry-run`
 (real portal, nothing written), `python -m pipeline.daily_sync --no-db --backfill` (write the gallery locally).
 
+## Evaluating on real photos (and why the text tower is fp32)
+
+The build gate's `img2img_recall_at_5` matches a photo against distorted copies of itself, so it says little about
+real passenger queries. `pipeline/eval_real.py` scores 68 hand-written queries against 79 real RPF photos (plus the
+seed photos as distractors). The photos stay local and git-ignored: `python -m pipeline.build_eval_gallery`, then
+`python -m pipeline.eval_real`. Zero-shot results (English queries, recall@5 / MRR; small sample, treat as a guide):
+
+| Setup | R@5 | MRR |
+|---|---|---|
+| B/32, int8 image + int8 text (old default) | 0.62 | 0.47 |
+| B/32, int8 image + **fp32 text** (current) | **0.77** | **0.64** |
+| B/32, fp32 both | 0.79 | 0.61 |
+| B/16, int8 both | 0.71 | 0.57 |
+
+Quantising the *text* tower is what hurts; the image tower is fine, so the image index needs no rebuild. The fp32 text
+model adds ~190 MB to the image. Hindi/Hinglish queries are out of scope (English-only CLIP).
+
 ## The MLOps concepts, and where they live
 
 | Concept | Where | Interview question it answers |

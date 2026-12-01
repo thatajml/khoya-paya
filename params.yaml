@@ -4,7 +4,9 @@
 model:
   hf_repo: Xenova/clip-vit-base-patch32
   revision: 6b7c523703ae26e39be4b03774966f8571c7f523   # pinned commit = reproducible builds
-  variant: quantized        # "quantized" (int8, ~150 MB) or "fp32" (~600 MB) — compare them with the eval!
+  variant: quantized        # image tower: "quantized" (int8, ~90 MB) or "fp32" (~350 MB)
+  text_variant: fp32        # text tower. int8 here cost ~0.15 recall@5 on real-photo queries (pipeline.eval_real);
+                            # fp32 adds ~190 MB but the image index does NOT need rebuilding
   dir: artifacts/model
 
 data:

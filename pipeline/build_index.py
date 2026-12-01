@@ -47,7 +47,7 @@ def main() -> int:
         "n_items": len(items),
         "dim": int(emb.shape[1]),
         "items_csv_sha256": hashlib.sha256(items_csv.read_bytes()).hexdigest(),
-        "model": {k: model_manifest.get(k) for k in ("hf_repo", "revision", "variant")},
+        "model": {k: model_manifest.get(k) for k in ("hf_repo", "revision", "variant", "text_variant")},
         "model_files_sha256": {k: v["sha256"][:12] for k, v in model_manifest.get("files", {}).items()},
     }
     GalleryIndex(emb, items, manifest).save(resolve(params, params["index"]["dir"]))
