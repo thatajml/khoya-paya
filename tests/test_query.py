@@ -32,3 +32,9 @@ def test_only_logistics_gives_no_visual_query():
 def test_empty():
     assert parse_query("   ", STATIONS).clip_text is None
     assert parse_query(None, STATIONS).train_no is None
+
+
+def test_devanagari_text_is_not_mangled():
+    """Regression: the punctuation filter used \\w, which drops Devanagari vowel signs."""
+    assert parse_query("लाल रंग का ट्रॉली बैग", []).clip_text == "a photo of a लाल रंग का ट्रॉली बैग"
+    assert parse_query("मेरा काला बैग, खो गया!", []).clip_text.startswith("a photo of a मेरा काला बैग")

@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from dataclasses import dataclass
 
 TRAIN_RE = re.compile(r"\b(?:train\s*(?:no\.?|number)?\s*)?(\d{5})\b", re.I)
@@ -74,7 +75,8 @@ def parse_query(text: str | None, stations: list[str]) -> ParsedQuery:
 
     station, text = _find_station(text, stations)
     text = LOST_PHRASE_RE.sub(" ", text)
-    text = re.sub(r"[^\w\s'-]", " ", text)
+    # keep letters AND combining marks: Python's \w drops Devanagari vowel signs (matras), which mangled Hindi
+    text = "".join(c if (c in "'-" or c.isspace() or unicodedata.category(c)[0] in "LMN") else " " for c in text)
 
     words = [w for w in text.split() if w.lower() not in DROP_WORDS]
     while words and words[-1].lower() in TRAILING:

@@ -10,3 +10,4 @@ mlruns/
 .env
 .DS_Store
 .env*
+data/eval_gallery/
