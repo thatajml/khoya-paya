@@ -1,0 +1,2 @@
+# portal_key values (from found_items.csv) to keep OUT of the public gallery, one per line.
+# Add a key here to take a photo down; the next daily run removes it and the next deploy stops serving it.

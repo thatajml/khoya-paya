@@ -94,8 +94,10 @@ def main() -> int:
 
     # 2. text -> category
     by_cat = defaultdict(int)
+    skip = {c.lower() for c in params["eval"].get("skip_categories", [])}  # e.g. the portal's "others"
     for it in index.items:
-        by_cat[it["category"]] += 1
+        if it["category"] not in skip:
+            by_cat[it["category"]] += 1
     precisions, txt_lat = {}, []
     for cat, count in sorted(by_cat.items()):
         if count < 3:

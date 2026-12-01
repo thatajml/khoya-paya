@@ -24,7 +24,7 @@ from pathlib import Path
 
 from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse, HTMLResponse, Response
-from PIL import Image, UnidentifiedImageError
+from PIL import Image, ImageFilter, UnidentifiedImageError
 from prometheus_client import CONTENT_TYPE_LATEST, Counter, Histogram, generate_latest
 from pydantic import BaseModel, Field
 from starlette.concurrency import run_in_threadpool
@@ -69,6 +69,7 @@ async def lifespan(app: FastAPI):
     app.state.encoder = load_encoder(params)
     app.state.index = load_index(params)
     app.state.gallery = resolve(params, params["data"]["gallery_dir"])
+    app.state.blurred = {}  # item_id -> blurred JPEG bytes for sensitive items
     log_event("startup", load_ms=round(1000 * (time.perf_counter() - t0)),
               n_items=len(app.state.index.items), model=app.state.index.manifest.get("model"))
     yield
@@ -172,6 +173,8 @@ async def search(
              "train_no": h.item["train_no"], "train_name": h.item["train_name"], "coach": h.item.get("coach"),
              "found_date": h.item["found_date"], "note": h.item["officer_note"],
              "image_url": f"/images/{h.item['item_id']}",
+             "photo_hidden": h.item.get("sensitive") == "1",  # UI says why the photo is blurred
+             "custodian": h.item.get("custodian") or None,
              "credit": {"license": h.item.get("license"), "author": h.item.get("author"),
                         "source_url": h.item.get("source_url")}}
             for r, h in enumerate(hits)
@@ -202,8 +205,18 @@ def image(item_id: str, request: Request) -> FileResponse:
     item = request.app.state.index.get(item_id)
     if item is None:
         raise HTTPException(404, "Unknown item")
-    return FileResponse(request.app.state.gallery / item["image"], media_type="image/jpeg",
-                        headers={"Cache-Control": "public, max-age=86400"})
+    path = request.app.state.gallery / item["image"]
+    headers = {"Cache-Control": "public, max-age=86400"}
+    if item.get("sensitive") == "1":
+        # Cash, jewellery, wallets...: a clear photo lets anyone describe the item and claim it falsely.
+        # Search still uses the sharp photo; the public only ever sees this blurred copy.
+        blurred = request.app.state.blurred.get(item_id)
+        if blurred is None:
+            buf = io.BytesIO()
+            Image.open(path).convert("RGB").filter(ImageFilter.GaussianBlur(radius=22)).save(buf, "JPEG", quality=70)
+            blurred = request.app.state.blurred[item_id] = buf.getvalue()
+        return Response(blurred, media_type="image/jpeg", headers=headers)
+    return FileResponse(path, media_type="image/jpeg", headers=headers)
 
 
 @app.get("/metrics")

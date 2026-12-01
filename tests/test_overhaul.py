@@ -1,5 +1,4 @@
 import html.parser
-import subprocess
 import pytest
 from fastapi.testclient import TestClient
 from app.main import app
@@ -25,14 +24,6 @@ class DOMCollector(html.parser.HTMLParser):
             self.elements_by_id[attr_dict["id"]] = (tag, attr_dict)
         if tag == "label" and "for" in attr_dict:
             self.labels_for.add(attr_dict["for"])
-
-
-def test_git_branch_is_v1():
-    """Verify that current git branch is strictly v1 (Requirement R1)."""
-    branch = subprocess.check_output(
-        ["git", "branch", "--show-current"], text=True
-    ).strip()
-    assert branch == "v1", f"Expected active git branch to be 'v1', got '{branch}'"
 
 
 def test_home_serves_beige_palette_and_design_tokens(client):

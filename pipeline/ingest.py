@@ -47,6 +47,9 @@ COACHES = ["S2", "S5", "B1", "B3", "A1", "C2", "C4", "D3", "GS"]
 FIELDS = [
     "item_id", "image", "category", "source", "station", "train_no", "train_name", "coach",
     "found_date", "officer_note", "license", "author", "source_url",
+    "sensitive",      # "1" = the app shows a blurred photo (cash, jewellery... easy to claim falsely)
+    "custodian",      # office holding the item (real RPF items only; never a person or phone number)
+    "portal_key",     # stable key of the row on the RPF portal (real RPF items only)
 ]
 
 
@@ -69,6 +72,15 @@ def blur_faces(img: Image.Image) -> tuple[Image.Image, int]:
         region = img.crop(box).filter(ImageFilter.GaussianBlur(radius=max(8, w // 4)))
         img.paste(region, box)
     return img, len(faces)
+
+
+def clean_image(img: Image.Image, max_side: int, blur: bool = True) -> tuple[Image.Image, int]:
+    """The privacy steps every photo goes through, wherever it came from:
+    fix rotation, drop alpha, shrink (a 512 px photo is too small to read a card number),
+    and blur faces. Saving with PIL afterwards drops EXIF, so GPS never survives."""
+    img = ImageOps.exif_transpose(img).convert("RGB")
+    img.thumbnail((max_side, max_side), Image.LANCZOS)
+    return blur_faces(img) if blur else (img, 0)
 
 
 def synth_metadata(item_id: str, category: str, ref: date) -> dict:
@@ -118,14 +130,11 @@ def main() -> int:
         item_id = stable_id(rel)
 
         try:
-            img = ImageOps.exif_transpose(Image.open(path)).convert("RGB")
+            img, n = clean_image(Image.open(path), d["max_side"], d.get("blur_faces", True))
         except Exception as e:
             print(f"  skip {rel}: {e}")
             continue
-        img.thumbnail((d["max_side"], d["max_side"]), Image.LANCZOS)
-        if d.get("blur_faces", True):
-            img, n = blur_faces(img)
-            faces_total += n
+        faces_total += n
         out_name = f"{item_id}.jpg"
         img.save(gallery / out_name, "JPEG", quality=88)  # PIL drops EXIF unless asked to keep it
 
@@ -139,6 +148,9 @@ def main() -> int:
         else:
             row.update(synth_metadata(item_id, category, ref))
         rows.append(row)
+
+    # Real RPF items are written by pipeline.daily_sync (not from data/raw): carry them over untouched.
+    rows += [r for r in existing.values() if r.get("source") == "rpf"]
 
     keep = {r["image"] for r in rows}
     for stale in gallery.glob("*.jpg"):  # images whose raw photo was deleted during curation

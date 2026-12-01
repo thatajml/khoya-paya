@@ -1287,6 +1287,7 @@ function renderCard(x) {
           <div class="claim-slot" id="slot-${esc(x.item_id)}">
             ${claimSectionHtml}
           </div>
+          ${x.photo_hidden ? '<p class="card-credit">Photo blurred on purpose: items like cash and jewellery are described to the officer, not shown, to prevent false claims.</p>' : ''}
           <p class="card-credit">${x.credit?.author ? 'Photo: ' + esc(x.credit.author) + ' · ' : 'Photo: Wikimedia Commons · '}${esc(x.credit?.license || '')}${x.credit?.source_url ? ` · <a href="${esc(x.credit.source_url)}" target="_blank" rel="noopener">source</a>` : ''}</p>
         </div>
       </div>

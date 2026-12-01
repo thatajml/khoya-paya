@@ -140,6 +140,40 @@ docker build -t khoya-paya . && docker run --rm -p 8080:80 khoya-paya
 
 ---
 
+## Real items from the RPF portal, and the daily archive
+
+Real found-item photos and metadata come from the RPF "List of Lost & Found Articles" page
+(`rpf.indianrailways.gov.in/RPF/Lost&Found.jsp`). It is plain server-rendered HTML, so `httpx` is enough
+(no Firecrawl). A daily GitHub Actions job (`.github/workflows/daily-sync.yml`, 04:00 IST) runs `pipeline/daily_sync.py`:
+
+```
+RPF portal ─► parse rows ─► clean photo (EXIF/GPS stripped, faces blurred) ─► private Supabase bucket
+                 │                                                          └► items_active (Supabase)
+                 ├─ train number from "Recovered from" ─► data/trains.csv (datameet, CC0) ─► name
+                 └─ absent from the portal 3 runs in a row ─► items_archive (reason: removed_from_portal)
+                                                │
+              gallery changed? ─► quality gate ─► commit data/gallery + found_items.csv ─► Vercel deploy
+```
+
+* **Claimed detection.** The portal has no "claimed" field; a claimed article is taken down. An item is archived
+  only after it is missing from 3 consecutive runs *and* its date was inside the window that run fetched.
+  The run **aborts and archives nothing** if the page layout changes, zero articles come back, or over half the
+  tracked items vanish at once. Daily runs re-check the last 90 days; the Sunday run re-checks everything.
+* **Portal staleness.** At the time of writing the portal's newest article is from **2025-03-05**, so the daily job
+  finds nothing new until RPF resumes publishing. The run log records `portal stale` when this happens.
+* **Train names.** Exact train number first. Name-only matching is fuzzy and refuses ambiguous names (up/down trains
+  share a name). Trains newer than the 2016 dataset go to `data/rpf_unmatched_trains.csv` for review, never guessed.
+* **Privacy.** Custodian phone numbers go only to the private database, never to the repo or the app. Every photo is
+  resized to 512 px, stripped of EXIF/GPS and face-blurred; **photos where a face is detected are not published at
+  all** (kept in the private bucket); cash, jewellery, wallets and purses are served blurred; add a `portal_key` to
+  `data/rpf_blocklist.txt` to take any photo down. Remaining risk: faces the detector misses, and text visible in
+  photos (handwritten notes, badges). Spot-check new items.
+* **Database.** `supabase/migrations/0001_init.sql`: `items_active`, `items_archive`, `sync_runs`, row level
+  security on with no policies (only the service-role key can touch them; it lives only in GitHub secrets).
+
+Local commands: `python -m pipeline.trains` (refresh the train table), `python -m pipeline.daily_sync --dry-run`
+(real portal, nothing written), `python -m pipeline.daily_sync --no-db --backfill` (write the gallery locally).
+
 ## The MLOps concepts, and where they live
 
 | Concept | Where | Interview question it answers |

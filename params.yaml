@@ -31,6 +31,7 @@ search:
 
 eval:
   seed: 42
+  skip_categories: [others]   # a catch-all label has no visual meaning, so it can't be text-queried
   metrics_path: artifacts/metrics.json
   gates:                     # the Docker build and CI FAIL if any metric is below its gate
     img2img_recall_at_5: 0.80
@@ -40,3 +41,16 @@ eval:
 serving:
   max_upload_mb: 6
   intra_op_threads: 1       # Vercel Hobby gives 1 vCPU
+
+rpf:                          # real items from the RPF "Lost & Found Articles" portal
+  portal_url: https://rpf.indianrailways.gov.in/RPF
+  backfill_from: "2022-06-01" # the oldest row the portal has
+  request_delay_s: 2          # be polite to a government server
+  poll_window_days: 90        # daily runs re-check only the last 90 days; the Sunday run re-checks everything
+  chunk_days: 31              # one request per month: a year at once is 25 MB of HTML
+  claimed_after_missing_runs: 3   # an item must be absent from 3 daily runs in a row before it is archived
+  max_missing_fraction: 0.5   # if more than this share of active items vanishes at once, assume the scrape is broken
+  stale_after_days: 60        # warn when the portal's newest item is older than this
+  retention_days: null        # unclaimed-article disposal period; fill in from the Railway commercial manual
+  gallery_max_items: 150      # most recent real items kept in the searchable gallery (rest go to the archive only)
+  sensitive_categories: [cash, gold jewellery, wallet, ladies purse]   # shown blurred in the app
