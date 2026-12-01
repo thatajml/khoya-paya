@@ -4,7 +4,7 @@
     python -m pipeline.daily_sync --dry-run       # in-memory store, touches no files, no database
     python -m pipeline.daily_sync --no-db --backfill   # no database, but writes data/gallery + found_items.csv
     python -m pipeline.daily_sync --backfill      # first run: everything since params rpf.backfill_from
-    python -m pipeline.daily_sync --full          # re-check ALL tracked items (the Sunday run does this itself)
+    python -m pipeline.daily_sync --full          # re-check ALL tracked items (the Sunday-night UTC run does this itself)
 
 How "claimed" is detected
 -------------------------
@@ -40,7 +40,7 @@ from typing import Callable
 from PIL import Image
 
 from khoya.config import load_params, resolve
-from pipeline.ingest import FIELDS, clean_image
+from pipeline.ingest import FIELDS, blur_whole, clean_image
 from pipeline.rpf_portal import PortalRecord, fetch_range, make_client, parse_recovered_from
 from pipeline.store import MemoryStore, SupabaseStore
 from pipeline.trains import TrainTable
@@ -90,6 +90,12 @@ def run(store, fetch: Callable[[date, date], list[PortalRecord]], params: dict, 
         log=print) -> dict:
     cfg = params["rpf"]
     max_side = params["data"]["max_side"]
+    if params["data"].get("blur_faces", True):
+        try:
+            import cv2  # noqa: F401
+        except ImportError as e:  # without it, faces are never detected, so people photos would be published
+            raise RuntimeError("opencv-python-headless is required for face detection (pip install -r "
+                               "requirements-dev.txt); refusing to run without it") from e
     sensitive_cats = {c.lower() for c in cfg["sensitive_categories"]}
     run_log = {"status": "ok", "fetched": 0, "new_items": 0, "archived": 0, "note": ""}
     notes: list[str] = []
@@ -115,9 +121,12 @@ def run(store, fetch: Callable[[date, date], list[PortalRecord]], params: dict, 
         records = fetch(start, today)
         run_log["fetched"] = len(records)
         seen = {r.key for r in records}
-        if active and not records:
-            raise SyncAborted("portal returned 0 articles while we track active items: refusing to archive anything")
         in_window = [k for k, r in active.items() if start <= date.fromisoformat(str(r["recovery_date"])) <= today]
+        # Only suspicious if we EXPECT articles: a daily run fetches the last 90 days, and a stale portal
+        # legitimately returns nothing for that window while all tracked items are older.
+        if in_window and not records:
+            raise SyncAborted("portal returned 0 articles although tracked items fall in this window: "
+                              "refusing to archive anything")
         missing = [k for k in in_window if k not in seen]
         if len(missing) >= 5 and len(missing) / max(1, len(in_window)) > cfg["max_missing_fraction"]:
             raise SyncAborted(f"{len(missing)} of {len(in_window)} tracked items vanished at once: "
@@ -227,6 +236,10 @@ def _sync_gallery(store, params: dict, gallery_dir: Path, items_csv: Path, new_i
             data = new_images.get(r["portal_key"]) or store.get_image(r["image_path"])
             if data is None:
                 continue
+            if r.get("sensitive"):
+                # The gallery is committed to a public repo and served by the app: for cash, jewellery,
+                # wallets and purses it gets ONLY a blurred copy. The sharp photo stays in the private bucket.
+                data = blur_whole(data)
             dest.write_bytes(data)
         new_rows.append(row)
     keep_imgs = {r["image"] for r in new_rows}

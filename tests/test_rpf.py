@@ -246,3 +246,43 @@ def test_photos_with_people_and_blocklisted_keys_stay_out_of_the_gallery(trains,
     assert keys == {c.key} and out["changed"]
     assert a.key in store.active and f"{a.key}.jpg" in store.images   # still held privately, just not public
     assert [f.name for f in (tmp_path / "g").glob("RP-*.jpg")] == [f"RP-{c.key[:8].upper()}.jpg"]
+
+
+def test_daily_run_on_a_stale_portal_is_ok_not_aborted(trains):
+    """Regression: all tracked items are older than the 90-day daily window, so the portal legitimately returns
+    nothing. That must be a quiet 'ok', not an abort (which would turn the workflow red six days out of seven)."""
+    params = {**PARAMS, "rpf": {**PARAMS["rpf"], "backfill_from": "2025-01-01"}}
+    store, old = MemoryStore(), rec(d=date(2025, 3, 5))
+    run(store, fetcher([old]), params, today=TODAY, trains=trains, backfill=True, log=lambda *_: None)
+    for _ in range(5):
+        out = run(store, fetcher([old]), params, today=TODAY, trains=trains, log=lambda *_: None)
+        assert out["status"] == "ok" and out["archived"] == 0
+    assert old.key in store.active and store.active[old.key]["missing_runs"] == 0
+
+
+def test_sensitive_items_only_ever_get_a_blurred_copy_in_the_public_gallery(trains, tmp_path):
+    import numpy as np
+    sharp = PortalRecord(post="P", train_text="-", recovery_date=date(2026, 11, 20), custodian="X", contact="1",
+                         recovered_from="Article Recovered at Railway Premises at DADAR", property_type="Cash",
+                         image=_striped())
+    store = MemoryStore()
+    sync(store, [sharp], trains, backfill=True, gallery_dir=tmp_path / "g", items_csv=tmp_path / "i.csv")
+    [f] = list((tmp_path / "g").glob("RP-*.jpg"))
+    edge = lambda b: np.abs(np.diff(np.asarray(Image.open(io.BytesIO(b)).convert("L"), dtype=float), axis=1)).mean()  # noqa: E731
+    assert edge(f.read_bytes()) < 0.3 * edge(store.images[f"{sharp.key}.jpg"])   # gallery copy is blurred, private copy sharp
+
+
+def _striped() -> bytes:
+    img = Image.new("RGB", (64, 64))
+    for x in range(64):
+        for y in range(64):
+            img.putpixel((x, y), (255, 255, 255) if (x // 2) % 2 else (0, 0, 0))
+    buf = io.BytesIO(); img.save(buf, "JPEG", quality=95); return buf.getvalue()
+
+
+def test_missing_face_detector_fails_closed(trains, monkeypatch):
+    import sys
+    monkeypatch.setitem(sys.modules, "cv2", None)       # import cv2 -> ImportError
+    params = {**PARAMS, "data": {**PARAMS["data"], "blur_faces": True}}
+    with pytest.raises(RuntimeError, match="face detection"):
+        run(MemoryStore(), fetcher([]), params, today=TODAY, trains=trains, log=lambda *_: None)

@@ -83,6 +83,15 @@ def clean_image(img: Image.Image, max_side: int, blur: bool = True) -> tuple[Ima
     return blur_faces(img) if blur else (img, 0)
 
 
+def blur_whole(jpeg_bytes: bytes, radius: int = 22) -> bytes:
+    """Heavily blur an entire photo (used for items that are easy to claim falsely)."""
+    import io
+    img = Image.open(io.BytesIO(jpeg_bytes)).convert("RGB").filter(ImageFilter.GaussianBlur(radius=radius))
+    buf = io.BytesIO()
+    img.save(buf, "JPEG", quality=80)
+    return buf.getvalue()
+
+
 def synth_metadata(item_id: str, category: str, ref: date) -> dict:
     rng = random.Random(item_id)  # deterministic per item
     train_no, train_name, stations = rng.choice(TRAINS)

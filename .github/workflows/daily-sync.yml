@@ -2,7 +2,8 @@ name: daily-rpf-sync
 
 # Every day at 04:00 IST (= 22:30 UTC the day before): pull new items from the RPF portal, detect claimed
 # ones, archive them in Supabase, and - only if the public gallery changed - re-run the quality gate and
-# commit, which triggers the normal Vercel deploy. Sundays also re-check older items (see pipeline/daily_sync.py).
+# commit, which triggers the normal Vercel deploy. The Sunday-night (UTC) run, i.e. Monday 04:00 IST, also
+# re-checks items older than 90 days (see pipeline/daily_sync.py).
 on:
   schedule:
     - cron: "30 22 * * *"      # GitHub cron is UTC
